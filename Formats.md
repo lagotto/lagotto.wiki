@@ -39,24 +39,24 @@ Examples:
 
 [http://alm.plos.org/articles.xml](http://alm.plos.org/articles.xml)
 
-`<articles type="array">
-  <article title="Making the right connections: biological networks in the light of evolution"
-           doi="10.1002/bies.200900043" 
-           pub_med_central="2962804" 
-           updated_at="2011-01-25 06:19:18 -0800"
-           published="Wed Dec 31 00:00:00 -0800 1969"
-           citations_count="7" 
-           pub_med="19722181">
-  </article>
-  ...
-</articles>`
+    <articles type="array">
+      <article title="Making the right connections: biological networks in the light of evolution"
+        doi="10.1002/bies.200900043" 
+        pub_med_central="2962804" 
+        updated_at="2011-01-25 06:19:18 -0800"
+        published="Wed Dec 31 00:00:00 -0800 1969"
+        citations_count="7" 
+        pub_med="19722181">
+      </article>
+      ...
+    </articles>`
 
 [http://alm.plos.org/articles.json](http://alm.plos.org/articles.json)
 
-`[
-   {
-      "article" :
-         {
+    [
+      {
+        "article" :
+          {
             "title" : "Making the right connections: biological networks in the light of evolution",
             "updated_at" : "2011-01-25T06:19:18-08:00",
             "pub_med_central" : "2962804",
@@ -64,21 +64,21 @@ Examples:
             "published" : "1969-12-31T00:00:00-08:00",
             "citations_count" : 7,
             "pub_med" : "19722181"
-         }
-   },
-   ...
-]`
+          }
+      },
+      ...
+    ]
 
 ## Information about a single article
 Shows information about one article, with options to include additional information:
 
-* title: title of the article
-* updated_at: when the article was last updated from any source
-* pub_med: the article's PubMed ID
-* pub_med_central: the article's PubMedCentral ID
-* doi: the article's DOI, without prefix
-* published: when the article was published
-* citations_count: the total number of citations from all sources for this article
+* `title`: title of the article
+* `updated_at`: when the article was last updated from any source
+* `pub_med`: the article's PubMed ID
+* `pub_med_central`: the article's PubMedCentral ID
+* `doi`: the article's DOI, without prefix
+* `published`: when the article was published
+* `citations_count`: the total number of citations from all sources for this article
 
 Options:
 
@@ -89,41 +89,41 @@ Examples:
 
 [http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1)
 
-`<article title="Bioinformatics Education?Perspectives and Challenges" doi="10.1371/journal.pcbi.0010052"
-         pub_med="16322761" 
-         pub_med_central="1289384" 
-         updated_at="2009-01-04 14:05:58 -0800" 
-         citations_count="3"
-         published="Fri Nov 25 00:00:00 -0800 2005">
-  <source source="CrossRef" count="1" updated_at="2009-01-04 14:05:54 -0800">
-    <citations>
-      <citation uri="http://dx.doi.org/10.1002/bmb.20217">
-        <volume>36</volume>
-        <doi>10.1002/bmb.20217</doi>
-        <first_page>325</first_page>
-        <journal_title>Biochemistry and Molecular Biology Education</journal_title>
-        <year>2008</year>
-        <contributors>Floriano WB</contributors>
-        <uri>http://dx.doi.org/10.1002/bmb.20217</uri>
-        <journal_abbreviation>Biochem. Mol. Biol. Educ.</journal_abbreviation>
-        <article_title>A portable bioinformatics course for upper-division undergraduate curriculum in sciences
-        </article_title>
-        <issue>5</issue>
-      </citation>
-    </citations>
-  </source>
-  <source source="Connotea" public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
+    <article title="Bioinformatics Education?Perspectives and Challenges" doi="10.1371/journal.pcbi.0010052"
+      pub_med="16322761" 
+      pub_med_central="1289384" 
+      updated_at="2009-01-04 14:05:58 -0800" 
+      citations_count="3"
+      published="Fri Nov 25 00:00:00 -0800 2005">
+      <source source="CrossRef" count="1" updated_at="2009-01-04 14:05:54 -0800">
+        <citations>
+          <citation uri="http://dx.doi.org/10.1002/bmb.20217">
+            <volume>36</volume>
+            <doi>10.1002/bmb.20217</doi>
+            <first_page>325</first_page>
+            <journal_title>Biochemistry and Molecular Biology Education</journal_title>
+            <year>2008</year>
+            <contributors>Floriano WB</contributors>
+            <uri>http://dx.doi.org/10.1002/bmb.20217</uri>
+            <journal_abbreviation>Biochem. Mol. Biol. Educ.</journal_abbreviation>
+            <article_title>A portable bioinformatics course for upper-division undergraduate curriculum in sciences
+            </article_title>
+            <issue>5</issue>
+          </citation>
+        </citations>
+      </source>
+      <source source="Connotea" public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
           updated_at="2009-03-20 02:02:01 -0700" search_url="http://www.connotea.org/" count="2">
-    <citations>
-      <citation uri="http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a">
-        <uri>http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a</uri>
-      </citation>
-      <citation uri="http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17">
-        <uri>http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17</uri>
-      </citation>
-    </citations>
-  </source>
-</article>`
+        <citations>
+          <citation uri="http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a">
+            <uri>http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a</uri>
+          </citation>
+          <citation uri="http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17">
+            <uri>http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17</uri>
+          </citation>
+        </citations>
+      </source>
+    </article>`
 
 [http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Connotea](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Connotea)
 
