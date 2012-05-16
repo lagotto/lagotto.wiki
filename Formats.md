@@ -22,13 +22,13 @@ In the examples, spaces have been removed for readability.
 ## Collections of articles
 Retreive an array of all articles, each of which has the following attributes:
 
-* title: title of the article
-* updated_at: when the article was last updated from any source
-* pub_med: the article's PubMed ID
-* pub_med_central: the article's PubMedCentral ID
-* doi: the article's DOI, without prefix
-* published: when the article was published
-* citations_count: the total number of citations from all sources for this article
+* `title`: title of the article
+* `updated_at`: when the article was last updated from any source
+* `pub_med`: the article's PubMed ID
+* `pub_med_central`: the article's PubMedCentral ID
+* `doi`: the article's DOI, without prefix
+* `published`: when the article was published
+* `citations_count`: the total number of citations from all sources for this article
 
 Options:
 
@@ -74,13 +74,13 @@ Examples:
 ## Information about a single article
 Shows information about one article, with options to include additional information:
 
-* `title:` title of the article
-* `updated_at:` when the article was last updated from any source
-* `pub_med:` the article's PubMed ID
-* `pub_med_central:` the article's PubMedCentral ID
-* `doi:` the article's DOI, without prefix
-* `published:` when the article was published
-* `citations_count:` the total number of citations from all sources for this article
+* `title`: title of the article
+* `updated_at`: when the article was last updated from any source
+* `pub_med`: the article's PubMed ID
+* `pub_med_central`: the article's PubMedCentral ID
+* `doi`: the article's DOI, without prefix
+* `published`: when the article was published
+* `citations_count`: the total number of citations from all sources for this article
 
 Options:
 
