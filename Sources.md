@@ -2,11 +2,13 @@
 * CrossRef
 * PubMed
 * Scopus
+
 ### Blog Coverage
 * Postgenomic
 * Bloglines
 * Nature Blogs
 * Research Blogging
+
 ### Social Bookmarking Sites
 * CiteULike
 * Connotea
