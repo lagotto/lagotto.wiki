@@ -14,8 +14,6 @@
 * Connotea
 
 ## Creating a new source
-Basically, each of the APIs that the ALM application is calling will be defined as a "source". The source stores the data it collects into MySQL with YAML. The ALM application provides a number of services to each source to help it get what it needs. Note the samples provided:
-
-    http://code.google.com/p/alt-metrics/source/browse/#svn%2Ftags%2F1.4%2Fapp%2Fmodels%2Fsources
+Basically, each of the APIs that the ALM application is calling will be defined as a "source". The source stores the data it collects into MySQL with YAML. The ALM application provides a number of services to each source to help it get what it needs. Note the samples provided at [http://github.com/articlemetrics/alm/tree/master/app/models/sources](http://github.com/articlemetrics/alm/tree/master/app/models/sources)
 
 Once a source is defined and the file passed into the sources folder. Visit the ALM application and you'll be able to configure it for use.
