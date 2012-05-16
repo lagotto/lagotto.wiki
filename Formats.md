@@ -5,13 +5,13 @@ All ".json" requests can be made with JSONP support by including a querystring "
 
 `/articles/10.1371/bogus.json` would return something like this:
 
-    {"article": {"doi": "10.1371/bogus", "pub_med": null, "pub_med_central": null, "updated_at": 
-    "2009-01-04T13:59:27-08:00", "citations_count": 0}}
+    {"article": {"doi": "10.1371/bogus", "pub_med": null, "pub_med_central": null, "updated_at": "2009-01-04T13:59:27-08:00", 
+    "citations_count": 0}}
 
 `/articles/10.1371/bogus.json?callback=x would return something like:`
 
-    x({"article": {"doi": "10.1371/bogus", "pub_med": null, "pub_med_central": null, "updated_at": 
-    "2009-01-04T13:59:27-08:00", "citations_count": 0}});
+    x({"article": {"doi": "10.1371/bogus", "pub_med": null, "pub_med_central": null, "updated_at": "2009-01-04T13:59:27-08:00", 
+    "citations_count": 0}});
 
 In XML requests, null values are returned as empty strings; in JSON requests, they're Javascript nulls.
 
