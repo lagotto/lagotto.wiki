@@ -32,9 +32,9 @@ Retreive an array of all articles, each of which has the following attributes:
 
 Options:
 
-* cited=1 -- if 1, only include articles that have at least one citation; if 0, only include articles that have no citations.
-* query=journal.pbio -- only include articles whose DOI includes the given substring; this turns into a "doi like '%journal.pbio%'" query.
-* order=doi -- Sort the results; options include doi, published_on.
+* `cited=1` -- if 1, only include articles that have at least one citation; if 0, only include articles that have no citations.
+* `query=journal.pbio` -- only include articles whose DOI includes the given substring; this turns into a "doi like '%journal.pbio%'" query.
+* `order=doi` -- Sort the results; options include doi, published_on.
 * Formats: .xml, .json, .csv
 
 Examples:
@@ -74,13 +74,13 @@ Examples:
 ## Information about a single article
 Shows information about one article, with options to include additional information:
 
-* `title`: title of the article
-* `updated_at`: when the article was last updated from any source
-* `pub_med`: the article's PubMed ID
-* `pub_med_central`: the article's PubMedCentral ID
-* `doi`: the article's DOI, without prefix
-* `published`: when the article was published
-* `citations_count`: the total number of citations from all sources for this article
+* `title:` title of the article
+* `updated_at:` when the article was last updated from any source
+* `pub_med:` the article's PubMed ID
+* `pub_med_central:` the article's PubMedCentral ID
+* `doi:` the article's DOI, without prefix
+* `published:` when the article was published
+* `citations_count:` the total number of citations from all sources for this article
 
 Options:
 
