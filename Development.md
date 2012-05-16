@@ -1,0 +1,14 @@
+## Create a user
+The first admin user can be created by attempting to login. If you need to create additional users, you can do so from the console:
+
+    $ script/console
+
+In that console, execute the following line of code:
+
+    >> u = User.create(:login => "admin", :email => "admin@example.org", :password => "adminadmin", :password_confirmation => "adminadmin")
+
+Then, if you do
+
+    >> User.all
+
+it'll show you all user objects. If the user object isn't in the list, most likely the password was rejected. Passwords need to be at least 6 characters.
