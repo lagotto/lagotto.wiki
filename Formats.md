@@ -127,25 +127,25 @@ Examples:
 
 [http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Connotea](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Connotea)
 
-`<article title="Bioinformatics Education?Perspectives and Challenges" 
-         doi="10.1371/journal.pcbi.0010052"
-         pub_med_central="1289384" 
-         updated_at="2011-01-24 15:04:19 -0800" 
-         published="Fri Nov 25 00:00:00 -0800 2005"
-         citations_count="2" 
-         pub_med="16322761">
-  <source public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
-          updated_at="2009-03-20 02:02:01 -0700" 
-          search_url="http://www.connotea.org/" 
-          count="2" 
-          source="Connotea">
-    <citations>
-      <citation uri="http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a">
-        <uri>http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a</uri>
-      </citation>
-      <citation uri="http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17">
-        <uri>http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17</uri>
-      </citation>
-    </citations>
-  </source>
-</article>`
+  	<article title="Bioinformatics Education?Perspectives and Challenges" 
+      doi="10.1371/journal.pcbi.0010052"
+      pub_med_central="1289384" 
+      updated_at="2011-01-24 15:04:19 -0800" 
+      published="Fri Nov 25 00:00:00 -0800 2005"
+      citations_count="2" 
+      pub_med="16322761">
+  	  <source public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
+  	    updated_at="2009-03-20 02:02:01 -0700" 
+  	    search_url="http://www.connotea.org/" 
+        count="2" 
+  	    source="Connotea">
+  	    <citations>
+  	      <citation uri="http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a">
+  	        <uri>http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a</uri>
+  	      </citation>
+  	      <citation uri="http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17">
+  	        <uri>http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17</uri>
+  	      </citation>
+  	    </citations>
+  	  </source>
+    </article>
