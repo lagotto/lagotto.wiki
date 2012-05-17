@@ -4,7 +4,7 @@ Capistrano is a tool for automating tasks on one or more remote servers. It exec
 
 To get Capistrano:
 
-`gem install capistrano`
+    gem install capistrano
 
 Capistrano is configured to deploy to /opt/alm, owned by the system user alm. Within that directory, Capistrano will set up a timstamp-named folder (for example, “201003140292”) for the current version of the ALM application, and symlinking /opt/alm/current to it. This allows multiple versions of the application to sit on the machine at a time, simplifying rollback if necessary. More information on capistrano can be found at [http://capify.org](http://capify.org).
 
@@ -13,23 +13,23 @@ Capistrano also creates a /opt/alm/shared directory to hold a few configuration 
 * Make sure to add your ssh public keys to /opt/alm/.ssh/authorized_keys.
 * Logout to your local machine and use capistrano to do a first deploy. Edit the config/deploy.rb file to point to the machine you're trying to deploy to.
 
-    vi config/deploy.rb
-    cap deploy:setup
-    cap deploy
+      vi config/deploy.rb
+      cap deploy:setup
+      cap deploy
 
 * Capistrano will ssh and use svn to checkout a version of the application to /opt/alm (specified in config/deploy.rb). ssh back into the machine and change to the deployed directory.
 
-    cd /opt/alm/current
+      cd /opt/alm/current
 
 * On first deploy, Capistrano will also have copied the sample configuration files into the correct spot (/opt/alm/shared/config) and symlinked them (to /opt/alm/current/config). This is so that they don't change via deploys. Modify them at:
 
-    /opt/alm/shared/config/database.yml
-    /opt/alm/shared/config/settings.yml
+      /opt/alm/shared/config/database.yml
+      /opt/alm/shared/config/settings.yml
 
 * Capistrano can be used to redeploy changes to the application
 
-    cap deploy
+      cap deploy
 
 * If there are database migrations, use deploy:migrations
 
-    cap deploy:migrations
+      cap deploy:migrations
