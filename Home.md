@@ -17,3 +17,8 @@ Read the following pages to get started:
 * [Development](https://github.com/articlemetrics/alm/wiki/Development)
 * [Rake](https://github.com/articlemetrics/alm/wiki/Rake)
 * [Sources](https://github.com/articlemetrics/alm/wiki/Sources)
+
+## Information
+* [Data Analysis and Evaluation](https://github.com/articlemetrics/alm/wiki/Data-Analysis-and-Evaluation)
+* [Videos](https://github.com/articlemetrics/alm/wiki/Videos)
+* [Past Contributors](https://github.com/articlemetrics/alm/wiki/Past-Contributors)
