@@ -224,4 +224,4 @@ Try this:
     at the top.
 
 Then restart Apache.
-ref: http://groups.google.com/group/phusion-passenger/browse_thread/thread/21f258f01ebc4126/666b85e565e3d05d?pli=1
+http://groups.google.com/group/phusion-passenger/browse_thread/thread/21f258f01ebc4126/666b85e565e3d05d?pli=1
