@@ -2,11 +2,10 @@ RESTful API URLs generally correspond to HTML URLs; you can usually just add ".x
 
 ## Changes between ALM 1.0 and ALM 2.0
 
+### Request Parameters
+
 <table width="737" border="0" cellspacing="0" cellpadding="0">
 <tbody>
-<tr>
-<td colspan="6" valign="top" width="737"><strong>Request parameters</strong><strong></strong></td>
-</tr>
 <tr>
 <td colspan="2" valign="top" width="85"><strong> </strong></td>
 <td colspan="2" valign="top" width="180"><strong>ALM 1.0</strong></td>
@@ -88,11 +87,11 @@ RESTful API URLs generally correspond to HTML URLs; you can usually just add ".x
 </tr>
 </tbody>
 </table>
+
+### Response Attributes
+
 <table width="737" border="0" cellspacing="0" cellpadding="0">
 <tbody>
-<tr>
-<td colspan="4" valign="top" width="737"><strong>Response attributes</strong></td>
-</tr>
 <tr>
 <td valign="top" width="76"><strong> </strong></td>
 <td valign="top" width="170"><strong>ALM 1.0</strong></td>
