@@ -218,21 +218,19 @@ In the examples, spaces have been removed for readability.
 </tbody>
 </table>
 
-
 ## Collections of articles
 Retreive an array of all articles, each of which has the following attributes:
 
 * `title`: title of the article
-* `updated_at`: when the article was last updated from any source
 * `pub_med`: the article's PubMed ID
 * `pub_med_central`: the article's PubMedCentral ID
 * `doi`: the article's DOI, without prefix
 * `published`: when the article was published
-* `citations_count`: the total number of citations from all sources for this article
+* `events_count`: the total number of events from all sources for this article
 
 Options:
 
-* `cited=1` -- if 1, only include articles that have at least one citation; if 0, only include articles that have no citations.
+* `cited=1` -- if 1, only include articles that have at least one event; if 0, only include articles that have no events.
 * `query=journal.pbio` -- only include articles whose DOI includes the given substring; this turns into a "doi like '%journal.pbio%'" query.
 * `order=doi` -- Sort the results; options include doi, published_on.
 * Formats: .xml, .json, .csv
@@ -245,9 +243,8 @@ Examples:
       <article title="Making the right connections: biological networks in the light of evolution"
         doi="10.1002/bies.200900043" 
         pub_med_central="2962804" 
-        updated_at="2011-01-25 06:19:18 -0800"
         published="Wed Dec 31 00:00:00 -0800 1969"
-        citations_count="7" 
+        events_count="7" 
         pub_med="19722181">
       </article>
       ...
@@ -260,11 +257,10 @@ Examples:
         "article" :
           {
             "title" : "Making the right connections: biological networks in the light of evolution",
-            "updated_at" : "2011-01-25T06:19:18-08:00",
             "pub_med_central" : "2962804",
             "doi" : "10.1002/bies.200900043",
             "published" : "1969-12-31T00:00:00-08:00",
-            "citations_count" : 7,
+            "events_count" : 7,
             "pub_med" : "19722181"
           }
       },
@@ -275,27 +271,25 @@ Examples:
 Shows information about one article, with options to include additional information:
 
 * `title`: title of the article
-* `updated_at`: when the article was last updated from any source
 * `pub_med`: the article's PubMed ID
 * `pub_med_central`: the article's PubMedCentral ID
 * `doi`: the article's DOI, without prefix
 * `published`: when the article was published
-* `citations_count`: the total number of citations from all sources for this article
+* `events_count`: the total number of events from all sources for this article
 
 Options:
 
-* citations=1 -- Also include the individual citing document URIs, grouped by source.
-* history=1 -- Also include a historical record of citation counts per month (cumulative), grouped by source.
+* events=1 -- Also include the individual citing document URIs, grouped by source.
+* history=1 -- Also include a historical record of event counts per month (cumulative), grouped by source.
 
 Examples:
 
-[http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1)
+[http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?events=1](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?events=1)
 
     <article title="Bioinformatics Education?Perspectives and Challenges" doi="10.1371/journal.pcbi.0010052"
       pub_med="16322761" 
       pub_med_central="1289384" 
-      updated_at="2009-01-04 14:05:58 -0800" 
-      citations_count="3"
+      events_count="3"
       published="Fri Nov 25 00:00:00 -0800 2005">
       <source source="CrossRef" count="1" updated_at="2009-01-04 14:05:54 -0800">
         <citations>
@@ -332,9 +326,8 @@ Examples:
   	<article title="Bioinformatics Education?Perspectives and Challenges" 
       doi="10.1371/journal.pcbi.0010052"
       pub_med_central="1289384" 
-      updated_at="2011-01-24 15:04:19 -0800" 
       published="Fri Nov 25 00:00:00 -0800 2005"
-      citations_count="2" 
+      events_count="2" 
       pub_med="16322761">
   	  <source public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
   	    updated_at="2009-03-20 02:02:01 -0700" 
