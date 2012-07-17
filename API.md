@@ -111,108 +111,108 @@ In the examples, spaces have been removed for readability.
 <table width="737" border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
-<td valign="top" width="76"><strong> </strong></td>
-<td valign="top" width="170"><strong>ALM 1.0</strong></td>
-<td valign="top" width="95"><strong>ALM 2.0</strong></td>
+<td valign="top" width="85"><strong> </strong></td>
+<td valign="top" width="180"><strong>ALM 1.0</strong></td>
+<td valign="top" width="76"><strong>ALM 2.0</strong></td>
 <td valign="top" width="397"><strong>Comments</strong></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">title</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">title</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">doi</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">doi</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">pub_med</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">pub_med</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397">PubMed ID (PMID)</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">pub_med_central</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">pub_med_central</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397">PubMed Central ID (PMCID)</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">published</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">published</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397">Publication date in datetime format. Example:<strong> "2009-07-08T00:00:00-07:00"</strong></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">updated_at</td>
-<td valign="top" width="95">removed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">updated_at</td>
+<td valign="top" width="76">removed</td>
 <td valign="top" width="397">In ALM 2.0 sources are updated in different intervals, use <strong>updated_at</strong> parameter of individual sources.</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">citations_count</td>
-<td valign="top" width="95">renamed and changed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">citations_count</td>
+<td valign="top" width="76">renamed and changed</td>
 <td valign="top" width="397">Renamed to events_count. The number is the sum of the <strong>count</strong> attribute of all individual sources. The <strong>count</strong> attribute of individual sources is calculated differently in ALM 2.0 (see below).</td>
 </tr>
 <tr>
 <td colspan="4" valign="top" width="737"><strong>Source attributes for requests about a single article (for events=1 and/or history=1)</strong></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">source</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">source</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397">SOURCE name</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">count</td>
-<td valign="top" width="95">changed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">count</td>
+<td valign="top" width="76">changed</td>
 <td valign="top" width="397">In ALM 1.0 this is the number of citation elements, for sources that don't collect individual citations (see below) this number is therefore 1 or 2. In ALM 2.0 it is the total sum of all the values we get from the sources, and therefore very different from ALM 1.0 for sources that don't collect individual events (counter, biod, pmc, facebook, mendeley).</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">public_url</td>
-<td valign="top" width="95">unchanged</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">public_url</td>
+<td valign="top" width="76">unchanged</td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">search_url</td>
-<td valign="top" width="95">removed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">search_url</td>
+<td valign="top" width="76">removed</td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">updated_at</td>
-<td valign="top" width="95">format changed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">updated_at</td>
+<td valign="top" width="76">format changed</td>
 <td valign="top" width="397">Changed from timestamp (e.g. <strong>1341158683</strong>) to datetime (e.g. "<strong>2012-07-02T20:28:35Z"</strong>) format</td>
 </tr>
 <tr>
-<td valign="top" width="76"><strong>events=1</strong></td>
-<td valign="top" width="170">citations</td>
-<td valign="top" width="95">renamed</td>
+<td valign="top" width="85"><strong>events=1</strong></td>
+<td valign="top" width="180">citations</td>
+<td valign="top" width="76">renamed</td>
 <td valign="top" width="397">Renamed to events. A collection of citations/events.</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">citation (for source counter, biod, pmc, facebook, or mendeley)</td>
-<td valign="top" width="95">renamed and changed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">citation (for source counter, biod, pmc, facebook, or mendeley)</td>
+<td valign="top" width="76">renamed and changed</td>
 <td valign="top" width="397">In ALM 1.0 sources that don't collect individual citations have 1 or 2 citations. Each citation can contain <strong>views</strong> (counter, biod, pmc) or other attributes (Facebook, Mendeley). In ALM 2.0 sources that don't collect individual events have an event for every time information was collected (e.g. daily or weekly).</td>
 </tr>
 <tr>
-<td valign="top" width="76"></td>
-<td valign="top" width="170">citation (for source citeulike, crossref, scopus, or twitter)</td>
-<td valign="top" width="95">renamed and changed</td>
+<td valign="top" width="85"></td>
+<td valign="top" width="180">citation (for source citeulike, crossref, scopus, or twitter)</td>
+<td valign="top" width="76">renamed and changed</td>
 <td valign="top" width="397">In ALM 1.0 sources that collect individual citations have citation attributes depending on the source, the data structure is changed. In ALM 2.0 sources that collect individual events have an <strong>event</strong> and<strong> event_url</strong>. The event attributes depend on the source, the data structure is unchanged.</td>
 </tr>
 <tr>
-<td valign="top" width="76"><strong>history=1</strong></td>
-<td valign="top" width="170">histories</td>
-<td valign="top" width="95">changed</td>
+<td valign="top" width="85"><strong>history=1</strong></td>
+<td valign="top" width="180">histories</td>
+<td valign="top" width="76">changed</td>
 <td valign="top" width="397">In ALM 1.0 counts are rolled up every month. In ALM 2.0 counts are reported for every data point (e.g. daily or weekly), and therefore are not directly comparable to ALM 1.0 historic data.</td>
 </tr>
 </tbody>
