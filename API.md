@@ -25,82 +25,82 @@ In the examples, spaces have been removed for readability.
 <table width="737" border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
-<td colspan="2" valign="top" width="85"><strong> </strong></td>
-<td colspan="2" valign="top" width="180"><strong>ALM 1.0</strong></td>
+<td valign="top" width="85"><strong> </strong></td>
+<td valign="top" width="180"><strong>ALM 1.0</strong></td>
 <td valign="top" width="76"><strong>ALM 2.0</strong></td>
 <td valign="top" width="397"><strong>Comments</strong></td>
 </tr>
 <tr>
-<td colspan="5" valign="top" width="340"><strong>General Options</strong><strong></strong></td>
+<td colspan="3" valign="top" width="340"><strong>General Options</strong><strong></strong></td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
-<td colspan="2" valign="top" width="85"></td>
+<td valign="top" width="85"></td>
 <td valign="top" width="161">[json|xml|csv]</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">Response format</td>
 </tr>
 <tr>
-<td colspan="2" valign="top" width="85"></td>
+<td valign="top" width="85"></td>
 <td valign="top" width="161">callback=x</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">Will return JSONP</td>
 </tr>
 <tr>
-<td colspan="2" valign="top" width="85"></td>
+<td valign="top" width="85"></td>
 <td valign="top" width="161">api_key=API_KEY</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">API key required for all requests</td>
 </tr>
 <tr>
-<td colspan="5" valign="top" width="340"><strong>Information about a </strong><strong>collection of articles</strong></td>
+<td colspan="3" valign="top" width="340"><strong>Information about a </strong><strong>collection of articles</strong></td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
-<td colspan="2" valign="top" width="85"><strong>Query</strong></td>
+<td valign="top" width="85"><strong>Query</strong></td>
 <td valign="top" width="161">/articles.[json|xml]?query=STRING&amp;api_key=API_KEY</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">STRING is substring of DOI, useful to search for all articles in a particular journal. Example: "<strong>http://alm.plos.org/articles.json?query=journal.pmed
 &amp;api_key=API_KEY"</strong></td>
 </tr>
 <tr>
-<td colspan="2" valign="top" width="85"><strong>Options</strong></td>
+<td valign="top" width="85"><strong>Options</strong></td>
 <td valign="top" width="161">order=[doi|published_on]</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">Order of results, options are <strong>order=doi</strong> (default) and <strong>order=published_on</strong></td>
 </tr>
 <tr>
-<td colspan="2" valign="top" width="85"></td>
+<td valign="top" width="85"></td>
 <td valign="top" width="161">cited=[0|1]</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">Only include articles that have at least one citation (cited=1) or no citations (cited=0)</td>
 </tr>
 <tr>
-<td colspan="5" valign="top" width="340"><strong>Information about a single article</strong></td>
+<td colspan="3" valign="top" width="340"><strong>Information about a single article</strong></td>
 <td valign="top" width="397"></td>
 </tr>
 <tr>
 <td valign="top" width="76"><strong>Query</strong></td>
-<td colspan="2" valign="top" width="170">/articles/DOI.[json|xml|csv]?api_key=API_KEY</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="170">/articles/DOI.[json|xml|csv]?api_key=API_KEY</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">Example: "<strong>http://alm.plos.org/articles/10.1371/journal.pone.0006169.json?api_key=API_KEY"</strong></td>
 </tr>
 <tr>
 <td valign="top" width="76"><strong>Options</strong></td>
-<td colspan="2" valign="top" width="170">source=SOURCE</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="170">source=SOURCE</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397">Only return results for SOURCE. Ignored unless citations=1 and/or history=1</td>
 </tr>
 <tr>
 <td valign="top" width="76"></td>
-<td colspan="2" valign="top" width="170">citations=1</td>
-<td colspan="2" valign="top" width="95">renamed</td>
+<td valign="top" width="170">citations=1</td>
+<td valign="top" width="95">renamed</td>
 <td valign="top" width="397">Renamed to events=1</td>
 </tr>
 <tr>
 <td valign="top" width="76"></td>
-<td colspan="2" valign="top" width="170">history=1</td>
-<td colspan="2" valign="top" width="95">unchanged</td>
+<td valign="top" width="170">history=1</td>
+<td valign="top" width="95">unchanged</td>
 <td valign="top" width="397"></td>
 </tr>
 </tbody>
