@@ -19,12 +19,12 @@ CrossRef is a non-profit organization that enables cross-publisher citation link
 <td valign="top" width=80%>username and password</td>
 </tr>
 <tr>
-<td valign="top" width=20%><strong>API URL</strong></td>
-<td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
-</tr>
-<tr>
 <td valign="top" width=20%><strong>API Registration URL</strong></td>
 <td valign="top" width=80%>http://www.crossref.org/requestaccount/</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>API URL</strong></td>
+<td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
 </tr>
 </tbody>
 </table>
