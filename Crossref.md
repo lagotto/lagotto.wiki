@@ -1,7 +1,6 @@
-## API Documentation
-* [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html)
-* [CrossRef Cited-by Implementation](http://www.crossref.org/citedby.html#implementation)
-* [CrossRef Query Input XSD](http://www.crossref.org/schema/querySchema/crossref_query_input2.0.xsd)
+CrossRef is a non-profit organization that enables cross-publisher citation linking of the scholarly literature via Digital Object Identifiers (DOIs). CrossRef member organizations can use the **Cited-by** Linking service that provides basic information about the scholarly literature citing a particular DOI. All others can use the CrossRef OpenURL service which provides citation counts, but no information about the citing literature.
+
+
 
 ## Example
 This example requires a username and password from participants in the [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html) service.
@@ -80,3 +79,7 @@ This example requires a username and password from participants in the [CrossRef
         contributors.join(", ")
       end
     end
+
+## Further Documentation
+* [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html)
+* [Using the OpenURL Query Interface](http://help.crossref.org/#using_the_open_url_resolver)
