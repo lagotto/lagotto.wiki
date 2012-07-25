@@ -1,4 +1,4 @@
-CiteULike is a free service to help you to store, organise and share the scholarly papers you are reading. 
+CiteULike is a free social bookmarking service for scholarly content. 
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
