@@ -1,3 +1,5 @@
+PubMed Central is a free full-text archive of biomedical and life sciences journal literature at the U.S. National Institutes of Health's National Library of Medicine. PubMed Central provides information information about citing articles in 
+
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
@@ -30,7 +32,7 @@
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>PMID</td>
+<td valign="top" width=80%>PMCID</td>
 </tr>
 <td valign="top" width=20%><strong>Other Attributes</strong></td>
 <td valign="top" width=80%>none</td>
@@ -38,6 +40,22 @@
 </tbody>
 </table>
 
+## Example
+    <PubMedToPMCcitingformSET>
+    	<REFORM>
+    		<PMID>19562078</PMID>
+    		<PMCID>2768794</PMCID>
+    		<PMCID>2855371</PMCID>
+    		<PMCID>2931710</PMCID>
+    		<PMCID>2956678</PMCID>
+    		<PMCID>3059854</PMCID>
+    		<PMCID>3162524</PMCID>
+    		<PMCID>3214728</PMCID>
+    		<PMCID>3328792</PMCID>
+    		<PMCID>3335864</PMCID>
+    		<PMCID>3357800</PMCID>
+    	</REFORM>
+    </PubMedToPMCcitingformSET>
 
 ## API Documentation
 * [PubMed Central citation data](http://www.pubmedcentral.nih.gov/utils/)
