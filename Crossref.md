@@ -103,4 +103,3 @@ The source code is available [here](https://github.com/articlemetrics/alm/blob/m
 
 ## Further Documentation
 * [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html)
-* [Using the OpenURL Query Interface](http://help.crossref.org/#using_the_open_url_resolver)
