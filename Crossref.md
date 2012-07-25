@@ -41,7 +41,7 @@ All others can use the CrossRef OpenURL service which provides citation counts, 
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Limitations</strong></td>
-<td valign="top" width=80%>Publication date is not a standard attribute</td>
+<td valign="top" width=80%>Publication date may be incomplete</td>
 </tr>
 </tbody>
 </table>
