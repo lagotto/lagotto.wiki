@@ -34,7 +34,7 @@ All others can use the CrossRef OpenURL service which provides citation counts, 
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>DOI<br/>Contributor(s)</td>
+<td valign="top" width=80%>doi<br/>Contributor(s)</td>
 </tr>
 <td valign="top" width=20%><strong>Other Attributes</strong></td>
 <td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Year<br/>Publication Type<br/>Citation Count</td>
@@ -47,8 +47,6 @@ All others can use the CrossRef OpenURL service which provides citation counts, 
 </table>
 
 ## Example Response
-
-
     <?xml version="1.0" encoding="UTF-8"?>
     <crossref_result version="2.0" xmlns="http://www.crossref.org/qrschema/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.crossref.org/qrschema/2.0 http://www.crossref.org/qrschema/crossref_query_output2.0.xsd">
       <query_result>
