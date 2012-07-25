@@ -23,8 +23,16 @@ CrossRef is a non-profit organization that enables cross-publisher citation link
 <td valign="top" width=80%>http://www.crossref.org/requestaccount/</td>
 </tr>
 <tr>
+<td valign="top" width=20%><strong>Restriction by IP Address</strong></td>
+<td valign="top" width=80%>no</td>
+</tr>
+<tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
 <td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>ALM Configuration</strong></td>
+<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
 </tr>
 </tbody>
 </table>
