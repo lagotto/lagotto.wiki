@@ -34,7 +34,7 @@ All others can use the CrossRef OpenURL service which provides citation counts, 
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>doi<br/>Contributor(s)</td>
+<td valign="top" width=80%>DOI<br/>Contributor(s)</td>
 </tr>
 <td valign="top" width=20%><strong>Other Attributes</strong></td>
 <td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Year<br/>Publication Type<br/>Citation Count</td>
