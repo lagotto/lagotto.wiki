@@ -33,8 +33,12 @@ All others can use the CrossRef OpenURL service which provides citation counts, 
 <td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
 </tr>
 <tr>
-<td valign="top" width=20%><strong>Provided Attributes</strong></td>
-<td valign="top" width=80%>DOI<br/>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Contributor(s)<br/>Volume<br/>Issue<br/>First Page<br/>Year<br/>Publication Type<br/>Citation Count</td>
+<tr>
+<td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
+<td valign="top" width=80%>DOI<br/>Contributor(s)<br/>Year</td>
+</tr>
+<td valign="top" width=20%><strong>Other Attributes</strong></td>
+<td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Publication Type<br/>Citation Count</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Limitations</strong></td>
