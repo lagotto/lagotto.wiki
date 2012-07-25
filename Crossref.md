@@ -1,84 +1,38 @@
-CrossRef is a non-profit organization that enables cross-publisher citation linking of the scholarly literature via Digital Object Identifiers (DOIs). CrossRef member organizations can use the **Cited-by** Linking service that provides basic information about the scholarly literature citing a particular DOI. All others can use the CrossRef OpenURL service which provides citation counts, but no information about the citing literature.
+CrossRef is a non-profit organization that enables cross-publisher citation linking of the scholarly literature via Digital Object Identifiers (DOIs). CrossRef member organizations can use the **Cited-by** Linking service that provides basic information about the scholarly literature citing a particular DOI. All others can use the CrossRef OpenURL service which provides citation counts, but no information about the citing literature. OpenURL support is not yet implemented in the ALM application.
 
+<table width=100% border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top" width=30%><strong>Protocol</strong></td>
+<td valign="top" width=70%>REST</td>
+</tr>
+<tr>
+<td valign="top" width=30%><strong>Format</strong></td>
+<td valign="top" width=70%>XML</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>Rate-limiting</strong></td>
+<td valign="top" width=80%>unknown</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>Authentication</strong></td>
+<td valign="top" width=80%>username and password</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>API URL</strong></td>
+<td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>API Registration URL</strong></td>
+<td valign="top" width=80%>http://www.crossref.org/requestaccount/</td>
+</tr>
+</tbody>
+</table>
 
+## Example Response
 
-## Example
-This example requires a username and password from participants in the [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html) service.
-
-    # Copyright (c) 2009-2010 by Public Library of Science, a non-profit corporation
-    # http://www.plos.org/
-    #
-    # Licensed under the Apache License, Version 2.0 (the "License");
-    # you may not use this file except in compliance with the License.
-    # You may obtain a copy of the License at
-    #
-    #     http://www.apache.org/licenses/LICENSE-2.0
-    #
-    # Unless required by applicable law or agreed to in writing, software
-    # distributed under the License is distributed on an "AS IS" BASIS,
-    # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    # See the License for the specific language governing permissions and
-    # limitations under the License.
-
-    class CrossRef < Source
-      include SourceHelper
-
-      def uses_username; true; end
-      def uses_password; true; end
-
-      def perform_query(article, options={})
-        raise(ArgumentError, "Crossref configuration requires username & password") \
-          if username.blank? or password.blank?
-
-        url = "http://doi.crossref.org/servlet/getForwardLinks?usr=" + username + "&pwd=" + password + "&doi="
-
-        Rails.logger.info "CrossRef query: #{url}"
-
-        get_xml(url + CGI.escape(article.doi), options) do |document|
-          document.root.namespaces.default_prefix = "x"
-          citations = []
-          document.find("//x:journal_cite").each do |cite|
-            citation = {}
-            %w[doi journal_title journal_abbreviation article_title volume issue first_page year].each do |a|
-              first = cite.find_first("x:#{a}")
-              if first
-                content = first.content
-                citation[a.intern] = content
-              end
-            end
-            if citation[:doi]
-              contributors_element = cite.find_first("x:contributors")
-              citation[:contributors] = extract_contributors(contributors_element) \
-                if contributors_element
-
-              citation[:uri] = DOI::to_url(citation[:doi])
-              citations << citation
-            end
-          end
-          citations
-        end
-      end
-
-    protected
-      def extract_contributors(contributors_element)
-        contributors = []
-        contributors_element.find("x:contributor").each do |c|
-          surname = c.find_first("x:surname")
-          surname = surname.content if surname
-          given_name = c.find_first("x:given_name")
-          given_name = given_name.content if given_name
-          given_name = given_name.split.map { |w| w.first.upcase }.join("") \
-            if given_name
-          contributor = [surname, given_name].compact.join(" ")
-          if c.attributes['first-author'] == 'true'
-            contributors.unshift contributor
-          else
-            contributors << contributor
-          end
-        end
-        contributors.join(", ")
-      end
-    end
+## Source Code
+The source code is available [here](https://github.com/articlemetrics/alm/blob/master/app/models/sources/cross_ref.rb) 
 
 ## Further Documentation
 * [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html)
