@@ -34,14 +34,14 @@ All others can use the CrossRef OpenURL service which provides citation counts, 
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>DOI<br/>Contributor(s)<br/>Year</td>
+<td valign="top" width=80%>DOI<br/>Contributor(s)</td>
 </tr>
 <td valign="top" width=20%><strong>Other Attributes</strong></td>
-<td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Publication Type<br/>Citation Count</td>
+<td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Year<br/>Publication Type<br/>Citation Count</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Limitations</strong></td>
-<td valign="top" width=80%>Publication date may be incomplete</td>
+<td valign="top" width=80%>Publication date may be incomplete<br/>No unique identifiers for contributors</td>
 </tr>
 </tbody>
 </table>
