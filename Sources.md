@@ -107,7 +107,7 @@ Please use the [Issue Tracker](https://github.com/articlemetrics/alm/issues) for
 </tbody>
 </table>
 
-Most sources return information about each individual event (citation, bookmark, etc.), and this information is summarized below. The exception are sources that don't return information about individual events for privacy reasons (all usage data, Facebook, Mendeley readers) or because of licensing reasons (Scopus, Web of Science).
+Most sources return information about each individual event (citation, bookmark, etc.), and this information is summarized below. The exception are sources that don't return information about individual events because of privacy (all usage data, Facebook, Mendeley readers) or for licensing reasons (Scopus, Web of Science).
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
