@@ -344,3 +344,8 @@ Examples:
   	    </citations>
   	  </source>
     </article>
+
+## Example users of the ALM API
+
+### rOpenSci
+The [rplos](https://github.com/ropensci/rplos) package for R uses the PLOS Search and PLOS ALM API.
