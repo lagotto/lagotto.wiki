@@ -64,6 +64,14 @@
 <td valign="top" width=15%>REST</td>
 <td valign="top" width=15%>unknown</td>
 </tr>
+<tr>
+<td valign="top" width=25%>Scopus</td>
+<td valign="top" width=15%>username<br/>password</td>
+<td valign="top" width=15%>yes</td>
+<td valign="top" width=15%>XML</td>
+<td valign="top" width=15%>SOAP</td>
+<td valign="top" width=15%>unknown</td>
+</tr>
 </tbody>
 </table>
 
