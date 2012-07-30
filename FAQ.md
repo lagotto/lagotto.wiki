@@ -7,8 +7,4 @@ In that console, execute the following line of code:
 
     >> u = User.create(:login => "admin", :email => "admin@example.org", :password => "adminadmin", :password_confirmation => "adminadmin")
 
-Then, if you do
-
-    >> User.all
-
-it'll show you all user objects. If the user object isn't in the list, most likely the password was rejected. Passwords need to be at least 6 characters.
+Then, if you do `>> User.all` it'll show you all user objects. If the user object isn't in the list, most likely the password was rejected. Passwords need to be at least 6 characters.
