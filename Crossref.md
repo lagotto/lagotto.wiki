@@ -1,6 +1,6 @@
 CrossRef is a non-profit organization that enables cross-publisher citation linking of the scholarly literature via Digital Object Identifiers (DOIs). CrossRef member organizations can use the **Cited-by** Linking service that provides basic information about the scholarly literature citing a particular DOI. 
 
-All others can use the CrossRef OpenURL service which provides citation counts, but no information about the citing literature. OpenURL support is not yet implemented in the ALM application.
+All others can use the CrossRef **OpenURL** service which provides citation counts, but no information about the citing literature. CrossRef OpenURL support is not yet implemented in the ALM application.
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
