@@ -9,6 +9,17 @@ All others can use the CrossRef **OpenURL** service which provides citation coun
 <td valign="top" width=70%>crossref</td>
 </tr>
 <tr>
+<td valign="top" width=20%><strong>ALM Configuration</strong></td>
+<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>ALM Core Attributes</strong></td>
+<td valign="top" width=80%>DOI<br/>Contributor(s)</td>
+</tr>
+<td valign="top" width=20%><strong>ALM Other Attributes</strong></td>
+<td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Year<br/>Publication Type<br/>Citation Count</td>
+</tr>
+<tr>
 <td valign="top" width=30%><strong>Protocol</strong></td>
 <td valign="top" width=70%>REST</td>
 </tr>
@@ -31,17 +42,6 @@ All others can use the CrossRef **OpenURL** service which provides citation coun
 <tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
 <td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
-</tr>
-<tr>
-<td valign="top" width=20%><strong>ALM Configuration</strong></td>
-<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
-</tr>
-<tr>
-<td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>DOI<br/>Contributor(s)</td>
-</tr>
-<td valign="top" width=20%><strong>Other Attributes</strong></td>
-<td valign="top" width=80%>ISSN<br/>Journal Title<br/>Journal Abbreviation<br/>Title<br/>Volume<br/>Issue<br/>First Page<br/>Year<br/>Publication Type<br/>Citation Count</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Limitations</strong></td>
