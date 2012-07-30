@@ -347,5 +347,10 @@ Examples:
 
 ## Example users of the ALM API
 
+A number of applications using the ALM API participated in the [PLOS/Mendeley Binary Battle](http://api.plos.org/2011/11/30/winners-of-the-mendeleyplos-api-binary-battle/).
+
+### Total Impact
+[Total Impact](http://total-impact.org) aggregates altmetrics diverse impacts from your articles, datasets, blog posts, and more.
+
 ### rOpenSci
 The [rplos](https://github.com/ropensci/rplos) package for R uses the PLOS Search and PLOS ALM API.
