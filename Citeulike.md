@@ -3,6 +3,21 @@ CiteULike is a free social bookmarking service for scholarly content.
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
+<td valign="top" width=30%><strong>ALM Name</strong></td>
+<td valign="top" width=70%>citeulike</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>ALM Configuration</strong></td>
+<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>ALM Core Attributes</strong></td>
+<td valign="top" width=80%>url<br/>contributor (as username)<br/>date (as post_time)</td>
+</tr>
+<td valign="top" width=20%><strong>ALM Other Attributes</strong></td>
+<td valign="top" width=80%>tag</td>
+</tr>
+<tr>
 <td valign="top" width=30%><strong>Protocol</strong></td>
 <td valign="top" width=70%>REST</td>
 </tr>
@@ -25,17 +40,6 @@ CiteULike is a free social bookmarking service for scholarly content.
 <tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
 <td valign="top" width=80%>http://www.citeulike.org/api/posts/for/doi/DOI</td>
-</tr>
-<tr>
-<td valign="top" width=20%><strong>ALM Configuration</strong></td>
-<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
-</tr>
-<tr>
-<td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>url<br/>username<br/>post_time</td>
-</tr>
-<td valign="top" width=20%><strong>Other Attributes</strong></td>
-<td valign="top" width=80%>tag</td>
 </tr>
 </tbody>
 </table>
