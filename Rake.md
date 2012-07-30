@@ -1,4 +1,4 @@
-There are several ALM-specific rake tasks that help administer the ALM application.
+There are several ALM-specific rake tasks that help with administration of the ALM application.
 
 ### db_update.rake
     rake db:update [DOI=doi] [LIMIT=0] [LAZY=1] [SOURCE=name] [RAISE_ON_ERROR=0] [VERBOSE=0]
@@ -83,19 +83,20 @@ Monitor workers: check every two hours that workers are still running.
 
 ### queue.rake
 
-### fake_update.rake
+    rake queue:SOURCE
 
-    rake db:update:fake [DOI=10.1371/bogus]
+Queue all articles for the given source.
 
-Generates a fake historical retrievals for a DOI (the DOI passed in should be a fake one) -- for development.
-source_config.rake
+    rake queue:single_job[DOI,SOURCE]
 
-    rake db:source_config
+Queue job for given DOI and SOURCE.
 
-Dumps the configuration parameters for all configured sources.
+    rake queue:all_jobs[SOURCE]
+
+Queue all jobs for given SOURCE.
 
 ### wsdl_scopus.rake
 
     rake wsdl:scopus
 
-Re-generates the Ruby code that handles Scopus. These files are then checked into subversion like the rest of the code. This task will need to be run if if Scopus changes their API.
+Re-generates the Ruby code that handles Scopus. This task will need to be run if if Scopus changes their API.
