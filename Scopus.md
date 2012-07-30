@@ -1,4 +1,4 @@
-Scopus is an abstract and citation database of the research literature and quality web sources run by Elsevier.
+Scopus is an abstract and citation database of the research literature and quality web sources run by Elsevier. Support for the REST version of the Scopus API is planned.
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
