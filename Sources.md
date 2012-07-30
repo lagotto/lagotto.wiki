@@ -16,6 +16,12 @@ The ALM application provides a number of public sources. Most sources require a 
 ### Social Networks
 * [Facebook](https://github.com/articlemetrics/alm/wiki/facebook)
 
+### Private Sources
+* PLOS Usage Stats
+* PubMed Central Usage Stats
+* Twitter
+* Web of Science
+
 ### Planned Sources
 * Wikipedia
 * Microsoft Academic Search
@@ -100,6 +106,8 @@ The ALM sources not listed here either use an internal application (PLOS Usage S
 </tr>
 </tbody>
 </table>
+
+Most sources return information about each individual event (citation, bookmark, etc.), and this information is summarized below. The exception are sources that don't return information about individual events for privacy reasons (all usage data, Facebook, Mendeley readers) or because of licensing reasons (Scopus, Web of Science).
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
