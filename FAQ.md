@@ -1,3 +1,18 @@
+Please add questions that are not listed here to the [Issue Tracker](https://github.com/articlemetrics/alm/issues).
+
+## What other applications are using the ALM code?
+
+### [ScienceCard](http://sciencecard.org) 
+ScienceCard is a web service that collects all scientific works published by an author and displays their aggregate work-level metrics. 
+
+## What other services provide Article-Level Metrics?
+Article-Level Metrics is a very dynamic area, as of August 2012 the following organizations provide ALM data:
+
+* [altmetric.com](http://altmetric.com)
+* [Total Impact](http://total-impact.org)
+* [Plum Analytics](http://www.plumanalytics.com)
+
+
 ## How do I create more than one user?
 The first admin user can be created by attempting to login. If you need to create additional users, you can do so from the console:
 
@@ -8,8 +23,3 @@ In that console, execute the following line of code:
     >> u = User.create(:login => "admin", :email => "admin@example.org", :password => "adminadmin", :password_confirmation => "adminadmin")
 
 Then, if you do `>> User.all` it'll show you all user objects. If the user object isn't in the list, most likely the password was rejected. Passwords need to be at least 6 characters.
-
-## What other applications are using the ALM code?
-
-### [ScienceCard](http://sciencecard.org) 
-ScienceCard is a web service that collects all scientific works published by an author and displays their aggregate work-level metrics. 
