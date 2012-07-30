@@ -148,6 +148,15 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=12%>&nbsp;</td>
 </tr>
 <tr>
+<td valign="top" width=28%>Nature Blogs</td>
+<td valign="top" width=12%>id</td>
+<td valign="top" width=12%>url</td>
+<td valign="top" width=12%>published_at</td>
+<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=12%>title<br/>blog_title<br/>blog_url</td>
+</tr>
+<tr>
 <td valign="top" width=28%>PubMed Central Citations</td>
 <td valign="top" width=12%>pmcid</td>
 <td valign="top" width=12%>pmcid</td>
