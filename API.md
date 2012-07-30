@@ -246,7 +246,7 @@ Examples:
       <article doi="10.1002/bies.20599" title="Evolution of size and pattern in the social amoebas" pub_med="17563079" pub_med_central="3045520" events_count="22" published="2007-07-01 00:00:00 -0700">
       </article>
       ...
-    </articles>`
+    </articles>
 
 [http://alm.plos.org/articles.json](http://alm.plos.org/articles.json)
 
