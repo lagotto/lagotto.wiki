@@ -13,7 +13,7 @@ The delayed_job background processes are started with
 
     bundle exec rake workers:start_all
 
-### Using a Platform as a Service (PaaS) provider
+## Using a Platform as a Service (PaaS) provider
 The ALM application can be installed has a hosted solution with a PaaS provider. This is the quickest strategy to get the application up and running.
 
 * [Heroku](http://www.heroku.com)
@@ -22,7 +22,7 @@ The ALM application can be installed has a hosted solution with a PaaS provider.
 
 Several providers provide hosting for CouchDB, including [Cloudant](https://cloudant.com).
 
-### Using Vagrant/Chef
+## Using Vagrant/Chef
 This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
     
     git clone git://github.com/articlemetrics/alm.git alm
