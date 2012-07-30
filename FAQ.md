@@ -18,7 +18,7 @@ Then, if you do `>> User.all` it'll show you all user objects. If the user objec
 Several videos and presentations are available at the [PLOS ALM website](http://article-level-metrics.plos.org/videos).
 
 ### What other applications are using the ALM code?
-* [ScienceCard](http://sciencecard.org) is a web service that collects all scientific works published by an author and displays their aggregate work-level metrics. 
+* [ScienceCard](http://sciencecard.org) - a web service that collects all scientific works published by an author and displays their aggregate work-level metrics
 
 ### What other services provide Article-Level Metrics?
 Article-Level Metrics is a very dynamic area, as of August 2012 the following organizations also provide ALM data:
