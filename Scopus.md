@@ -1,3 +1,4 @@
+Scopus is an abstract and citation database of the research literature and quality web sources run by Elsevier.
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
