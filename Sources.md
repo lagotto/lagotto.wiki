@@ -41,6 +41,14 @@
 <td valign="top" width=15%>150/hour</td>
 </tr>
 <tr>
+<td valign="top" width=25%>Nature Blogs</td>
+<td valign="top" width=15%>API key</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>JSON</td>
+<td valign="top" width=15%>REST</td>
+<td valign="top" width=15%>2/sec<br/>5,000/day</td>
+</tr>
+<tr>
 <td valign="top" width=25%>PubMed Central Citations</td>
 <td valign="top" width=15%>no</td>
 <td valign="top" width=15%>no</td>
