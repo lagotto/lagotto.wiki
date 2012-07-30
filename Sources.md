@@ -25,8 +25,16 @@
 <td valign="top" width=15%>unknown</td>
 </tr>
 <tr>
+<td valign="top" width=25%>Facebook</td>
+<td valign="top" width=15%>OAuth 2.0</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>JSON</td>
+<td valign="top" width=15%>REST</td>
+<td valign="top" width=15%>varies</td>
+</tr>
+<tr>
 <td valign="top" width=25%>Mendeley</td>
-<td valign="top" width=15%>api key</td>
+<td valign="top" width=15%>OAuth 1.0</td>
 <td valign="top" width=15%>no</td>
 <td valign="top" width=15%>JSON</td>
 <td valign="top" width=15%>REST</td>
