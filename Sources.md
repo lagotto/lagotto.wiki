@@ -9,7 +9,7 @@
 <td valign="top" width=15%><strong>Rate-limiting</strong></td>
 </tr>
 <tr>
-<td valign="top" width=25%>[CiteULike](/articlemetrics/alm/wiki/citeulike)</td>
+<td valign="top" width=25%>CiteULike</td>
 <td valign="top" width=15%>no</td>
 <td valign="top" width=15%>no</td>
 <td valign="top" width=15%>XML</td>
@@ -23,6 +23,14 @@
 <td valign="top" width=15%>XML</td>
 <td valign="top" width=15%>REST</td>
 <td valign="top" width=15%>unknown</td>
+</tr>
+<tr>
+<td valign="top" width=25%>Mendeley</td>
+<td valign="top" width=15%>api key</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>JSON</td>
+<td valign="top" width=15%>REST</td>
+<td valign="top" width=15%>150/hour</td>
 </tr>
 <tr>
 <td valign="top" width=25%>PubMed Central Citations</td>
