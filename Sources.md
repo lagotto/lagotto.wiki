@@ -112,76 +112,68 @@ Most sources return information about each individual event (citation, bookmark,
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
-<td valign="top" width=28%><strong>Name</strong></td>
-<td valign="top" width=12%><strong>ID</strong></td>
-<td valign="top" width=12%><strong>URL</strong></td>
-<td valign="top" width=12%><strong>Date</strong></td>
-<td valign="top" width=12%><strong>Contributor</strong></td>
-<td valign="top" width=12%><strong>Text</strong></td>
-<td valign="top" width=12%><strong>Other</strong></td>
+<td valign="top" width=25%><strong>Name</strong></td>
+<td valign="top" width=15%><strong>ID</strong></td>
+<td valign="top" width=15%><strong>URL</strong></td>
+<td valign="top" width=15%><strong>Date</strong></td>
+<td valign="top" width=15%><strong>Contributor</strong></td>
+<td valign="top" width=15%><strong>Other</strong></td>
 </tr>
 <tr>
-<td valign="top" width=28%>CiteULike</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>url</td>
-<td valign="top" width=12%>post_time</td>
-<td valign="top" width=12%>username</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>tag</td>
+<td valign="top" width=25%>CiteULike</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>url</td>
+<td valign="top" width=15%>post_time</td>
+<td valign="top" width=15%>username</td>
+<td valign="top" width=15%>tag</td>
 </tr>
 <tr>
-<td valign="top" width=28%>CrossRef</td>
-<td valign="top" width=12%>doi</td>
-<td valign="top" width=12%>doi</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>contributor(s)</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>ISSN<br/>journal title<br/>journal abbreviation<br/>title<br/>volume<br/>issue<br/>first page<br/>year<br/>publication type<br/>citation count</td>
+<td valign="top" width=25%>CrossRef</td>
+<td valign="top" width=15%>doi</td>
+<td valign="top" width=15%>doi</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>contributor(s)</td>
+<td valign="top" width=15%>ISSN<br/>journal title<br/>journal abbreviation<br/>title<br/>volume<br/>issue<br/>first page<br/>year<br/>publication type<br/>citation count</td>
 </tr>
 <tr>
-<td valign="top" width=28%>Mendeley Groups</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>date_added</td>
-<td valign="top" width=12%>profile_id</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>group_id</td>
+<td valign="top" width=25%>Mendeley Groups</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>date_added</td>
+<td valign="top" width=15%>profile_id</td>
+<td valign="top" width=15%>group_id</td>
 </tr>
 <tr>
-<td valign="top" width=28%>Nature Blogs</td>
-<td valign="top" width=12%>id</td>
-<td valign="top" width=12%>url</td>
-<td valign="top" width=12%>published_at</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>title<br/>blog title<br/>blog url</td>
+<td valign="top" width=25%>Nature Blogs</td>
+<td valign="top" width=15%>id</td>
+<td valign="top" width=15%>url</td>
+<td valign="top" width=15%>published_at</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>title<br/>blog title<br/>blog url</td>
 </tr>
 <tr>
-<td valign="top" width=28%>PubMed Central Citations</td>
-<td valign="top" width=12%>pmcid</td>
-<td valign="top" width=12%>pmcid</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=25%>PubMed Central Citations</td>
+<td valign="top" width=15%>pmcid</td>
+<td valign="top" width=15%>pmcid</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>&nbsp;</td>
 </tr>
 <tr>
-<td valign="top" width=28%>Research Blogging</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>post_URL</td>
-<td valign="top" width=12%>published_date</td>
-<td valign="top" width=12%>blogger_name</td>
-<td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>post_title<br/>blog_name<br/>received_date</td>
+<td valign="top" width=25%>Research Blogging</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>post_URL</td>
+<td valign="top" width=15%>published_date</td>
+<td valign="top" width=15%>blogger_name</td>
+<td valign="top" width=15%>post_title<br/>blog_name<br/>received_date</td>
 </tr>
 <tr>
-<td valign="top" width=28%>Twitter</td>
-<td valign="top" width=12%>id</td>
-<td valign="top" width=12%>url</td>
-<td valign="top" width=12%>created_at</td>
-<td valign="top" width=12%>username</td>
-<td valign="top" width=12%>text</td>
-<td valign="top" width=12%>user_profile_image</td>
+<td valign="top" width=25%>Twitter</td>
+<td valign="top" width=15%>id</td>
+<td valign="top" width=15%>url</td>
+<td valign="top" width=15%>created_at</td>
+<td valign="top" width=15%>username</td>
+<td valign="top" width=15%>text<br/>user_profile_image</td>
 </tr>
 </tbody>
 </table>
