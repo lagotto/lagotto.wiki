@@ -118,7 +118,7 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=12%><strong>Date</strong></td>
 <td valign="top" width=12%><strong>Contributor</strong></td>
 <td valign="top" width=12%><strong>Text</strong></td>
-<td valign="top" width=12%><strong>Other Attributes</strong></td>
+<td valign="top" width=12%><strong>Other</strong></td>
 </tr>
 <tr>
 <td valign="top" width=28%>CiteULike</td>
@@ -155,6 +155,15 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=12%>blogger_name</td>
 <td valign="top" width=12%>&nbsp;</td>
 <td valign="top" width=12%>post_title<br/>blog_name<br/>received_date</td>
+</tr>
+<tr>
+<td valign="top" width=28%>Twitter</td>
+<td valign="top" width=12%>id</td>
+<td valign="top" width=12%>url</td>
+<td valign="top" width=12%>created_at</td>
+<td valign="top" width=12%>username</td>
+<td valign="top" width=12%>text</td>
+<td valign="top" width=12%>user_profile_image</td>
 </tr>
 </tbody>
 </table>
