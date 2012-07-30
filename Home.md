@@ -6,14 +6,8 @@ We hope that Article-Level Metrics will become a powerful and transparent way of
 
 For more information on how PLoS uses Article-Level Metrics, see [http://article-level-metrics.plos.org/](http://article-level-metrics.plos.org/).
 
-## Details
 
-Read the following pages to get started:
-
-* [Install](https://github.com/articlemetrics/alm/wiki/Install)
 * [Capistrano](https://github.com/articlemetrics/alm/wiki/Capistrano)
-
-* [Development](https://github.com/articlemetrics/alm/wiki/Development)
 
 ## Information
 * [Data Analysis and Evaluation](https://github.com/articlemetrics/alm/wiki/Data-Analysis-and-Evaluation)
