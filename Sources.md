@@ -11,7 +11,6 @@ The ALM application provides a number of public sources. Most sources require a 
 
 ### Social Bookmarking
 * [CiteULike](https://github.com/articlemetrics/alm/wiki/citeulike)
-* [Connotea](https://github.com/articlemetrics/alm/wiki/connotea)
 * [Mendeley](https://github.com/articlemetrics/alm/wiki/mendeley)
 
 ### Social Networks
