@@ -1,6 +1,35 @@
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
+<td valign="top" width=25%><strong>Name</strong></td>
+<td valign="top" width=15%><strong>Authentication</strong></td>
+<td valign="top" width=15%><strong>Restriction by IP</strong></td>
+<td valign="top" width=15%><strong>Format</strong></td>
+<td valign="top" width=15%><strong>Protocol</strong></td>
+<td valign="top" width=15%><strong>Rate-limiting</strong></td>
+</tr>
+<tr>
+<td valign="top" width=25%>CiteULike</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>XML</td>
+<td valign="top" width=15%>REST</td>
+<td valign="top" width=15%>unknown</td>
+</tr>
+<tr>
+<td valign="top" width=25%>CrossRef</td>
+<td valign="top" width=15%>Username<br/>Password</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>XML</td>
+<td valign="top" width=15%>REST</td>
+<td valign="top" width=15%>unknown</td>
+</tr>
+</tbody>
+</table>
+
+<table width=100% border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
 <td valign="top" width=20%><strong>Name</strong></td>
 <td valign="top" width=10%><strong>Authentication</strong></td>
 <td valign="top" width=10%><strong>Format</strong></td>
