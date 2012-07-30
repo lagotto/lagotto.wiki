@@ -239,13 +239,11 @@ Examples:
 
 [http://alm.plos.org/articles.xml](http://alm.plos.org/articles.xml)
 
+    <?xml version="1.0" encoding="UTF-8"?>
     <articles type="array">
-      <article title="Making the right connections: biological networks in the light of evolution"
-        doi="10.1002/bies.200900043" 
-        pub_med_central="2962804" 
-        published="Wed Dec 31 00:00:00 -0800 1969"
-        events_count="7" 
-        pub_med="19722181">
+      <article doi="10.1002/bies.200900043" title="Making the right connections: biological networks in the light of evolution" pub_med="19722181" pub_med_central="2962804" events_count="13" published="2009-10-01 00:00:00 -0700">
+      </article>
+      <article doi="10.1002/bies.20599" title="Evolution of size and pattern in the social amoebas" pub_med="17563079" pub_med_central="3045520" events_count="22" published="2007-07-01 00:00:00 -0700">
       </article>
       ...
     </articles>`
@@ -286,64 +284,65 @@ Examples:
 
 [http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?events=1](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?events=1)
 
-    <article title="Bioinformatics Education?Perspectives and Challenges" doi="10.1371/journal.pcbi.0010052"
-      pub_med="16322761" 
-      pub_med_central="1289384" 
-      events_count="3"
-      published="Fri Nov 25 00:00:00 -0800 2005">
-      <source source="CrossRef" count="1" updated_at="2009-01-04 14:05:54 -0800">
-        <citations>
-          <citation uri="http://dx.doi.org/10.1002/bmb.20217">
-            <volume>36</volume>
-            <doi>10.1002/bmb.20217</doi>
-            <first_page>325</first_page>
-            <journal_title>Biochemistry and Molecular Biology Education</journal_title>
-            <year>2008</year>
-            <contributors>Floriano WB</contributors>
-            <uri>http://dx.doi.org/10.1002/bmb.20217</uri>
-            <journal_abbreviation>Biochem. Mol. Biol. Educ.</journal_abbreviation>
-            <article_title>A portable bioinformatics course for upper-division undergraduate curriculum in sciences
-            </article_title>
-            <issue>5</issue>
-          </citation>
-        </citations>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <article doi="10.1371/journal.pcbi.0010052" title="Bioinformatics Education—Perspectives and Challenges" pub_med="16322761" pub_med_central="1289384" events_count="26" published="2005-11-25 00:00:00 -0800">
+      <source source="Bloglines" updated_at="2009-03-30 14:05:17 UTC" count="0">
       </source>
-      <source source="Connotea" public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
-          updated_at="2009-03-20 02:02:01 -0700" search_url="http://www.connotea.org/" count="2">
-        <citations>
-          <citation uri="http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a">
-            <uri>http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a</uri>
-          </citation>
-          <citation uri="http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17">
-            <uri>http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17</uri>
-          </citation>
-        </citations>
+      <source source="CiteULike" updated_at="2012-07-15 06:39:05 UTC" count="4" public_url="http://www.citeulike.org/doi/10.1371/journal.pcbi.0010052">
+      <events>
+        <event>
+          <event>
+            <post-time>2012-05-16 18:07:21</post-time>
+            <articleid>3496747</articleid>
+            <username>heathervincent</username>
+            <tags>teaching</tags>
+            <link>
+              <url>http://www.citeulike.org/user/heathervincent/article/3496747</url>
+            </link>
+          </event>
+          <event-url>http://www.citeulike.org/user/heathervincent/article/3496747</event-url>
+        </event>
+        <event>
+          <event>
+            <post-time>2008-12-03 06:33:47</post-time>
+            <articleid>3739250</articleid>
+            <username>mlangill</username>
+            <tags>bioinformatics, connotea, education</tags>
+            <link>
+              <url>http://www.citeulike.org/user/mlangill/article/3739250</url>
+            </link>
+          </event>
+          <event-url>http://www.citeulike.org/user/mlangill/article/3739250</event-url>
+        </event>
+        ...
+      </article>
+      ...
+    </articles>
+
+[http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Citeulike](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Citeulike)
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <article doi="10.1371/journal.pcbi.0010052" title="Bioinformatics Education—Perspectives and Challenges" pub_med="16322761" pub_med_central="1289384" events_count="26" published="2005-11-25 00:00:00 -0800">
+      <source source="Bloglines" updated_at="2009-03-30 14:05:17 UTC" count="0">
       </source>
-    </article>`
-
-[http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Connotea](http://alm.plos.org/articles/info:doi%2F10.1371%2Fjournal.pcbi.0010052.xml?citations=1&source=Connotea)
-
-  	<article title="Bioinformatics Education?Perspectives and Challenges" 
-      doi="10.1371/journal.pcbi.0010052"
-      pub_med_central="1289384" 
-      published="Fri Nov 25 00:00:00 -0800 2005"
-      events_count="2" 
-      pub_med="16322761">
-  	  <source public_url="http://www.connotea.org/uri/fd29070c7e006ca35afe2e22a5ad0e0a"
-  	    updated_at="2009-03-20 02:02:01 -0700" 
-  	    search_url="http://www.connotea.org/" 
-        count="2" 
-  	    source="Connotea">
-  	    <citations>
-  	      <citation uri="http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a">
-  	        <uri>http://www.connotea.org/user/krmessner/uri/fd29070c7e006ca35afe2e22a5ad0e0a</uri>
-  	      </citation>
-  	      <citation uri="http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17">
-  	        <uri>http://www.connotea.org/user/morgan/uri/f3ffbd6a9f731d7bd7ed7eebc5e76f17</uri>
-  	      </citation>
-  	    </citations>
-  	  </source>
-    </article>
+      <source source="CiteULike" updated_at="2012-07-15 06:39:05 UTC" count="4" public_url="http://www.citeulike.org/doi/10.1371/journal.pcbi.0010052">
+      <events>
+        <event>
+          <event>
+            <post-time>2012-05-16 18:07:21</post-time>
+            <articleid>3496747</articleid>
+            <username>heathervincent</username>
+            <tags>teaching</tags>
+            <link>
+              <url>http://www.citeulike.org/user/heathervincent/article/3496747</url>
+            </link>
+          </event>
+          <event-url>http://www.citeulike.org/user/heathervincent/article/3496747</event-url>
+        </event>
+        ...
+      </article>
+      ...
+    </articles>
 
 ## Example users of the ALM API
 
