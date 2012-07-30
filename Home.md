@@ -5,10 +5,3 @@ The Ruby application Article-Level Metrics was started in March 2009. It allows 
 We hope that Article-Level Metrics will become a powerful and transparent way of measuring the impact that individual articles have on the scientific and the wider community.
 
 For more information on how PLoS uses Article-Level Metrics, see [http://article-level-metrics.plos.org/](http://article-level-metrics.plos.org/).
-
-
-* [Capistrano](https://github.com/articlemetrics/alm/wiki/Capistrano)
-
-## Information
-* [Data Analysis and Evaluation](https://github.com/articlemetrics/alm/wiki/Data-Analysis-and-Evaluation)
-* [Videos](https://github.com/articlemetrics/alm/wiki/Videos)
