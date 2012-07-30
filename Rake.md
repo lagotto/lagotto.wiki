@@ -1,4 +1,4 @@
-There are several ALM-specific rake tasks and they're all in lib/tasks/*:
+There are several ALM-specific rake tasks that help administer the ALM application.
 
 ### db_update.rake
     rake db:update [DOI=doi] [LIMIT=0] [LAZY=1] [SOURCE=name] [RAISE_ON_ERROR=0] [VERBOSE=0]
@@ -49,9 +49,9 @@ Bulk-load a file consisting of DOIs, one per line. it'll ignore (but count) inva
 
 Format for import file: 
 
-    DOI Date(YYYY-MM-DD) Volume Issue Title
+    DOI Date(YYYY-MM-DD) Title
 
-doi_import splits on white space for the first 4 elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
+doi_import splits on white space for the first two elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
 
 ### fake_update.rake
 
