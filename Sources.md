@@ -136,7 +136,7 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=12%>&nbsp;</td>
 <td valign="top" width=12%>contributor(s)</td>
 <td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=12%>ISSN<br/>journal title<br/>journal abbreviation<br/>title<br/>volume<br/>issue<br/>first page<br/>year<br/>publication type<br/>citation count</td>
 </tr>
 <tr>
 <td valign="top" width=28%>Mendeley Groups</td>
@@ -154,7 +154,7 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=12%>published_at</td>
 <td valign="top" width=12%>&nbsp;</td>
 <td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>title<br/>blog_title<br/>blog_url</td>
+<td valign="top" width=12%>title<br/>blog title<br/>blog url</td>
 </tr>
 <tr>
 <td valign="top" width=28%>PubMed Central Citations</td>
