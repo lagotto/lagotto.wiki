@@ -1,46 +1,5 @@
 There are several ALM-specific rake tasks that help with administration of the ALM application.
 
-### db_update.rake
-    rake db:update [DOI=doi] [LIMIT=0] [LAZY=1] [SOURCE=name] [RAISE_ON_ERROR=0] [VERBOSE=0]
-
-Update articles from sources. Options:
-* `DOI=doi` Updates a single article. The given article must already exist in the database.
-* `LIMIT=n` If specified and non-zero, will only update that many articles (the default, 0, means "all")
-* `LAZY=0` If LAZY=0, stale and non-stale articles will be updated
-* `SOURCE=name` If specified, articles will be updated using only this source
-* `RAISE_ON_ERROR=1` Stops on first failure
-* `VERBOSE=1` Noiser than usual
-
-    rake db:update:all [LIMIT=0] [SOURCE=name] [RAISE_ON_ERROR=0] [VERBOSE=0]
-
-Stale and non-stale articles will be updated. (Assumes `LAZY=0`.)
-
-    rake db:update:one DOI=doi [LAZY=1] [SOURCE=name] [RAISE_ON_ERROR=0] [VERBOSE=0]
-
-Updates a given article. The given article must already exist in the database.
-
-    rake db:update:count
-
-Returns a count of stale articles.
-
-    rake db:update:reset
-
-Mark all articles as stale. (Sets the `retrieved_a` column on articles and retrievals tables to be 01/01/1970)
-
-    rake db:update:reset_all
-
-Discard all retrievals from all sources and mark all articles as stale. (Deletes all rows from retrievals, citations and histories tables. Sets the `retrieved_at` column on articles table to be 01/01/1970)
-
-    rake db:update:reenable
-
-Reenable all disabled sources.
-
-    rake db:update:dup_check [CLEANUP=1]
-
-Scans the database for duplicate citations.
-
-* `CLEANUP=1` The duplicate citation will be deleted and the citation count (on histories table) will be updated.
-
 ### doi_import.rake
 
     rake doi_import <DOI_DUMP
@@ -54,6 +13,32 @@ Format for import file:
 doi_import splits on white space for the first two elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
 
 ### migrate_data.rake
+
+    rake migrate_data[OLD_DATABASE]
+
+Migrate ALM from another database.
+
+    rake migrate_retrieval_data[SOURCE, OLD_DATABASE]
+
+Migrate ALM from another database for a given source.
+
+    rake migrate_retrieval_data_with_count[SOURCE, OLD_DATABASE]
+
+Migrate ALM from another database for a given source that only stores counts.
+
+### queue.rake
+
+    rake queue:SOURCE
+
+Queue all articles for the given source.
+
+    rake queue:single_job[DOI,SOURCE]
+
+Queue job for given DOI and SOURCE.
+
+    rake queue:all_jobs[SOURCE]
+
+Queue all jobs for given SOURCE.
 
 ### workers.rake
 
@@ -80,20 +65,6 @@ Stop workers for a given source queue.
     rake workers:monitor
 
 Monitor workers: check every two hours that workers are still running.
-
-### queue.rake
-
-    rake queue:SOURCE
-
-Queue all articles for the given source.
-
-    rake queue:single_job[DOI,SOURCE]
-
-Queue job for given DOI and SOURCE.
-
-    rake queue:all_jobs[SOURCE]
-
-Queue all jobs for given SOURCE.
 
 ### wsdl_scopus.rake
 
