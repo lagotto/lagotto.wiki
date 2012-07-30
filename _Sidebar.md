@@ -1,1 +1,5 @@
-[[Home]] | [[Installation]] | [[Sources]] | [[API]] | [[Rake]] | [[FAQ]]
+* [[Installation]]
+* [[Sources]]
+* [[API]]
+* [[Rake]]
+* [[FAQ]]
