@@ -1,4 +1,4 @@
-The following sources are included in the ALM application:
+The ALM application provides a number of public sources. Most sources require a user account with the service (see table below).
 
 ### Citations
 * [CrossRef](https://github.com/articlemetrics/alm/wiki/crossref)
@@ -14,10 +14,17 @@ The following sources are included in the ALM application:
 * [Connotea](https://github.com/articlemetrics/alm/wiki/connotea)
 * [Mendeley](https://github.com/articlemetrics/alm/wiki/mendeley)
 
-## Social Networks
+### Social Networks
 * [Facebook](https://github.com/articlemetrics/alm/wiki/facebook)
 
-## The following table gives an overview
+### Planned Sources
+* Wikipedia
+* Microsoft Academic Search
+* Google+
+* CiteXplore
+
+The ALM sources not listed here either use an internal application (PLOS Usage Stats, PubMed Central Usage Stats, Twitter) or require a contract with the provider (Web of Science). Please use the [Issue Tracker](https://github.com/articlemetrics/alm/issues) for questions or feedback regarding sources.
+
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
