@@ -139,6 +139,15 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=12%>&nbsp;</td>
 </tr>
 <tr>
+<td valign="top" width=28%>Mendeley Groups</td>
+<td valign="top" width=12%>group_id</td>
+<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=12%>date_added</td>
+<td valign="top" width=12%>profile_id</td>
+<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=12%>&nbsp;</td>
+</tr>
+<tr>
 <td valign="top" width=28%>PubMed Central Citations</td>
 <td valign="top" width=12%>pmcid</td>
 <td valign="top" width=12%>pmcid</td>
