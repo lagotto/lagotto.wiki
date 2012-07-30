@@ -44,6 +44,17 @@
 <td valign="top" width=10%>&nbsp;</td>
 <td valign="top" width=10%>&nbsp;</td>
 </tr>
+<tr>
+<td valign="top" width=20%>Research Blogging</td>
+<td valign="top" width=10%>Username<br/>Password</td>
+<td valign="top" width=10%>XML</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>post_URL</td>
+<td valign="top" width=10%>published_date</td>
+<td valign="top" width=10%>blogger_name</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>post_title<br/>blog_name<br/>received_date</td>
+</tr>
 </tbody>
 </table>
 
