@@ -1,7 +1,7 @@
 Please add questions that are not listed here to the [Issue Tracker](https://github.com/articlemetrics/alm/issues).
 
 ## Where can I ask questions regarding the ALM application?
-Please create an issue in the [Issue Tracker]{https://github.com/articlemetrics/alm/issues) or ask your question in the [PLOS API Developer Google Group](https://groups.google.com/forum/?fromgroups#!forum/plos-api-developers).
+Please create an issue in the [Issue Tracker](https://github.com/articlemetrics/alm/issues) or ask your question in the [PLOS API Developer Google Group](https://groups.google.com/forum/?fromgroups#!forum/plos-api-developers).
 
 ## How do I create more than one user?
 The first admin user can be created by attempting to login. If you need to create additional users, you can do so from the console:
