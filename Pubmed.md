@@ -12,7 +12,7 @@ PubMed Central is a free full-text archive of biomedical and life sciences journ
 </tr>
 <tr>
 <td valign="top" width=20%><strong>ALM Core Attributes</strong></td>
-<td valign="top" width=80%>pmcid</td>
+<td valign="top" width=80%>id (as pmcid)<br/>url as (http://www.ncbi.nlm.nih.gov/pmc/articles/PMCID)</td>
 </tr>
 <td valign="top" width=20%><strong>ALM Other Attributes</strong></td>
 <td valign="top" width=80%>none</td>
