@@ -2,23 +2,47 @@
 <tbody>
 <tr>
 <td valign="top" width=20%><strong>Name</strong></td>
-<td valign="top" width=10%><strong>Count</strong></td>
+<td valign="top" width=10%><strong>Authentication</strong></td>
+<td valign="top" width=10%><strong>Format</strong></td>
 <td valign="top" width=10%><strong>ID</strong></td>
 <td valign="top" width=10%><strong>URL</strong></td>
 <td valign="top" width=10%><strong>Date</strong></td>
 <td valign="top" width=10%><strong>Contributor</strong></td>
 <td valign="top" width=10%><strong>Text</strong></td>
-<td valign="top" width=20%><strong>Other Attributes</strong></td>
+<td valign="top" width=10%><strong>Other Attributes</strong></td>
+</tr>
+<tr>
+<td valign="top" width=20%>CiteULike</td>
+<td valign="top" width=10%>No</td>
+<td valign="top" width=10%>XML</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>URL</td>
+<td valign="top" width=10%>Post_time</td>
+<td valign="top" width=10%>Username</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>Tag</td>
 </tr>
 <tr>
 <td valign="top" width=20%>CrossRef</td>
-<td valign="top" width=10%>x</td>
+<td valign="top" width=10%>Username<br/>Password</td>
+<td valign="top" width=10%>XML</td>
 <td valign="top" width=10%>DOI</td>
 <td valign="top" width=10%>DOI</td>
 <td valign="top" width=10%>&nbsp;</td>
 <td valign="top" width=10%>Contributor(s)</td>
 <td valign="top" width=10%>&nbsp;</td>
-<td valign="top" width=20%>&nbsp;</td>
+<td valign="top" width=10%>&nbsp;</td>
+</tr>
+<tr>
+<td valign="top" width=20%>PubMed Central</td>
+<td valign="top" width=10%>No</td>
+<td valign="top" width=10%>XML</td>
+<td valign="top" width=10%>PMCID</td>
+<td valign="top" width=10%>PMCID</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>&nbsp;</td>
 </tr>
 </tbody>
 </table>
