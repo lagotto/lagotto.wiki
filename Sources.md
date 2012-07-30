@@ -1,3 +1,31 @@
+<table width=100% border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top" width=30%><strong>Name</strong></td>
+<td valign="top" colspan=5 width=50%>Supported ALM Core Attributes</td>
+<td valign="top" width=20%>Supported ALM Other Attributes</td>
+</tr>
+<tr>
+<td valign="top" width=30%>&nbsp;</td>
+<td valign="top" width=10%>ID</td>
+<td valign="top" width=10%>URL</td>
+<td valign="top" width=10%>Date</td>
+<td valign="top" width=10%>Contributor</td>
+<td valign="top" width=10%>Text</td>
+<td valign="top" width=20%>Supported ALM Other Attributes</td>
+</tr>
+<tr>
+<td valign="top" width=30%>CrossRef</td>
+<td valign="top" width=10%>DOI</td>
+<td valign="top" width=10%>DOI</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=10%>Contributor(s)</td>
+<td valign="top" width=10%>&nbsp;</td>
+<td valign="top" width=20%>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+
 ### Number of Citations
 * [CrossRef](https://github.com/articlemetrics/alm/wiki/CrossRef)
 * [PubMed](https://github.com/articlemetrics/alm/wiki/PubMed)
