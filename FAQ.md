@@ -1,7 +1,7 @@
-## Create a user
+## How do I create more than one user?
 The first admin user can be created by attempting to login. If you need to create additional users, you can do so from the console:
 
-    $ script/console
+    $ rails c
 
 In that console, execute the following line of code:
 
