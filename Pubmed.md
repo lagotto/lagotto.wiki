@@ -3,6 +3,21 @@ PubMed Central is a free full-text archive of biomedical and life sciences journ
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
+<td valign="top" width=20%><strong>ALM Name</strong></td>
+<td valign="top" width=80%>pubmed</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>ALM Configuration</strong></td>
+<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>ALM Core Attributes</strong></td>
+<td valign="top" width=80%>pmcid</td>
+</tr>
+<td valign="top" width=20%><strong>ALM Other Attributes</strong></td>
+<td valign="top" width=80%>none</td>
+</tr>
+<tr>
 <td valign="top" width=30%><strong>Protocol</strong></td>
 <td valign="top" width=70%>REST</td>
 </tr>
@@ -25,17 +40,6 @@ PubMed Central is a free full-text archive of biomedical and life sciences journ
 <tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
 <td valign="top" width=80%>http://www.pubmedcentral.nih.gov/utils/entrez2pmcciting.cgi?view=xml&id=PMID</td>
-</tr>
-<tr>
-<td valign="top" width=20%><strong>ALM Configuration</strong></td>
-<td valign="top" width=80%>staleness: 7.days<br/>batch_time_interval: 1.hour</td>
-</tr>
-<tr>
-<td valign="top" width=20%><strong>Provided Core Attributes</strong></td>
-<td valign="top" width=80%>PMCID</td>
-</tr>
-<td valign="top" width=20%><strong>Other Attributes</strong></td>
-<td valign="top" width=80%>none</td>
 </tr>
 </tbody>
 </table>
