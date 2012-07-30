@@ -1,3 +1,6 @@
+The following sources are included in the ALM application:
+
+## The following table gives an overview
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
