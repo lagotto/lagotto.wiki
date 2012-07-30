@@ -140,12 +140,12 @@ Most sources return information about each individual event (citation, bookmark,
 </tr>
 <tr>
 <td valign="top" width=28%>Mendeley Groups</td>
-<td valign="top" width=12%>group_id</td>
+<td valign="top" width=12%>&nbsp;</td>
 <td valign="top" width=12%>&nbsp;</td>
 <td valign="top" width=12%>date_added</td>
 <td valign="top" width=12%>profile_id</td>
 <td valign="top" width=12%>&nbsp;</td>
-<td valign="top" width=12%>&nbsp;</td>
+<td valign="top" width=12%>group_id</td>
 </tr>
 <tr>
 <td valign="top" width=28%>Nature Blogs</td>
