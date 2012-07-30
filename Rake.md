@@ -1,4 +1,4 @@
-There are alm specific rake tasks and they're all in lib/tasks/*.rake where they'll be found automatically:
+There are several ALM-specific rake tasks and they're all in lib/tasks/*:
 
 ### db_update.rake
     rake db:update [DOI=doi] [LIMIT=0] [LAZY=1] [SOURCE=name] [RAISE_ON_ERROR=0] [VERBOSE=0]
