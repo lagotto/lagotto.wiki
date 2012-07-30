@@ -1,4 +1,4 @@
-The ALM application provides a number of public sources. Most sources require a user account with the service (see table below). The private ALM sources either use an internal application that is not available via public API (PLOS Usage Stats, PubMed Central Usage Stats, Twitter) or require a contract with the provider (Web of Science). 
+The ALM application provides a number of public sources. Most sources require a user account with the service (see table below). The private ALM sources not made available here either use an internal application that is not available via public API (PLOS Usage Stats, PubMed Central Usage Stats, Twitter) or require a contract with the provider (Web of Science). 
 
 ### Citations
 * [CrossRef](https://github.com/articlemetrics/alm/wiki/crossref)
