@@ -53,6 +53,36 @@ Format for import file:
 
 doi_import splits on white space for the first two elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
 
+### migrate_data.rake
+
+### workers.rake
+
+    rake workers:start_all
+
+Start all the workers.
+
+    rake workers:stop_all
+
+Stop all the workers.
+
+    rake workers:add_to_source [SOURCE=name]
+
+Add one worker to a given source queue.
+
+    rake workers:start_source [SOURCE=name]
+
+Start all the workers for a given source queue.
+
+    rake workers:stop_source [SOURCE=name]
+
+Stop workers for a given source queue.
+
+    rake workers:monitor
+
+Monitor workers: check every two hours that workers are still running.
+
+### queue.rake
+
 ### fake_update.rake
 
     rake db:update:fake [DOI=10.1371/bogus]
