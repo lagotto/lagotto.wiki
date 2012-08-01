@@ -1,4 +1,4 @@
-### 2.0 (July 30, 2012)
+### 2.0 (July 31, 2012)
 * Ruby 1.9.3 and Rails 3.2.3
 * switched from workling/starling to delayed_job for workers
 * major refactoring of background processes 
