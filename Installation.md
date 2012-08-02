@@ -23,14 +23,6 @@ Don't forget to set up the CouchDB URL in `settings.yml` and include username an
 
     AllowEncodedSlashes On
 
-### Using a Platform as a Service (PaaS) provider
-The ALM application can be installed has a hosted solution with a PaaS provider. This is the quickest strategy to get the application up and running.
-
-* [Heroku](http://www.heroku.com)
-* [OpenShift](https://openshift.redhat.com/app/)
-
-Several providers provide hosting for CouchDB, including [Cloudant](https://cloudant.com).
-
 ### Using Vagrant/Chef
 This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
     
@@ -46,6 +38,14 @@ If there is an error during installation, you can re-run the installation script
     http://localhost:8080
 	
 The Rails application runs in Development mode. The database servers are made available at ports 3307 (MySQL) and 5985 (CouchDB). For SSH use command `vagrant ssh`, the application root is at `/vagrant`. The MySQL password is randomly generated and is stored at `config/database.yml`. Seven sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike and PubMed Central Citations can be used without further configuration. Ten sample articles from PLOS are provided.
+
+### Using a Platform as a Service (PaaS) provider
+The ALM application can be installed as a hosted solution with a PaaS provider. 
+
+* [Heroku](http://www.heroku.com)
+* [OpenShift](https://openshift.redhat.com/app/)
+
+Several providers provide hosting for CouchDB, including [Cloudant](https://cloudant.com).
 
 ## Usage
 
