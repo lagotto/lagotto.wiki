@@ -1,9 +1,8 @@
-The ALM application provides a number of public sources. Most sources require a user account with the service (see table below). The private ALM sources not made available here either use an internal application that is not available via public API (PLOS Usage Stats, PubMed Central Usage Stats, Twitter) or require a contract with the provider (Web of Science). 
+The ALM application provides a number of public sources. Most sources require a user account with the service (see table below). The private ALM sources not made available here either use an internal application that is not available via public API (PLOS Usage Stats, PubMed Central Usage Stats, Twitter) or require a contract with the provider (Scopus, Web of Science). 
 
 ### Citations
 * [CrossRef](https://github.com/articlemetrics/alm/wiki/crossref)
 * [PubMed Central Citations](https://github.com/articlemetrics/alm/wiki/pubmed)
-* [Scopus](https://github.com/articlemetrics/alm/wiki/scopus)
 
 ### Blog Coverage
 * [Nature Blogs](https://github.com/articlemetrics/alm/wiki/nature)
@@ -94,14 +93,6 @@ Please use the [Issue Tracker](https://github.com/articlemetrics/alm/issues) for
 <td valign="top" width=15%>no</td>
 <td valign="top" width=15%>XML</td>
 <td valign="top" width=15%>REST</td>
-<td valign="top" width=15%>unknown</td>
-</tr>
-<tr>
-<td valign="top" width=25%>Scopus</td>
-<td valign="top" width=15%>username<br/>password</td>
-<td valign="top" width=15%>yes</td>
-<td valign="top" width=15%>XML</td>
-<td valign="top" width=15%>SOAP</td>
 <td valign="top" width=15%>unknown</td>
 </tr>
 </tbody>
