@@ -59,7 +59,7 @@ The following configuration options for sources are stored in `source_configs.ym
 
 * job_batch_size: number of articles per job (default 200)
 * max_job_batch_size: maximal number of articles per job (default 1000)
-* default_job_batch_size: number of articles per job (default 202)
+* default_job_batch_size: number of articles per job (default 200)
 * staleness: refresh interval (default 7 days)
 * batch_time_interval (default 1 hour) 
 
