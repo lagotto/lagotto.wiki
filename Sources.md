@@ -3,6 +3,7 @@ The ALM application provides a number of public sources. Most sources require a 
 ### Citations
 * [CrossRef](https://github.com/articlemetrics/alm/wiki/crossref)
 * [PubMed Central Citations](https://github.com/articlemetrics/alm/wiki/pubmed)
+* [Wikipedia](https://github.com/articlemetrics/alm/wiki/wikipedia)
 
 ### Blog Coverage
 * [Nature Blogs](https://github.com/articlemetrics/alm/wiki/nature)
@@ -95,6 +96,14 @@ Please use the [Issue Tracker](https://github.com/articlemetrics/alm/issues) for
 <td valign="top" width=15%>REST</td>
 <td valign="top" width=15%>unknown</td>
 </tr>
+<tr>
+<td valign="top" width=25%>Wikipedia</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>no</td>
+<td valign="top" width=15%>JSON</td>
+<td valign="top" width=15%>REST</td>
+<td valign="top" width=15%>unknown</td>
+</tr>
 </tbody>
 </table>
 
@@ -107,8 +116,9 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=25%><strong>Name</strong></td>
 <td valign="top" width=15%><strong>ID</strong></td>
 <td valign="top" width=15%><strong>URL</strong></td>
-<td valign="top" width=15%><strong>Date</strong></td>
+<td valign="top" width=15%><strong>Datetime</strong></td>
 <td valign="top" width=15%><strong>Contributor</strong></td>
+<td valign="top" width=15%><strong>Title</strong></td>
 <td valign="top" width=15%><strong>Other</strong></td>
 </tr>
 <tr>
@@ -117,6 +127,7 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>url</td>
 <td valign="top" width=15%>post_time</td>
 <td valign="top" width=15%>username</td>
+<td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>tag</td>
 </tr>
 <tr>
@@ -125,7 +136,8 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>doi</td>
 <td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>contributor(s)</td>
-<td valign="top" width=15%>ISSN<br/>journal title<br/>journal abbreviation<br/>title<br/>volume<br/>issue<br/>first page<br/>year<br/>publication type<br/>citation count</td>
+<td valign="top" width=15%>title</td>
+<td valign="top" width=15%>ISSN<br/>journal title<br/>journal abbreviation<br/>volume<br/>issue<br/>first page<br/>year<br/>publication type<br/>citation count</td>
 </tr>
 <tr>
 <td valign="top" width=25%>Mendeley Groups</td>
@@ -133,6 +145,7 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>date_added</td>
 <td valign="top" width=15%>profile_id</td>
+<td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>group_id</td>
 </tr>
 <tr>
@@ -141,12 +154,14 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>url</td>
 <td valign="top" width=15%>published_at</td>
 <td valign="top" width=15%>&nbsp;</td>
-<td valign="top" width=15%>title<br/>blog title<br/>blog url</td>
+<td valign="top" width=15%>title</td>
+<td valign="top" width=15%>blog title<br/>blog url</td>
 </tr>
 <tr>
 <td valign="top" width=25%>PubMed Central Citations</td>
 <td valign="top" width=15%>pmcid</td>
 <td valign="top" width=15%>pmcid</td>
+<td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>&nbsp;</td>
 <td valign="top" width=15%>&nbsp;</td>
@@ -157,7 +172,8 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>post_URL</td>
 <td valign="top" width=15%>published_date</td>
 <td valign="top" width=15%>blogger_name</td>
-<td valign="top" width=15%>post_title<br/>blog_name<br/>received_date</td>
+<td valign="top" width=15%>post_title</td>
+<td valign="top" width=15%>blog_name<br/>received_date</td>
 </tr>
 <tr>
 <td valign="top" width=25%>Twitter</td>
@@ -165,7 +181,17 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>url</td>
 <td valign="top" width=15%>created_at</td>
 <td valign="top" width=15%>username</td>
-<td valign="top" width=15%>text<br/>user_profile_image</td>
+<td valign="top" width=15%>text</td>
+<td valign="top" width=15%>user_profile_image</td>
+</tr>
+<tr>
+<td valign="top" width=25%>Wikipedia</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>url</td>
+<td valign="top" width=15%>datetime</td>
+<td valign="top" width=15%>&nbsp;</td>
+<td valign="top" width=15%>title</td>
+<td valign="top" width=15%>language<br/>namespace</td>
 </tr>
 </tbody>
 </table>
