@@ -23,7 +23,6 @@ The ALM application provides a number of public sources. Most sources require a 
 * Web of Science
 
 ### Planned Sources
-* Wikipedia
 * Microsoft Academic Search
 * Google+
 * CiteXplore
