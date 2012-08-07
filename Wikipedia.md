@@ -39,7 +39,7 @@ Wikipedia is a free encyclopedia that everyone can edit.
 </tr>
 <tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
-<td valign="top" width=80%>http://%{host}/w/api.php?action=query&list=search&format=json&srsearch=DOI&srnamespace=NAMESPACE&srwhat=text&srinfo=totalhits&srprop=timestamp&sroffset=OFFSET&srlimit=LIMIT&maxlag=MAXLAG</td>
+<td valign="top" width=80%>http://HOST/w/api.php?action=query&list=search&format=json&srsearch=DOI&srwhat=text&srinfo=totalhits&srprop=timestamp&sroffset=OFFSET</td>
 </tr>
 </tbody>
 </table>
