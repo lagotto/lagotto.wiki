@@ -11,13 +11,12 @@ ALM is a standard Ruby on Rails application with the following requirements:
 * Ruby 1.9.3
 * CouchDB 1.1
 
-CouchDB is used to store the responses from external API calls, MySQL is used for everything else. The application has been tested with Apache/Passenger, but should also run in other deployment environments, e.g. Nginx/Unicorn or WEBrick. ALM uses Ruby on Rails 3.2.3.
+CouchDB is used to store the responses from external API calls, MySQL is used for everything else. The application has been tested with Apache/Passenger, but should also run in other deployment environments, e.g. Nginx/Unicorn or WEBrick. ALM uses Ruby on Rails 3.2.x.
 
 In a manual installation the following configuration files have to be created using the examples provided:
 
 * config/database.yml
 * config/settings.yml
-* config/source_configs.yml
 
 Don't forget to set up the CouchDB URL in `settings.yml` and include username and password if necessary. Also don't forget to add this to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
 
@@ -58,10 +57,9 @@ The admin user can be created when using the web interface for the first time. A
 The following configuration options for sources are stored in `source_configs.yml`:
 
 * job_batch_size: number of articles per job (default 200)
-* max_job_batch_size: maximal number of articles per job (default 1000)
-* default_job_batch_size: number of articles per job (default 200)
 * staleness: refresh interval (default 7 days)
 * batch_time_interval (default 1 hour) 
+* requests_per_day (default nil) 
 
 The following configuration options for sources are available via the web interface:
 
