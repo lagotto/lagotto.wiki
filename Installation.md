@@ -27,6 +27,7 @@ This is the preferred way to install the ALM application as a developer. The app
     
     git clone git://github.com/articlemetrics/alm.git alm
     cd alm
+    # (Optional) Enter usernames, passwords and API keys for external sources in dna.json
     vagrant up
       
 [virtualbox]: https://www.virtualbox.org/wiki/Downloads
