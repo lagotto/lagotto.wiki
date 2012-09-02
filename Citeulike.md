@@ -69,7 +69,3 @@ CiteULike is a free social bookmarking service for scholarly content.
 
 ## Source Code
 The source code is available [here](https://github.com/articlemetrics/alm/blob/master/app/models/sources/citeulike.rb). 
-
-## Further Documentation
-* [Mendeley API Documentation](http://apidocs.mendeley.com)
-* [Mendeley Open API Developers](https://groups.google.com/forum/?fromgroups#!forum/mendeley-open-api-developers)
