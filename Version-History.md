@@ -1,3 +1,10 @@
+### 2.1 (September 13, 2012)
+* moved source code to Github
+* added Rspec and Cucumber test coverage
+* added installation script using Vagrant and Chef
+* added Wikipedia source
+* Rails 3.2.7
+
 ### 2.0 (July 31, 2012)
 * Ruby 1.9.3 and Rails 3.2.3
 * switched from workling/starling to delayed_job for workers
