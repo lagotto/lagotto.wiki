@@ -1,3 +1,8 @@
+### 2.2 (October 5, 2012)
+* added Twitter Bootstrap CSS framework
+* many small bug fixes and tweaks
+* Rails 3.2.8
+
 ### 2.1 (September 13, 2012)
 * moved source code to Github
 * added Rspec and Cucumber test coverage
