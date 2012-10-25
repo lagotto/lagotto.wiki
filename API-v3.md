@@ -7,3 +7,6 @@ The media type is set in the header, e.g. "Accept: application/json". Media type
 ## Additional Parameters
 
 ### info=summary|detail
+With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date.
+
+With the **detail** parameter all historical data and all raw data sent by the source are provided.
