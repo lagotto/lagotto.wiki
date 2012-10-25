@@ -1,3 +1,5 @@
+# Requests
+
 ## Supported Media Types
 * JSON (default)
 * XML
@@ -24,19 +26,7 @@ You can also use the old query format:
 ``/api/v3/articles/info:pmid/22590526``
 
 ### info=summary|detail
-With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date. Example response:
-``{
-  "article":
-    {
-      "doi": "10.1371/journal.pbio.0000001",
-      "mendeley": null,
-      "pmcid": "212687",
-      "pmid": "14551903",
-      "publication_date": "2003-10-13T07:00:00Z",
-      "title": "A Functional Analysis of the Spacer of V(D)J Recombination Signal Sequences",
-      "url": null
-    }
-}``
+With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date. 
 
 With the **detail** parameter all historical data and all raw data sent by the source are provided.
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&info=detail``
@@ -50,3 +40,5 @@ Search is not supported by the v3 API, users have to provide specific identifier
 
 ## Date and Time Format
 All dates and times are in ISO 8601, e.g. ``2003-10-13T07:00:00Z``
+
+# Responses
