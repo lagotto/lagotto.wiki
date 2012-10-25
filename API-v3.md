@@ -27,9 +27,11 @@ You can also use the old query format:
 With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date.
 
 With the **detail** parameter all historical data and all raw data sent by the source are provided.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&info=detail``
 
 ### days=x or months=x
 With either of these parameters, the metrics are provided for a timepoint a given number of days or months after publiation. The response format is the same as the default response.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&days=30``
 
 ## Search
 Search is not supported by the v3 API, users have to provide specific identifiers.
