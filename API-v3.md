@@ -2,7 +2,17 @@
 * JSON (default)
 * XML
 
-The media type is set in the header, e.g. "Accept: application/json". Media type negotiation via file extension (e.g. ".json") is not supported. The API defaults to json if no media type is given.
+The media type is set in the header, e.g. "Accept: application/json". Media type negotiation via file extension (e.g. ".json") is not supported. The API defaults to json if no media type is given, e.g. to test the API with a browser
+
+## Namespace and versioning
+The current API is at version 3. All API calls start with ``/api/v3/``.
+
+## Query for one or several Articles
+
+the default query
+
+
+## Query by different id
 
 ## Additional Parameters
 
