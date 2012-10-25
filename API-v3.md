@@ -8,12 +8,17 @@ The media type is set in the header, e.g. "Accept: application/json". Media type
 All API calls to the version 3 API start with ``/api/v3/``.
 
 ## Query for one or several Articles
-The default query format is the ``ids`` parameter, followed by a list of identifiers.
+The default query format is the ``ids`` parameter, followed by a list of DOIs. These DOIs have to be URL-escaped, e.g. ``%2F`` for ``\``:
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413``
+
+The query format of the previous API is still supported for single articles:
+``/api/v3/articles/info:doi/10.1371%2Fjournal.pone.0036240``
+
 ## Additional Parameters
 
 ### type=doi|pmid|pmcid|mendeley
-The version 3 API supports queries for DOI, PubMed ID, PubMed Central ID and Mendeley UUID. The default ``doi`` is used if no type is given in the query.
+The version 3 API supports queries for DOI, PubMed ID, PubMed Central ID and Mendeley UUID. The default ``doi`` is used if no type is given in the query. You can also use the old query format:
+``/api/v3/articles/info:pmid/22590526``
 
 ### info=summary|detail
 With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date.
