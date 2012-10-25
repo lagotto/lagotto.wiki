@@ -1,3 +1,5 @@
+Starting with the release of version 2.3 of the ALM software at the end of October 2012, the ALM software provides two different APIs. The old API is described below, the new API is available [[here]].
+
 RESTful API URLs generally correspond to HTML URLs; you can usually just add ".xml" or ".json" to the HTML (unsuffixed) URL and perform a GET request. Both XML and JSON formats are provided (CSV is also supported for the article index), though attribute arrangement might be different between formats (and might differ from the information included in the HTML presentation generated without the format suffix).
 
 All ".json" requests can be made with JSONP support by including a querystring "callback" parameter; the result will be wrapped in a Javascript function call to that parameter's value, for ease of handling on the client side. For example:
