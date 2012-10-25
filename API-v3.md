@@ -1,6 +1,3 @@
-
-# Requests
-
 ## Supported Media Types
 * JSON (default)
 * XML
@@ -42,4 +39,9 @@ Search is not supported by the v3 API, users have to provide specific identifier
 ## Date and Time Format
 All dates and times are in ISO 8601, e.g. ``2003-10-13T07:00:00Z``
 
-# Responses
+## Null
+The version 3 API returns ``null`` if no query was made, and ``0`` if the external API returns 0 events.
+
+## Sources
+All sources return metrics in the same format
+``"source": { "events_url": null, "metrics": { "citations": null, "comments": null, "groups": null, "html": null, "likes": null, "pdf": null, "shares": null, "total": 0 }, "name": "bloglines", "update_date": "2009-04-02T23:25:32Z" }
