@@ -25,8 +25,7 @@ You can also use the old query format:
 
 ### info=summary|detail
 With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date. Example response:
-``
-{
+``{
   "article":
     {
       "doi": "10.1371/journal.pbio.0000001",
