@@ -1,3 +1,5 @@
+Version 3 of the API was released with the 2.3 release at the end of October 2012.
+
 ## Supported Media Types
 * JSON (default)
 * XML
