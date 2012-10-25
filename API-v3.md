@@ -13,6 +13,8 @@ All API calls to the version 3 API start with ``/api/v3/``.
 The default query format is the ``ids`` parameter, followed by a list of DOIs. These DOIs have to be URL-escaped, e.g. ``%2F`` for ``/``:
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413``
 
+Queries for up to 100 articles at a time are supported.
+
 The query format of the previous API is still supported for single articles:
 ``/api/v3/articles/info:doi/10.1371%2Fjournal.pone.0036240``
 
