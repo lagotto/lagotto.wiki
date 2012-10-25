@@ -47,3 +47,6 @@ With either of these parameters, the metrics are provided for a timepoint a give
 
 ## Search
 Search is not supported by the v3 API, users have to provide specific identifiers.
+
+## Date and Time Format
+All dates and times are in ISO 8601, e.g. ``2003-10-13T07:00:00Z``
