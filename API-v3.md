@@ -2,19 +2,18 @@
 * JSON (default)
 * XML
 
-The media type is set in the header, e.g. "Accept: application/json". Media type negotiation via file extension (e.g. ".json") is not supported. The API defaults to json if no media type is given, e.g. to test the API with a browser
+The media type is set in the header, e.g. "Accept: application/json". Media type negotiation via file extension (e.g. ".json") is not supported. The API defaults to json if no media type is given, e.g. to test the API with a browser.
 
 ## Namespace and versioning
-The current API is at version 3. All API calls start with ``/api/v3/``.
+All API calls to the version 3 API start with ``/api/v3/``.
 
 ## Query for one or several Articles
-
-the default query
-
-
-## Query by different id
-
+The default query format is the ``ids`` parameter, followed by a list of identifiers.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413``
 ## Additional Parameters
+
+### type=doi|pmid|pmcid|mendeley
+The version 3 API supports queries for DOI, PubMed ID, PubMed Central ID and Mendeley UUID. The default ``doi`` is used if no type is given in the query.
 
 ### info=summary|detail
 With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date.
@@ -23,3 +22,6 @@ With the **detail** parameter all historical data and all raw data sent by the s
 
 ### days=x or months=x
 With either of these parameters, the metrics are provided for a timepoint a given number of days or months after publiation. The response format is the same as the default response.
+
+## Search
+Search is not supported by the v3 API, users have to provide specific identifiers.
