@@ -1,13 +1,13 @@
 Version 3 of the API was released with the 2.3 release at the end of October 2012.
 
+## Base URL
+All API calls to the version 3 API start with ``/api/v3/articles``. 
+
 ## Supported Media Types
 * JSON (default)
 * XML
 
 The media type is set in the header, e.g. "Accept: application/json". Media type negotiation via file extension (e.g. ".json") is not supported. The API defaults to json if no media type is given, e.g. to test the API with a browser.
-
-## Namespace and versioning
-All API calls to the version 3 API start with ``/api/v3/``.
 
 ## Query for one or several Articles
 The default query format is the ``ids`` parameter, followed by a list of DOIs. These DOIs have to be URL-escaped, e.g. ``%2F`` for ``/``:
