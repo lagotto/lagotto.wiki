@@ -87,4 +87,6 @@ When we have to update the metrics for an article (determined by the staleness i
     
 In production mode the background processes run via the `upstart`system utility. The Chef/Vagrant setup has the upstart scripts already configured, otherwise this can be done (where USER is the user running the web server) via
 
-    rvmsudo foreman export upstart /etc/init -a alm -l /USER/log -u USER
+    rvmsudo foreman export upstart /etc/init -a alm -f Procfile.prod -l /USER/log -u USER
+
+Replace ``rvmsudo`` with ``sudo`` if you don't use RVM.
