@@ -48,4 +48,4 @@ The version 3 API returns ``null`` if no query was made, and ``0`` if the extern
 
 ## Sources
 All sources return metrics in the same format
-``"source": { "events_url": null, "metrics": { "citations": null, "comments": null, "groups": null, "html": null, "likes": null, "pdf": null, "shares": null, "total": 0 }, "name": "bloglines", "update_date": "2009-04-02T23:25:32Z" }``
+    ``"source": { "events_url": null, "metrics": { "citations": null, "comments": null, "groups": null, "html": null, "likes": null, "pdf": null, "shares": null, "total": 0 }, "name": "bloglines", "update_date": "2009-04-02T23:25:32Z" }``
