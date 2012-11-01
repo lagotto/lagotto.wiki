@@ -40,26 +40,19 @@ With either of these parameters, the metrics are provided for a timepoint a give
 ## Metrics
 The metrics for every source are returned as total number, and separated in categories, e.g. ``html`` and ``pdf`` views for usage data, ``shares`` and ``groups`` for Mendeley, or ``shares``, ``likes`` and ``comments`` for Facebook. The same seven categories are always returned for every source to simplify parsing of API responses:
 
-**CiteULike**
-shares
+* **CiteULike**: shares
 
-**Mendeley**
-shares, groups
+* **Mendeley**: shares, groups
 
-**Twitter**
-comments
+* **Twitter**: comments
 
-**Facebook**
-shares, likes, comments
+* **Facebook**: shares, likes, comments
 
-**CrossRef, PubMed**
-citations
+* **CrossRef, PubMed**: citations
 
-**Wikipedia**
-shares, citations
+* **Wikipedia**: shares, citations
 
-**Counter, PubMed Central**
-html, pdf
+* **Counter, PubMed Central**: html, pdf
 
 ## Search
 Search is not supported by the v3 API, users have to provide specific identifiers.
