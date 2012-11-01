@@ -37,6 +37,17 @@ With the **detail** parameter all historical data and all raw data sent by the s
 With either of these parameters, the metrics are provided for a timepoint a given number of days or months after publiation. The response format is the same as the default response.
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&days=30``
 
+## Metrics
+The metrics for every source are returned as total number, and separated in categories, e.g. ``html`` and ``pdf`` views for usage data, ``shares`` and ``groups`` for Mendeley, or ``shares``, ``likes`` and ``comments`` for Facebook. The same seven categories are always returned for every source to simplify parsing of API responses:
+
+* pdf
+* html
+* shares
+* groups
+* comments
+* likes
+* citations
+
 ## Search
 Search is not supported by the v3 API, users have to provide specific identifiers.
 
@@ -47,6 +58,7 @@ All dates and times are in ISO 8601, e.g. ``2003-10-13T07:00:00Z``
 The version 3 API returns ``null`` if no query was made, and ``0`` if the external API returns 0 events.
 
 ## Example Response
+The example is in XML format, the JSON format looks accordingly.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <article>
