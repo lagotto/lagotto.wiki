@@ -48,7 +48,7 @@ The metrics for every source are returned as total number, and separated in cate
 
 * **Facebook**: shares, likes, comments
 
-* **CrossRef, PubMed**: citations
+* **CrossRef, PubMed, Nature Blogs, ResearchBlogging**: citations
 
 * **Wikipedia**: shares, citations
 
