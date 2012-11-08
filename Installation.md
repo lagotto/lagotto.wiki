@@ -42,11 +42,11 @@ The Rails application runs in Development mode. The database servers are made av
 ### Manual installation
 These instructions assume a default installation of Ubuntu 12.04.
 
-**Update package lists**
+#### Update package lists
 
     sudo apt-get update
 
-**Install RVM, Ruby 1.9.3 and RubyGems**
+#### Install RVM, Ruby 1.9.3 and RubyGems
 RVM (Ruby Version Manager) is the standard tool to install Ruby and Rubygems: http://rvm.io
 
     # Install required packages
@@ -62,16 +62,16 @@ RVM (Ruby Version Manager) is the standard tool to install Ruby and Rubygems: ht
     rvm --default use 1.9.3
     sudo adduser www-data rvm
 
-**Install databases**
+#### Install databases
 
     sudo apt-get install couchdb
     sudo apt-get install mysql-server
 
-**Install Apache and dependencies required for Passenger**
+#### Install Apache and dependencies required for Passenger
 
     sudo apt-get install apache2 libcurl4-openssl-dev apache2-prefork-dev libapr1-dev libaprutil1-dev
 
-**Install and configure Passenger**
+#### Install and configure Passenger
 Passenger is a Rails application server: http://www.modrails.com
 
     rvmsudo gem install passenger
@@ -90,7 +90,7 @@ Passenger is a Rails application server: http://www.modrails.com
 
     sudo a2enmod passenger
 
-**Set up virtual host**
+#### Set up virtual host
 
     # /etc/apache2/sites-available/alm
     <VirtualHost *>
@@ -125,29 +125,29 @@ Passenger is a Rails application server: http://www.modrails.com
     sudo a2ensite alm
     sudo service apache2 reload
 
-**Install Javascript**
+#### Install Javascript
 
     sudo apt-get install nodejs nodejs-dev
 
-**Install Bundler**
+#### Install Bundler
 Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
 
     rvmsudo gem install bundler
 
 _This concludes the server installation. The following steps are done on your development machine._
 
-**Setup Capistrano**
+#### Setup Capistrano
 Capistrano is a deployment automation tool: http://capistranorb.com
 On your development machine, install Capistrano
 
     rvmsudo gem install capistrano
     
-Go to project root, then enable Capistrano
+**Go to project root, then enable Capistrano**
 
     cd alm
     capify .
 
-Edit deployment configuration
+**Edit deployment configuration**
 
     # config/deploy.rb
     require "bundler/capistrano"
@@ -191,11 +191,11 @@ Edit deployment configuration
        ].join(" && ")
     end
 
-Setup server
+**Setup server**
 
     cap deploy:setup
 
-Deploy your application
+**Deploy your application**
 
     cap deploy:migrations
 
