@@ -175,8 +175,6 @@ On your development machine, install Capistrano
 
     set :keep_releases, 5
 
-    default_run_options[:pty] = true
-
     namespace :deploy do
       task :start do ; end
       task :stop do ; end
@@ -195,9 +193,23 @@ On your development machine, install Capistrano
 
     cap deploy:setup
 
+**Configure Server**
+
+    sudo mkdir /var/www/alm/shared/config
+    sudo chown www-data:www-data /var/www/alm/shared/config
+
+    # Add these two files from your development machine, add configuration
+    /var/www/alm/shared/config/database.yml
+    /var/www/alm/shared/config/settings.yml
+    
+    sudo chown www-data:www-data /var/www/alm/shared/config/database.yml
+    sudo chown www-data:www-data /var/www/alm/shared/config/settings.yml
+
 **Deploy your application**
 
+    # only need on first deploy
     cap deploy:migrations
+    cap deploy:seed
 
 ## Usage
 
