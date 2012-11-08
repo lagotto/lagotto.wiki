@@ -123,16 +123,74 @@ Passenger is a Rails application server: http://www.modrails.com
     </VirtualHost>
 
     sudo a2ensite alm
-   sudo service apache2 reload
+    sudo service apache2 reload
 
 **Install Javascript**
 
     sudo apt-get install nodejs nodejs-dev
 
-**Install Capistrano and Bundler**
+**Install Bundler**
+Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
+
+    rvmsudo gem install bundler
+
+_This concludes the server installation. The following steps are done on your development machine._
+
+**Setup Capistrano**
+Capistrano is a deployment automation tool: http://capistranorb.com
+On your development machine, install Capistrano
 
     rvmsudo gem install capistrano
-    rvmsudo gem install bundler
+    
+Go to project root, then enable Capistrano
+
+    cd alm
+    capify .
+
+Edit deployment configuration
+
+    # config/deploy.rb
+    require "bundler/capistrano"
+    load 'deploy/assets'
+
+    server "EXAMPLE.ORG", :app, :web, :db, :primary => true
+
+    set :application, "alm"
+    set :user, "www-data"
+    set :group, "www-data"
+    set :password, "EXAMPLE"
+    set :deploy_to, "/var/www/#{application}"
+    set :deploy_via, :remote_cache
+
+    set :scm, "git"
+    set :repository, "git://github.com/articlemetrics/alm.git"
+    set :branch, "master"
+
+    set :bundle_without, [:development, :test]
+   
+    set :ruby_vm_type,      :mri        # :ree, :mri
+    set :web_server_type,   :apache     # :apache, :nginx
+    set :app_server_type,   :passenger  # :passenger, :mongrel
+    set :db_server_type,    :mysql      # :mysql, :postgresql, :sqlite
+
+    set :keep_releases, 5
+
+    default_run_options[:pty] = true
+
+    namespace :deploy do
+      task :start do ; end
+      task :stop do ; end
+      task :restart, :roles => :app, :except => { :no_release => true } do
+        run "#{try_sudo} touch #{File.join(current_path,'tmp','restart.txt')}"
+      end
+    end
+
+    before "deploy:assets:precompile" do
+      run ["ln -nfs #{shared_path}/config/settings.yml #{release_path}/config/settings.yml",
+       "ln -nfs #{shared_path}/config/database.yml #{release_path}/config/database.yml",
+       ].join(" && ")
+    end
+
 
 ## Usage
 
