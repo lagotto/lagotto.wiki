@@ -40,19 +40,31 @@ If there is an error during installation, you can re-run the installation script
 The Rails application runs in Development mode. The database servers are made available at ports 3307 (MySQL) and 5985 (CouchDB). For SSH use command `vagrant ssh`, the application root is at `/vagrant`. The MySQL password is randomly generated and is stored at `config/database.yml`. Seven sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike and PubMed Central Citations can be used without further configuration. Ten sample articles from PLOS are provided.
 
 ### Manual installation
-These instructions assume a default installation of Ubuntu 12.04
+These instructions assume a default installation of Ubuntu 12.04.
 
-**Install RVM and Ruby 1.9.3
+**Update package lists**
 
-    # More info at https://github.com/rkjha/RailsOnUbuntu/blob/master/rails-installer.sh
-    wget https://raw.github.com/rkjha/RailsOnUbuntu/master/rails-installer.sh
-    sudo chmod +x rails-installer.sh
-    ./rails-installer.sh
-    rvm --default 1.9.3
+    sudo apt-get update
+
+**Install required packages**
+
+    sudo apt-get install curl git-core patch \
+    build-essential bison zlib1g-dev libssl-dev libxml2-dev \
+    libxml2-dev sqlite3 libsqlite3-dev autotools-dev \
+    libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
+    libyaml-dev libtool
+
+**Install RVM, Ruby 1.9.3 and RubyGems
+
+    # multi-user install
+    curl -L https://get.rvm.io | sudo bash -s stable
+    sudo rvm install ruby-1.9.3
+    rvm --default use 1.9.3
 
 **Add deploy user**
 
     sudo adduser deploy
+    sudo adduser deploy rvm
 
 **Install databases**
 
@@ -68,15 +80,18 @@ These instructions assume a default installation of Ubuntu 12.04
     rvmsudo gem install passenger
     rvmsudo passenger-install-apache2-module
 
-    # Paste in path and version from passenger install script
+    # Paste in from passenger install script
+
     # /etc/apache2/mods-available/passenger.load
-    LoadModule passenger_module /home/vagrant/.rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18/ext/apache2/mod_passenger.so
+    LoadModule passenger_module /usr/local/rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18/ext/apache2/mod_passenger.so
 
     # /etc/apache2/mods-available/passenger.conf
     <IfModule passenger_module>
-      PassengerRoot /home/vagrant/.rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18
-      PassengerRuby /home/vagrant/.rvm/wrappers/ruby-1.9.3-p286/ruby 
+     PassengerRoot /usr/local/rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18
+     PassengerRuby /usr/local/rvm/wrappers/ruby-1.9.3-p286/ruby
     </IfModule>
+
+    sudo a2enmod passenger
 
 **Set up virtual host**
 
@@ -110,6 +125,8 @@ These instructions assume a default installation of Ubuntu 12.04
       BrowserMatch ^Mozilla/4.0[678] no-gzip
       BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
     </VirtualHost>
+
+    sudo a2ensite alm
 
 **Install Javascript**
 
