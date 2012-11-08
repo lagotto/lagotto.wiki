@@ -191,6 +191,13 @@ Edit deployment configuration
        ].join(" && ")
     end
 
+Setup server
+
+    cap deploy:setup
+
+Deploy your application
+
+    cap deploy:migrations
 
 ## Usage
 
