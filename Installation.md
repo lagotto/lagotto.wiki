@@ -46,25 +46,21 @@ These instructions assume a default installation of Ubuntu 12.04.
 
     sudo apt-get update
 
-**Install required packages**
+**Install RVM, Ruby 1.9.3 and RubyGems**
+RVM (Ruby Version Manager) is the standard tool to install Ruby and Rubygems: http://rvm.io
 
+    # Install required packages
     sudo apt-get install curl git-core patch \
     build-essential bison zlib1g-dev libssl-dev libxml2-dev \
     libxml2-dev sqlite3 libsqlite3-dev autotools-dev \
     libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
     libyaml-dev libtool
 
-**Install RVM, Ruby 1.9.3 and RubyGems
-
     # multi-user install
     curl -L https://get.rvm.io | sudo bash -s stable
     sudo rvm install ruby-1.9.3
     rvm --default use 1.9.3
-
-**Add deploy user**
-
-    sudo adduser deploy
-    sudo adduser deploy rvm
+    sudo adduser www-data rvm
 
 **Install databases**
 
@@ -76,6 +72,7 @@ These instructions assume a default installation of Ubuntu 12.04.
     sudo apt-get install apache2 libcurl4-openssl-dev apache2-prefork-dev libapr1-dev libaprutil1-dev
 
 **Install and configure Passenger**
+Passenger is a Rails application server: http://www.modrails.com
 
     rvmsudo gem install passenger
     rvmsudo passenger-install-apache2-module
@@ -99,7 +96,6 @@ These instructions assume a default installation of Ubuntu 12.04.
     <VirtualHost *>
       ServerName EXAMPLE.ORG
       ServerAdmin EXAMPLE@EXAMPLE.ORG
-      SuexecUserGroup deploy deploy
       ErrorLog /var/log/apache2/error_alm.log
 
       DocumentRoot /var/www/alm/current/public
@@ -127,10 +123,16 @@ These instructions assume a default installation of Ubuntu 12.04.
     </VirtualHost>
 
     sudo a2ensite alm
+   sudo service apache2 reload
 
 **Install Javascript**
 
     sudo apt-get install nodejs nodejs-dev
+
+**Install Capistrano and Bundler**
+
+    rvmsudo gem install capistrano
+    rvmsudo gem install bundler
 
 ## Usage
 
