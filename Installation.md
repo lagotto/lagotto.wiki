@@ -39,13 +39,81 @@ If there is an error during installation, you can re-run the installation script
 	
 The Rails application runs in Development mode. The database servers are made available at ports 3307 (MySQL) and 5985 (CouchDB). For SSH use command `vagrant ssh`, the application root is at `/vagrant`. The MySQL password is randomly generated and is stored at `config/database.yml`. Seven sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike and PubMed Central Citations can be used without further configuration. Ten sample articles from PLOS are provided.
 
-### Using a Platform as a Service (PaaS) provider
-The ALM application can be installed as a hosted solution with a PaaS provider. 
+### Manual installation
+These instructions assume a default installation of Ubuntu 12.04
 
-* [Heroku](http://www.heroku.com)
-* [OpenShift](https://openshift.redhat.com/app/)
+**Install RVM and Ruby 1.9.3
 
-Several providers provide hosting for CouchDB, including [Cloudant](https://cloudant.com).
+    # More info at https://github.com/rkjha/RailsOnUbuntu/blob/master/rails-installer.sh
+    wget https://raw.github.com/rkjha/RailsOnUbuntu/master/rails-installer.sh
+    sudo chmod +x rails-installer.sh
+    ./rails-installer.sh
+    rvm --default 1.9.3
+
+**Add deploy user**
+
+    sudo adduser deploy
+
+**Install databases**
+
+    sudo apt-get install couchdb
+    sudo apt-get install mysql-server
+
+**Install Apache and dependencies required for Passenger**
+
+    sudo apt-get install apache2 libcurl4-openssl-dev apache2-prefork-dev libapr1-dev libaprutil1-dev
+
+**Install and configure Passenger**
+
+    rvmsudo gem install passenger
+    rvmsudo passenger-install-apache2-module
+
+    # Paste in path and version from passenger install script
+    # /etc/apache2/mods-available/passenger.load
+    LoadModule passenger_module /home/vagrant/.rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18/ext/apache2/mod_passenger.so
+
+    # /etc/apache2/mods-available/passenger.conf
+    <IfModule passenger_module>
+      PassengerRoot /home/vagrant/.rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18
+      PassengerRuby /home/vagrant/.rvm/wrappers/ruby-1.9.3-p286/ruby 
+    </IfModule>
+
+**Set up virtual host**
+
+    # /etc/apache2/sites-available/alm
+    <VirtualHost *>
+      ServerName EXAMPLE.ORG
+      ServerAdmin EXAMPLE@EXAMPLE.ORG
+      SuexecUserGroup deploy deploy
+      ErrorLog /var/log/apache2/error_alm.log
+
+      DocumentRoot /var/www/alm/current/public
+
+      <Directory />
+        Options FollowSymLinks
+        AllowOverride All
+      </Directory>
+
+      <Directory /var/www/alm/current/public>
+        Options -Indexes FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        Allow from all
+      </Directory>
+
+      # Important for ALM: keeps Apache from messing up encoded embedded slashes in DOIs
+      AllowEncodedSlashes On
+  
+      # Deflate
+      AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/xhtml+xml text/javascript
+      BrowserMatch ^Mozilla/4 gzip-only-text/html
+      BrowserMatch ^Mozilla/4.0[678] no-gzip
+      BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+    </VirtualHost>
+
+**Install Javascript**
+
+    sudo apt-get install nodejs nodejs-dev
 
 ## Usage
 
