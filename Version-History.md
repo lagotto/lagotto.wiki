@@ -1,3 +1,6 @@
+### 2.3 (October 30, 2012)
+* updated API (v3)
+
 ### 2.2 (October 5, 2012)
 * added Twitter Bootstrap CSS framework
 * many small bug fixes and tweaks
