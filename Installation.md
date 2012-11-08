@@ -207,7 +207,7 @@ On your development machine, install Capistrano
 
 **Deploy your application**
 
-    # only need on first deploy
+    # only need on first deploy, database migrations and setup of sources
     cap deploy:migrations
     cap deploy:seed
 
