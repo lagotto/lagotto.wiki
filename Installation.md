@@ -141,6 +141,7 @@ Capistrano is a deployment automation tool: http://capistranorb.com
 On your development machine, install Capistrano
 
     rvmsudo gem install capistrano
+    rvmsudo gem install rvm-capistrano
     
 **Go to project root, then enable Capistrano**
 
@@ -151,6 +152,7 @@ On your development machine, install Capistrano
 
     # config/deploy.rb
     require "bundler/capistrano"
+    require "rvm/capistrano"
     load 'deploy/assets'
 
     server "EXAMPLE.ORG", :app, :web, :db, :primary => true
@@ -161,6 +163,7 @@ On your development machine, install Capistrano
     set :password, "EXAMPLE"
     set :deploy_to, "/var/www/#{application}"
     set :deploy_via, :remote_cache
+    set :use_sudo, false
 
     set :scm, "git"
     set :repository, "git://github.com/articlemetrics/alm.git"
@@ -172,6 +175,7 @@ On your development machine, install Capistrano
     set :web_server_type,   :apache     # :apache, :nginx
     set :app_server_type,   :passenger  # :passenger, :mongrel
     set :db_server_type,    :mysql      # :mysql, :postgresql, :sqlite
+    set :rvm_ruby_string, :local
 
     set :keep_releases, 5
 
@@ -196,14 +200,14 @@ On your development machine, install Capistrano
 **Configure Server**
 
     sudo mkdir /var/www/alm/shared/config
-    sudo chown www-data:www-data /var/www/alm/shared/config
+    sudo chown deploy:deploy /var/www/alm/shared/config
 
     # Add these two files from your development machine, add configuration
     /var/www/alm/shared/config/database.yml
     /var/www/alm/shared/config/settings.yml
     
-    sudo chown www-data:www-data /var/www/alm/shared/config/database.yml
-    sudo chown www-data:www-data /var/www/alm/shared/config/settings.yml
+    sudo chown deploy:deploy /var/www/alm/shared/config/database.yml
+    sudo chown deploy:deploy /var/www/alm/shared/config/settings.yml
 
 **Deploy your application**
 
