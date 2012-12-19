@@ -59,6 +59,7 @@ RVM (Ruby Version Manager) is the standard tool to install Ruby and Rubygems: ht
     # multi-user install
     curl -L https://get.rvm.io | sudo bash -s stable
     sudo adduser deploy rvm
+    source /etc/profile.d/rvm.sh
     sudo rvm install ruby-1.9.3
     rvm --default use 1.9.3
     
