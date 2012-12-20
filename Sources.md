@@ -184,6 +184,15 @@ Most sources return information about each individual event (citation, bookmark,
 <td valign="top" width=15%>blog_name<br/>received_date</td>
 </tr>
 <tr>
+<td valign="top" width=25%>ScienceSeeker</td>
+<td valign="top" width=15%>id</td>
+<td valign="top" width=15%>href</td>
+<td valign="top" width=15%>updated</td>
+<td valign="top" width=15%>author</td>
+<td valign="top" width=15%>title</td>
+<td valign="top" width=15%>summary<br/>category<br/>recommendations</td>
+</tr>
+<tr>
 <td valign="top" width=25%>Twitter</td>
 <td valign="top" width=15%>id</td>
 <td valign="top" width=15%>url</td>
