@@ -8,6 +8,7 @@ The ALM application provides a number of public sources. Most sources require a 
 ### Blog Coverage
 * [Nature Blogs](https://github.com/articlemetrics/alm/wiki/nature)
 * [Research Blogging](https://github.com/articlemetrics/alm/wiki/researchblogging)
+* [ScienceSeeker](https://github.com/articlemetrics/alm/wiki/scienceseeker)
 
 ### Social Bookmarking
 * [CiteULike](https://github.com/articlemetrics/alm/wiki/citeulike)
