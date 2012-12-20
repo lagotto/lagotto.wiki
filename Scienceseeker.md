@@ -8,14 +8,14 @@ Research Blogging is a science blog aggregator.
 </tr>
 <tr>
 <td valign="top" width=20%><strong>ALM Configuration</strong></td>
-<td valign="top" width=80%>staleness: [ <%= 1.day %>, <%= 1.day %>, <%= 1.month * 0.25 %>, <%= 1.month %> ]<br/>batch_time_interval: 1.hour</td>
+<td valign="top" width=80%>staleness: ```[ <%= 1.day %>, <%= 1.day %>, <%= 1.month * 0.25 %>, <%= 1.month %> ]```<br/>batch_time_interval: 1.hour</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>ALM Core Attributes</strong></td>
 <td valign="top" width=80%>url (as href)<br/>contributor (as author)<br/>date (as updated)</td>
 </tr>
 <td valign="top" width=20%><strong>ALM Other Attributes</strong></td>
-<td valign="top" width=80%>title<br/>summary</td>
+<td valign="top" width=80%>title<br/>summary<br/>recommendations</td>
 </tr>
 <tr>
 <td valign="top" width=30%><strong>Protocol</strong></td>
