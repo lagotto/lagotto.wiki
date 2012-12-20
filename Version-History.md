@@ -1,3 +1,9 @@
+### 2.4 (December 20, 2012)
+* test coverage for CouchDB, background jobs and rake tasks
+* small updates to the v3 API
+* many small bug fixes and tweaks
+* Rails 3.2.9
+
 ### 2.3 (October 30, 2012)
 * updated API (v3)
 
