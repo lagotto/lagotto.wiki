@@ -12,7 +12,7 @@ Research Blogging is a science blog aggregator.
 </tr>
 <tr>
 <td valign="top" width=20%><strong>ALM Core Attributes</strong></td>
-<td valign="top" width=80%>url (as post_URL)<br/>contributor (as author)<br/>date (as updated)</td>
+<td valign="top" width=80%>url (as href)<br/>contributor (as author)<br/>date (as updated)</td>
 </tr>
 <td valign="top" width=20%><strong>ALM Other Attributes</strong></td>
 <td valign="top" width=80%>title<br/>summary</td>
