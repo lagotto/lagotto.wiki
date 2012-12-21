@@ -21,6 +21,7 @@ The ALM application provides a number of public sources. Most sources require a 
 * PLOS Usage Stats
 * PubMed Central Usage Stats
 * Twitter
+* Scopus
 * Web of Science
 
 ### Planned Sources
