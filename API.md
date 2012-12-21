@@ -27,15 +27,25 @@ The version 3 API supports queries for DOI, PubMed ID, PubMed Central ID and Men
 You can also use the old query format:
 ``/api/v3/articles/info:pmid/22590526``
 
-### info=summary|detail
+### info=summary|detail|event|history
 With the **summary** parameter no source information or metrics are provided, only article metadata such as DOI, PubMed ID, title or publication date. 
 
 With the **detail** parameter all historical data and all raw data sent by the source are provided.
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&info=detail``
 
+With the **event** parameter all raw data sent by the source are provided.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&info=event``
+
+With the **history** parameter all historical data are provided.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&info=history``
+
 ### days=x or months=x
 With either of these parameters, the metrics are provided for a timepoint a given number of days or months after publiation. The response format is the same as the default response.
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&days=30``
+
+### year=x
+The metrics are provided for a timepoint at the end of the given year. The response format is the same as the default response.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&year=2011``
 
 ## Metrics
 The metrics for every source are returned as total number, and separated in categories, e.g. ``html`` and ``pdf`` views for usage data, ``shares`` and ``groups`` for Mendeley, or ``shares``, ``likes`` and ``comments`` for Facebook. The same seven categories are always returned for every source to simplify parsing of API responses:
@@ -48,7 +58,7 @@ The metrics for every source are returned as total number, and separated in cate
 
 * **Facebook**: shares, likes, comments
 
-* **CrossRef, PubMed, Nature Blogs, ResearchBlogging**: citations
+* **CrossRef, PubMed, Nature Blogs, ResearchBlogging, ScienceSeeker**: citations
 
 * **Wikipedia**: shares, citations
 
