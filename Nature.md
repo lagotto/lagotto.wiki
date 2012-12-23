@@ -1,4 +1,4 @@
-Nature Blogs is a science blog aggregator (temporarily offline as of July 2012).
+Nature Blogs is a science blog aggregator.
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
