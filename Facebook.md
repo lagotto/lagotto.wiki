@@ -1,5 +1,7 @@
 Facebook is the largest social network.
 
+You need an app access token to use this source, more information at http://developers.facebook.com/docs/howtos/login/login-as-app/
+
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
