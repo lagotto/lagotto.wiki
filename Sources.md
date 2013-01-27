@@ -5,6 +5,9 @@ The ALM application provides a number of public sources. Most sources require a 
 * [PubMed Central Citations](https://github.com/articlemetrics/alm/wiki/pubmed)
 * [Wikipedia](https://github.com/articlemetrics/alm/wiki/wikipedia)
 
+### Usage Stats
+* [Copernicus](https://github.com/articlemetrics/alm/wiki/copernicus)
+
 ### Blog Coverage
 * [Nature Blogs](https://github.com/articlemetrics/alm/wiki/nature)
 * [Research Blogging](https://github.com/articlemetrics/alm/wiki/researchblogging)
