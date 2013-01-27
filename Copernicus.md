@@ -1,4 +1,4 @@
-Copernicus Publications is an Open Access publisher.
+This source is providing usage stats from the Open Access publisher Copernicus Publications.
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
