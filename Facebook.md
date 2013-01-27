@@ -47,34 +47,22 @@ Information about obtaining an app access token for this source can be found at 
 </table>
 
 ## Example Response
-    [
-       {
-           "commentsbox_count": 0,
-           "like_count": 0,
-           "normalized_url": "http://dx.plos.org/10.1371/journal.pbio.0000002",
-           "comments_fbid": null,
-           "total_count": 0,
-           "comment_count": 0,
-           "url": "dx.plos.org/10.1371/journal.pbio.0000002",
-           "share_count": 0,
-           "click_count": 0
-       },
-       {
-           "commentsbox_count": 0,
-           "like_count": 0,
-           "normalized_url": "http://www.plosbiology.org/article/info:doi/10.1371/journal.pbio.0000002",
-           "comments_fbid": 10150608377818440,
-           "total_count": 3,
-           "comment_count": 0,
-           "url": "plosbiology.org/article/info:doi/10.1371/journal.pbio.0000002",
-           "share_count": 3,
-           "click_count": 0
-       }
-    ]
+     {
+         "commentsbox_count": 0,
+         "like_count": 0,
+         "normalized_url": "http://www.plosbiology.org/article/info:doi/10.1371/journal.pbio.0000002",
+         "comments_fbid": 10150608377818440,
+         "total_count": 3,
+         "comment_count": 0,
+         "url": "plosbiology.org/article/info:doi/10.1371/journal.pbio.0000002",
+         "share_count": 3,
+         "click_count": 0
+     }
 
 ## Source Code
 The source code is available [here](https://github.com/articlemetrics/alm/blob/master/app/models/sources/facebook.rb). 
 
 ## Further Documentation
 * [Facebook Developer Documentation](http://developers.facebook.com/docs/reference/fql/link_stat/)
+* [Obtain a Facebook access token](http://developers.facebook.com/docs/howtos/login/login-as-app/)
 * [Koala Facebook library](https://github.com/arsduo/koala/)
