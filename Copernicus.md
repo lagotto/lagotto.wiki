@@ -1,4 +1,4 @@
-[Copernicus Publications](http://publications.copernicus.org) is an Open Access publisher.
+Copernicus Publications is an Open Access publisher.
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
@@ -65,3 +65,6 @@
 
 ## Source Code
 The source code is available [here](https://github.com/articlemetrics/alm/blob/master/app/models/sources/copernicus.rb). 
+
+## Further information
+* [Copernicus Publications website](http://publications.copernicus.org)
