@@ -65,4 +65,3 @@ The source code is available [here](https://github.com/articlemetrics/alm/blob/m
 ## Further Documentation
 * [Facebook Developer Documentation](http://developers.facebook.com/docs/reference/fql/link_stat/)
 * [Obtain a Facebook access token](http://developers.facebook.com/docs/howtos/login/login-as-app/)
-* [Koala Facebook library](https://github.com/arsduo/koala/)
