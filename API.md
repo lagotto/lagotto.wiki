@@ -1,4 +1,4 @@
-Version 3 of the API was released October 30, 2012 (ALM 2.3). The old [[API v2]] is still available, and will be supported at least until March 2013.
+Version 3 of the API was released October 30, 2012 (ALM 2.3). The old [[API v2]] is still available, and will be supported at least until May 2013.
 
 ## Base URL
 All API calls to the version 3 API start with ``/api/v3/articles``. 
@@ -46,6 +46,10 @@ With either of these parameters, the metrics are provided for a timepoint a give
 ### year=x
 The metrics are provided for a timepoint at the end of the given year. The response format is the same as the default response.
 ``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&year=2011``
+
+### source=x
+Only provide metrics for a given source, or a list of sources. The response format is the same as the default response.
+``/api/v3/articles?ids=10.1371%2Fjournal.pone.0036240,10.1371%2Fjournal.pbio.0020413&source=mendeley,crossref``
 
 ## Metrics
 The metrics for every source are returned as total number, and separated in categories, e.g. ``html`` and ``pdf`` views for usage data, ``shares`` and ``groups`` for Mendeley, or ``shares``, ``likes`` and ``comments`` for Facebook. The same seven categories are always returned for every source to simplify parsing of API responses:
