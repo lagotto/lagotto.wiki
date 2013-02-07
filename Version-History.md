@@ -1,3 +1,8 @@
+### 2.5 (February 1, 2013)
+* admin dashboard
+* RSS feeds
+* Rails 3.2.11
+
 ### 2.4 (December 20, 2012)
 * test coverage for CouchDB, background jobs and rake tasks
 * small updates to the v3 API
