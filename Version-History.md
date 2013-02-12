@@ -1,5 +1,6 @@
 ### 2.5 (February 1, 2013)
 * admin dashboard
+* First visualizations based on d3.js
 * RSS feeds
 * Rails 3.2.11
 
