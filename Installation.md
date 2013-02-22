@@ -9,15 +9,15 @@ CouchDB is used to store the responses from external API calls, MySQL is used fo
 ALM requires Ruby 1.9.3. Not all Linux distributions include Ruby 1.9 as a standard install, which makes it more difficult than it should be. [RVM][rvm] and [Rbenv][rbenv] are Ruby version management tools for installing Ruby 1.9. Unfortunately they also introduce additional dependencies.
 
 #### Installation Options
-There are several installation options, the following two should cover most scenarios:
+There are many installation options, but the following two should cover most scenarios:
 
 * on a development machine: installation in a virtual machine via Vagrant is strongly recommended
 * on a server: manual installation is recommended, with code updates via Capistrano
 
-Automated installation via VMware or Amazon EC2 will be added soon. Running the ALM application in a Platform as a Service (PaaS) system such as Heroku is possibly, but has not been tested.
+Instructions for automated installation via VMware or Amazon EC2 will be added soon. Running the ALM application in a Platform as a Service (PaaS) system such as Heroku is possibly, but has not been tested.
 
 ## Automatic Installation using Vagrant
-This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
+This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [Virtualbox][virtualbox] and [Vagrant][vagrant]. Then install the application with:
     
     git clone git://github.com/articlemetrics/alm.git alm
     cd alm
@@ -41,10 +41,10 @@ The code for the ALM application is in a shared folder and can be reached both f
     vagrant ssh
     cd /vagrant
 	
-The `vagrant` user on the virtual machine has the password `vagrant`, and has sudo privileges. The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached via port forwarding. 
+The `vagrant` user on the virtual machine has the password `vagrant`, and has sudo privileges. The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached from the virtual machine or via port forwarding. 
 
 ## Manual installation
-These instructions assume a default installation of Ubuntu 12.04.
+These instructions assume a default installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9.
 
 #### Update package lists
 
