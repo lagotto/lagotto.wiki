@@ -14,6 +14,7 @@ Don't forget to set up the CouchDB URL in `settings.yml` and include username an
 
     couchdb_url: http://localhost:5984/alm/
 or
+
     couchdb_url: http://username:password@localhost:5984/alm/
 
 Also don't forget to add this to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
