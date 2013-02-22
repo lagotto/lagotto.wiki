@@ -122,6 +122,7 @@ Please use appropriate settings for `ServerName`. Also don't forget to add`Allow
 
 #### Install required Ruby gems
 
+    cd /var/www/alm
     bundle install
 
 #### Install ALM databases
