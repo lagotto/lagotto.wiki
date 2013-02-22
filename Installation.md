@@ -99,7 +99,7 @@ Passenger is a Rails application server: http://www.modrails.com
 #### Set up virtual host
 Please use appropriate settings for `ServerName`. Also don't forget to add`AllowEncodedSlashes On` to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
 
-    # /etc/apache2/sites-available/alm.conf
+    # /etc/apache2/sites-available/alm
         <VirtualHost *:80>
       ServerName EXAMPLE.ORG
       DocumentRoot /var/www/alm/public
