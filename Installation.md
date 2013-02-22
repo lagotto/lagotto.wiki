@@ -66,13 +66,11 @@ These instructions assume a default installation of Ubuntu 12.04. Installation o
 
     sudo apt-get install ruby1.9.3
 
-#### Install Javascript
-
-    sudo apt-get install nodejs nodejs-dev
-
-#### Install Bundler
+#### Install Javascript and Bundler
 Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
 
+    sudo apt-get install nodejs nodejs-dev
+    sudo gem install therubyracer -v '0.11.3'
     sudo gem install bundler
 
 #### Install Apache and dependencies required for Passenger
