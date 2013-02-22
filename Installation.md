@@ -138,7 +138,7 @@ You want to at least set the MySQL username/password in database.yml, using the 
     sudo service apache2 reload
 
 ## Remote Installation via Capistrano
-This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates, database migrations and server restarts, but you still have to do the initial server setup. Please follow the steps for manual installation until `Set up virtual host`. There are three important differences:
+This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates, database migrations and server restarts, but you still have to do the initial server setup. Please follow the steps for manual installation, but there are three important differences:
 
     # We will do this step with Capistrano, and we need RAILS_ENV=production
     rake db:setup RAILS_ENV=development
