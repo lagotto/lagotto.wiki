@@ -123,18 +123,18 @@ Please use appropriate settings for `ServerName`. Also don't forget to add`Allow
     cd /var/www/alm
     bundle install
 
-#### Install ALM databases
-
-    cd /var/www/alm
-    rake db:setup RAILS_ENV=development
-    curl -X PUT http://localhost:5984/alm/
-
 #### Set ALM configuration settings
 You want to at least set the MySQL username/password in database.yml, using the credentials that you generated earlier.
 
     cd /var/www/alm
     cp config/database.yml.example config/database.yml
     cp config/settings.yml.example config/settings.yml
+
+#### Install ALM databases
+
+    cd /var/www/alm
+    rake db:setup RAILS_ENV=development
+    curl -X PUT http://localhost:5984/alm/
 
 #### Start Apache
 
