@@ -14,7 +14,7 @@ There are many installation options, but the following two should cover most sce
 * on a development machine: installation in a virtual machine via Vagrant is strongly recommended
 * on a server: manual installation is recommended, with code updates via Capistrano
 
-Instructions for automated installation via VMware or Amazon EC2 will be added soon. Running the ALM application in a Platform as a Service (PaaS) system such as Heroku is possibly, but has not been tested.
+Instructions for automated installation via VMware or Amazon EC2 will be added soon. Hosting the ALM application at a Platform as a Service (PaaS) provider such as Heroku is possible, but has not been tested.
 
 ## Automatic Installation using Vagrant
 This is the preferred way to install the ALM application on a development machine. The application will automatically be installed in a self-contained virtual machine. Download and install [Virtualbox][virtualbox] and [Vagrant][vagrant]. Then install the application with:
