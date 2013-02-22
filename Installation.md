@@ -19,7 +19,7 @@ Instructions for automated installation via VMware or Amazon EC2 will be added s
 ## Automatic Installation using Vagrant
 This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [Virtualbox][virtualbox] and [Vagrant][vagrant]. Then install the application with:
     
-    git clone git://github.com/articlemetrics/alm.git alm
+    git clone git://github.com/articlemetrics/alm.git
     cd alm
     vagrant up
       
@@ -61,7 +61,16 @@ These instructions assume a default installation of Ubuntu 12.04. Installation o
 #### Install Ruby 1.9.3
 
     sudo apt-get install ruby1.9.3
-    
+
+#### Get ALM source code from Github
+
+    sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
+
+#### Install required Ruby gems
+
+    cd /var/www/alm
+    bundle install
+
 #### Install databases
 
     sudo apt-get install couchdb mysql-server
@@ -91,33 +100,21 @@ Passenger is a Rails application server: http://www.modrails.com
 Please use appropriate settings for `ServerName` and `ServerAdmin`. 
 
     # /etc/apache2/sites-available/alm
-    <VirtualHost *>
+        <VirtualHost *:80>
       ServerName EXAMPLE.ORG
       ServerAdmin EXAMPLE@EXAMPLE.ORG
-      ErrorLog /var/log/apache2/error_alm.log
-
       DocumentRoot /var/www/alm/current/public
 
-      <Directory />
-        Options FollowSymLinks
-        AllowOverride All
-      </Directory>
-
       <Directory /var/www/alm/current/public>
-        Options -Indexes FollowSymLinks MultiViews
-        AllowOverride All
+        Options FollowSymLinks
+        AllowOverride None
         Order allow,deny
         Allow from all
       </Directory>
 
       # Important for ALM: keeps Apache from messing up encoded embedded slashes in DOIs
       AllowEncodedSlashes On
-  
-      # Deflate
-      AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/xhtml+xml text/javascript
-      BrowserMatch ^Mozilla/4 gzip-only-text/html
-      BrowserMatch ^Mozilla/4.0[678] no-gzip
-      BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+
     </VirtualHost>
 
     sudo a2dissite default
