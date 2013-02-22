@@ -1,9 +1,20 @@
-ALM is a standard Ruby on Rails application with the following requirements:
+ALM is a typical Ruby on Rails web application with the following requirements:
 
 * Ruby 1.9.3
 * CouchDB 1.1
 
 CouchDB is used to store the responses from external API calls, MySQL is used for everything else. The application has been tested with Apache/Passenger, but should also run in other deployment environments, e.g. Nginx/Unicorn or WEBrick. ALM uses Ruby on Rails 3.2.x. The application has extensive test coverage using Rspec and Cucumber.
+
+#### Ruby 1.9
+ALM requires Ruby 1.9.3. Not all Linux distributions include Ruby 1.9 as a standard install, which makes it more difficult than it should be. [RVM][rvm] and [Rbenv][rbenv] are Ruby version management tools for installing Ruby 1.9. Unfortunately they also introduce additional dependencies.
+
+#### Installation Options
+There are several installation options, the following two should cover most scenarios:
+
+* on a development machine: installation in a virtual machine via Vagrant is strongly recommended
+* on a server: manual installation is recommended, with code updates via Capistrano
+
+Automated installation via VMware or Amazon EC2 will be added soon. Running the ALM application in a Platform as a Service (PaaS) system such as Heroku is possibly, but has not been tested.
 
 ## Automatic Installation using Vagrant
 This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
@@ -14,6 +25,8 @@ This is the preferred way to install the ALM application as a developer. The app
       
 [virtualbox]: https://www.virtualbox.org/wiki/Downloads
 [vagrant]: http://downloads.vagrantup.com/
+[rvm]: https://rvm.io
+[rbenv]: https://github.com/sstephenson/rbenv
 
 This installs the ALM server on a Ubuntu 12.04 virtual machine. After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
 
