@@ -75,6 +75,7 @@ Passenger is a Rails application server: http://www.modrails.com
     sudo a2enmod passenger
 
 #### Set up virtual host
+Please use appropriate settings for `ServerName` and `ServerAdmin`. 
 
     # /etc/apache2/sites-available/alm
     <VirtualHost *>
