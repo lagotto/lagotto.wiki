@@ -119,10 +119,16 @@ Bundler is a tool to manage dependencies of Ruby applications: http://gembundler
 
     sudo gem install bundler
 
-_This concludes the server installation. The following steps are done on your development machine._
+#### Install ALM App and required gems
 
-#### Setup Capistrano
-Capistrano is a deployment automation tool: http://capistranorb.com
+    git clone git://github.com/articlemetrics/alm.git /var/www/alm
+    cd /var/www/alm
+    
+    bundle install
+
+## Remote Installation via Capistrano
+This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com.  
+
 On your development machine, install Capistrano
 
     sudo gem install capistrano
