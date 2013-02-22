@@ -39,11 +39,9 @@ These instructions assume a default installation of Ubuntu 12.04.
 
 #### Install required packages
 
-    sudo apt-get install libxslt-dev libxml2-dev curl
-
     sudo apt-get install curl git-core patch \
     build-essential bison zlib1g-dev libssl-dev libxml2-dev \
-    libxml2-dev sqlite3 libsqlite3-dev autotools-dev \
+    libxml2-dev sqlite3 libsqlite3-dev autotools-dev libcurl4-openssl-dev \
     libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
     libyaml-dev libtool
 
@@ -57,24 +55,22 @@ These instructions assume a default installation of Ubuntu 12.04.
 
 #### Install Apache and dependencies required for Passenger
 
-    sudo apt-get install apache2 libcurl4-openssl-dev apache2-prefork-dev libapr1-dev libaprutil1-dev
+    sudo apt-get install apache2 apache2-prefork-dev libapr1-dev libaprutil1-dev
 
 #### Install and configure Passenger
 Passenger is a Rails application server: http://www.modrails.com
 
-    sudo gem install passenger
+    sudo gem install passenger -v 3.0.19
     sudo passenger-install-apache2-module --auto
 
-    # Paste in from passenger install script
+#### Enable Passenger module
 
     # /etc/apache2/mods-available/passenger.load
-    LoadModule passenger_module /usr/local/rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18/ext/apache2/mod_passenger.so
+    LoadModule passenger_module /var/lib/gems/1.9.1/gems/passenger-3.0.19/ext/apache2/mod_passenger.so
 
     # /etc/apache2/mods-available/passenger.conf
-    <IfModule passenger_module>
-     PassengerRoot /usr/local/rvm/gems/ruby-1.9.3-p286/gems/passenger-3.0.18
-     PassengerRuby /usr/local/rvm/wrappers/ruby-1.9.3-p286/ruby
-    </IfModule>
+    PassengerRoot /var/lib/gems/1.9.1/gems/passenger-3.0.19
+    PassengerRuby /usr/bin/ruby1.9.1
 
     sudo a2enmod passenger
 
