@@ -53,27 +53,23 @@ Also don't forget to add this to the Apache virtual host file in order to keep A
 
     sudo apt-get update
 
-#### Install RVM, Ruby 1.9.3 and RubyGems
-RVM (Ruby Version Manager) is the standard tool to install Ruby and Rubygems: http://rvm.io
+#### Install required packages
 
-    # Install required packages
+    sudo apt-get install libxslt-dev libxml2-dev curl
+
     sudo apt-get install curl git-core patch \
     build-essential bison zlib1g-dev libssl-dev libxml2-dev \
     libxml2-dev sqlite3 libsqlite3-dev autotools-dev \
     libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
     libyaml-dev libtool
 
-    # multi-user install
-    curl -L https://get.rvm.io | sudo bash -s stable
-    sudo adduser deploy rvm
-    source /etc/profile.d/rvm.sh
-    sudo rvm install ruby-1.9.3
-    rvm --default use 1.9.3
+#### Install Ruby 1.9.3
+
+    sudo apt-get install ruby1.9.3
     
 #### Install databases
 
-    sudo apt-get install couchdb
-    sudo apt-get install mysql-server
+    sudo apt-get install couchdb mysql-server
 
 #### Install Apache and dependencies required for Passenger
 
@@ -82,8 +78,8 @@ RVM (Ruby Version Manager) is the standard tool to install Ruby and Rubygems: ht
 #### Install and configure Passenger
 Passenger is a Rails application server: http://www.modrails.com
 
-    rvmsudo gem install passenger
-    rvmsudo passenger-install-apache2-module
+    sudo gem install passenger
+    sudo passenger-install-apache2-module --auto
 
     # Paste in from passenger install script
 
@@ -140,7 +136,7 @@ Passenger is a Rails application server: http://www.modrails.com
 #### Install Bundler
 Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
 
-    rvmsudo gem install bundler
+    sudo gem install bundler
 
 _This concludes the server installation. The following steps are done on your development machine._
 
@@ -148,8 +144,7 @@ _This concludes the server installation. The following steps are done on your de
 Capistrano is a deployment automation tool: http://capistranorb.com
 On your development machine, install Capistrano
 
-    rvmsudo gem install capistrano
-    rvmsudo gem install rvm-capistrano
+    sudo gem install capistrano
     
 **Go to project root, then enable Capistrano**
 
@@ -160,7 +155,6 @@ On your development machine, install Capistrano
 
     # config/deploy.rb
     require "bundler/capistrano"
-    require "rvm/capistrano"
     load 'deploy/assets'
 
     server "EXAMPLE.ORG", :app, :web, :db, :primary => true
