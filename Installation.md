@@ -19,14 +19,17 @@ After installation is finished (this can take up to 15 min on the first run) you
 
     http://localhost:8080
 
-To get to the application root directory in the virtual machine, do
+The code for the ALM application is in a shared folder and can be reached both from the host and virtual machine. To get to the application root directory in the virtual machine, do
 
     vagrant ssh
     cd /vagrant
 	
-The Rails application runs in Development mode. The database servers can be reached via port forwarding. The MySQL password is stored at `config/database.yml`. Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
+The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached via port forwarding. 
+
+Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
 
 ### Manual installation
+These instructions assume a default installation of Ubuntu 12.04.
 
 In a manual installation the following configuration files have to be created using the examples provided:
 
@@ -44,7 +47,7 @@ Also don't forget to add this to the Apache virtual host file in order to keep A
 
     AllowEncodedSlashes On
 
-These instructions assume a default installation of Ubuntu 12.04.
+
 
 #### Update package lists
 
