@@ -17,7 +17,7 @@ There are many installation options, but the following two should cover most sce
 Instructions for automated installation via VMware or Amazon EC2 will be added soon. Running the ALM application in a Platform as a Service (PaaS) system such as Heroku is possibly, but has not been tested.
 
 ## Automatic Installation using Vagrant
-This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [Virtualbox][virtualbox] and [Vagrant][vagrant]. Then install the application with:
+This is the preferred way to install the ALM application on a development machine. The application will automatically be installed in a self-contained virtual machine. Download and install [Virtualbox][virtualbox] and [Vagrant][vagrant]. Then install the application with:
     
     git clone git://github.com/articlemetrics/alm.git
     cd alm
