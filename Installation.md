@@ -5,6 +5,29 @@ ALM is a standard Ruby on Rails application with the following requirements:
 
 CouchDB is used to store the responses from external API calls, MySQL is used for everything else. The application has been tested with Apache/Passenger, but should also run in other deployment environments, e.g. Nginx/Unicorn or WEBrick. ALM uses Ruby on Rails 3.2.x.
 
+### Using Vagrant/Chef
+This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
+    
+    git clone git://github.com/articlemetrics/alm.git alm
+    cd alm
+    vagrant up
+      
+[virtualbox]: https://www.virtualbox.org/wiki/Downloads
+[vagrant]: http://downloads.vagrantup.com/
+
+After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
+
+    http://localhost:8080
+
+To get to the application root directory in the virtual machine, do
+
+    vagrant ssh
+    cd /vagrant
+	
+The Rails application runs in Development mode. The database servers can be reached via port forwarding. The MySQL password is stored at `config/database.yml`. Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
+
+### Manual installation
+
 In a manual installation the following configuration files have to be created using the examples provided:
 
 * config/database.yml
@@ -21,24 +44,6 @@ Also don't forget to add this to the Apache virtual host file in order to keep A
 
     AllowEncodedSlashes On
 
-### Using Vagrant/Chef
-This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
-    
-    git clone git://github.com/articlemetrics/alm.git alm
-    cd alm
-    # (Optional) Enter usernames, passwords and API keys for external sources in dna.json
-    vagrant up
-      
-[virtualbox]: https://www.virtualbox.org/wiki/Downloads
-[vagrant]: http://downloads.vagrantup.com/
-
-If there is an error during installation, you can re-run the installation script with `vagrant provision`. After installation is finished (this can take up to 10 min on the first run) you can access the ALM application with your web browser at
-
-    http://localhost:8080
-	
-The Rails application runs in Development mode. The database servers are made available at ports 3307 (MySQL) and 5985 (CouchDB). For SSH use command `vagrant ssh`, the application root is at `/vagrant`. The MySQL password is randomly generated and is stored at `config/database.yml`. Seven sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike and PubMed Central Citations can be used without further configuration. Ten sample articles from PLOS are provided.
-
-### Manual installation
 These instructions assume a default installation of Ubuntu 12.04.
 
 #### Update package lists
