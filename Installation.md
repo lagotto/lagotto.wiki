@@ -15,7 +15,7 @@ This is the preferred way to install the ALM application as a developer. The app
 [virtualbox]: https://www.virtualbox.org/wiki/Downloads
 [vagrant]: http://downloads.vagrantup.com/
 
-After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
+This installs the ALM server on a Ubuntu 12.04 virutal machine. After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
 
     http://localhost:8080
 
@@ -24,9 +24,7 @@ The code for the ALM application is in a shared folder and can be reached both f
     vagrant ssh
     cd /vagrant
 	
-The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached via port forwarding. 
-
-Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
+The `vagrant` user on the virtual machine has the password `vagrant`, and has sudo privileges. The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached via port forwarding. 
 
 ## Manual installation
 These instructions assume a default installation of Ubuntu 12.04.
@@ -217,9 +215,9 @@ On your development machine, install Capistrano
     cap deploy:migrations
     cap deploy:seed
 
-## Usage
+## Setup
 
-### Setup
+Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
 
 Groups and sources are already configured if you installed via Chef/Vagrant, or if you issued the `rake db:setup` command. You can also add groups and sources later with `rake db:seed`. 
 
