@@ -106,6 +106,7 @@ Passenger is a Rails application server: http://www.modrails.com
       BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
     </VirtualHost>
 
+    sudo a2dissite default
     sudo a2ensite alm
     sudo service apache2 reload
 
