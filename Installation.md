@@ -40,7 +40,7 @@ These instructions assume a default installation of Ubuntu 12.04.
 #### Install required packages
 
     sudo apt-get install curl git-core patch \
-    build-essential bison zlib1g-dev libssl-dev libxml2-dev \
+    build-essential bison zlib1g-dev libssl-dev \
     libxml2-dev autotools-dev libcurl4-openssl-dev \
     libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
     libyaml-dev libtool
