@@ -33,24 +33,6 @@ The `vagrant` user on the virtual machine has the password `vagrant`, and has su
 ## Manual installation
 These instructions assume a default installation of Ubuntu 12.04.
 
-In a manual installation the following configuration files have to be created using the examples provided:
-
-* config/database.yml
-* config/settings.yml
-
-Don't forget to set up the CouchDB URL in `settings.yml` and include username and password if necessary:
-
-    couchdb_url: http://localhost:5984/alm/
-or
-
-    couchdb_url: http://username:password@localhost:5984/alm/
-
-Also don't forget to add this to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
-
-    AllowEncodedSlashes On
-
-
-
 #### Update package lists
 
     sudo apt-get update
@@ -218,6 +200,22 @@ On your development machine, install Capistrano
     # only need on first deploy, database migrations and setup of sources
     cap deploy:migrations
     cap deploy:seed
+
+In a manual installation the following configuration files have to be created using the examples provided:
+
+* config/database.yml
+* config/settings.yml
+
+Don't forget to set up the CouchDB URL in `settings.yml` and include username and password if necessary:
+
+    couchdb_url: http://localhost:5984/alm/
+or
+
+    couchdb_url: http://username:password@localhost:5984/alm/
+
+Also don't forget to add this to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
+
+    AllowEncodedSlashes On
 
 ## Setup
 
