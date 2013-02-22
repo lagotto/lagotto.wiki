@@ -15,9 +15,13 @@ This is the preferred way to install the ALM application as a developer. The app
 [virtualbox]: https://www.virtualbox.org/wiki/Downloads
 [vagrant]: http://downloads.vagrantup.com/
 
-This installs the ALM server on a Ubuntu 12.04 virutal machine. After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
+This installs the ALM server on a Ubuntu 12.04 virtual machine. After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
 
     http://localhost:8080
+
+or
+
+    http://33.33.33.44
 
 The code for the ALM application is in a shared folder and can be reached both from the host and virtual machine. To get to the application root directory in the virtual machine, do
 
