@@ -58,9 +58,22 @@ These instructions assume a default installation of Ubuntu 12.04. Installation o
     libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
     libyaml-dev libtool
 
+#### Install databases
+
+    sudo apt-get install couchdb mysql-server
+
 #### Install Ruby 1.9.3
 
     sudo apt-get install ruby1.9.3
+
+#### Install Javascript
+
+    sudo apt-get install nodejs nodejs-dev
+
+#### Install Bundler
+Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
+
+    sudo gem install bundler
 
 #### Get ALM source code from Github
 
@@ -71,9 +84,19 @@ These instructions assume a default installation of Ubuntu 12.04. Installation o
     cd /var/www/alm
     bundle install
 
-#### Install databases
+#### Set ALM configuration settings
+You want to at least set the MySQL username/password in database.yml, using the credentials that you generated earlier.
 
-    sudo apt-get install couchdb mysql-server
+    cd /var/www/alm
+    cp config/database.yml.example config/database.yml
+    cp config/settings.yml.example config/settings.yml
+
+#### Install ALM databases
+Use `RAILS_ENV=production` for production servers.
+
+    cd /var/www/alm
+    rake db:setup RAILS_ENV=development
+    curl -X PUT http://localhost:5984/alm/
 
 #### Install Apache and dependencies required for Passenger
 
@@ -103,9 +126,9 @@ Please use appropriate settings for `ServerName` and `ServerAdmin`.
         <VirtualHost *:80>
       ServerName EXAMPLE.ORG
       ServerAdmin EXAMPLE@EXAMPLE.ORG
-      DocumentRoot /var/www/alm/current/public
+      DocumentRoot /var/www/alm/public
 
-      <Directory /var/www/alm/current/public>
+      <Directory /var/www/alm/public>
         Options FollowSymLinks
         AllowOverride None
         Order allow,deny
@@ -120,22 +143,6 @@ Please use appropriate settings for `ServerName` and `ServerAdmin`.
     sudo a2dissite default
     sudo a2ensite alm
     sudo service apache2 reload
-
-#### Install Javascript
-
-    sudo apt-get install nodejs nodejs-dev
-
-#### Install Bundler
-Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
-
-    sudo gem install bundler
-
-#### Install ALM App and required gems
-
-    git clone git://github.com/articlemetrics/alm.git /var/www/alm
-    cd /var/www/alm
-    
-    bundle install
 
 ## Remote Installation via Capistrano
 This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com.  
