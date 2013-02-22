@@ -36,7 +36,7 @@ or
 
     http://33.33.33.44
 
-The code for the ALM application is in a shared folder and can be reached both from the host and virtual machine. To get to the application root directory in the virtual machine, do
+The username and password for the web interface are `articlemetrics`. The code for the ALM application is in a shared folder and can be reached both from the host and virtual machine. To get to the application root directory in the virtual machine, do
 
     vagrant ssh
     cd /vagrant
