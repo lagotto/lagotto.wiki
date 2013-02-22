@@ -43,8 +43,10 @@ The code for the ALM application is in a shared folder and can be reached both f
 	
 The `vagrant` user on the virtual machine has the password `vagrant`, and has sudo privileges. The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached from the virtual machine or via port forwarding. 
 
-## Manual installation
+## Manual installation for development
 These instructions assume a default installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9.
+
+Manual installation is typically done on production servers. The directory layout will therefore be different from a development machine and typically includes a `shared` folder for configuration and log files. 
 
 #### Update package lists
 
@@ -75,24 +77,7 @@ Bundler is a tool to manage dependencies of Ruby applications: http://gembundler
 
     sudo gem install bundler
 
-#### Get ALM source code from Github
-
-    sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
-
-#### Install required Ruby gems
-
-    cd /var/www/alm
-    bundle install
-
-#### Set ALM configuration settings
-You want to at least set the MySQL username/password in database.yml, using the credentials that you generated earlier.
-
-    cd /var/www/alm
-    cp config/database.yml.example config/database.yml
-    cp config/settings.yml.example config/settings.yml
-
 #### Install ALM databases
-Use `RAILS_ENV=production` for production servers.
 
     cd /var/www/alm
     rake db:setup RAILS_ENV=development
@@ -120,12 +105,11 @@ Passenger is a Rails application server: http://www.modrails.com
     sudo a2enmod passenger
 
 #### Set up virtual host
-Please use appropriate settings for `ServerName` and `ServerAdmin`. 
+Please use appropriate settings for `ServerName`. Also don't forget to add`AllowEncodedSlashes On` to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
 
     # /etc/apache2/sites-available/alm
         <VirtualHost *:80>
       ServerName EXAMPLE.ORG
-      ServerAdmin EXAMPLE@EXAMPLE.ORG
       DocumentRoot /var/www/alm/public
 
       <Directory /var/www/alm/public>
@@ -140,14 +124,145 @@ Please use appropriate settings for `ServerName` and `ServerAdmin`.
 
     </VirtualHost>
 
+#### Set ALM configuration settings
+You want to at least set the MySQL username/password in database.yml, using the credentials that you generated earlier.
+
+    cd /var/www/alm
+    cp config/database.yml.example config/database.yml
+    cp config/settings.yml.example config/settings.yml
+
+#### Start Apache
+
     sudo a2dissite default
     sudo a2ensite alm
     sudo service apache2 reload
 
 ## Remote Installation via Capistrano
-This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com.  
+This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates, database migrations and server restarts, but you still have to do the initial server setup. Please follow the steps for manual installation until `Set up virtual host`. There are three important differences:
 
-On your development machine, install Capistrano
+    # We will do this step with Capistrano, and we need RAILS_ENV=production
+    rake db:setup RAILS_ENV=development
+
+    # /etc/apache2/sites-available/alm
+    DocumentRoot /var/www/alm/current/public
+    <Directory /var/www/alm/current/public>
+
+    # Add these two files from your development machine, change settings as needed
+    /var/www/alm/database.yml
+    /var/www/alm/settings.yml
+    
+    sudo chown deploy:deploy /var/www/alm/shared/database.yml
+    sudo chown deploy:deploy /var/www/alm/shared/settings.yml
+
+Capistrano requires a local installation of the ALM app, done either via Vagrant or manually (see above). The following commands are issued on the local installation.
+
+#### Install Capistrano
+
+    sudo gem install capistrano
+    
+#### Go to project root, then enable Capistrano
+
+    cd /var/www/alm
+    capify .
+
+#### Edit deployment configuration
+Edit the deployment configuration file that was just created by Capistrano
+
+    # /var/www/alm/config/deploy.rb
+    require "bundler/capistrano"
+    load 'deploy/assets'
+
+    server "EXAMPLE.ORG", :app, :web, :db, :primary => true
+
+    set :application, "alm"
+    set :user, "deploy"
+    set :group, "deploy"
+    set :password, "EXAMPLE"
+    set :deploy_to, "/var/www/#{application}"
+    set :deploy_via, :remote_cache
+    set :use_sudo, false
+
+    set :scm, "git"
+    set :repository, "git://github.com/articlemetrics/alm.git"
+    set :branch, "master"
+
+    set :bundle_without, [:development, :test]
+   
+    set :ruby_vm_type,      :mri        # :ree, :mri
+    set :web_server_type,   :apache     # :apache, :nginx
+    set :app_server_type,   :passenger  # :passenger, :mongrel
+    set :db_server_type,    :mysql      # :mysql, :postgresql, :sqlite
+
+    set :keep_releases, 5
+
+    namespace :deploy do
+      task :start do ; end
+      task :stop do ; end
+      task :restart, :roles => :app, :except => { :no_release => true } do
+        run "#{try_sudo} touch #{File.join(current_path,'tmp','restart.txt')}"
+      end
+    end
+
+    before "deploy:assets:precompile" do
+      run ["ln -nfs #{shared_path}/settings.yml #{release_path}/config/settings.yml",
+       "ln -nfs #{shared_path}/database.yml #{release_path}/config/database.yml",
+       ].join(" && ")
+    end
+
+#### Setup remote server
+
+    cd /var/www/alm
+    cap deploy:setup
+
+#### Deploy your application
+
+    # only need on first deploy, database migrations and setup of sources
+    cap deploy:migrations
+    cap deploy:seed
+
+## Setup
+
+Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
+
+Groups and sources are already configured if you installed via Chef/Vagrant, or if you issued the `rake db:setup` command. You can also add groups and sources later with `rake db:seed`. 
+
+The admin user can be created when using the web interface for the first time. After logging in as admin you can add articles and configure sources.
+
+The following configuration options for sources are stored in `source_configs.yml`:
+
+* job_batch_size: number of articles per job (default 200)
+* staleness: refresh interval (default 7 days)
+* batch_time_interval (default 1 hour) 
+* requests_per_day (default nil) 
+
+The following configuration options for sources are available via the web interface:
+
+* timeout (default 30 sec)
+* disable delay (default 10 sec)
+* number of workers for the job queue (default 1)
+* whether the results can be shared via the API (default true)
+* maximum number of failed queries allowed before being disabled (default 200)
+* maximum number of failed queries allowed in a time interval (default 86400 sec)
+
+Through these setup options the behavior of sources can be fine-tuned. Please contact us if you have any questions.
+
+### Adding articles
+
+Articles can be added via the web interface (after logging in as admin), or via `rake doi_import <DOI_DUMP` (see below).
+
+### Adding metrics
+
+Metrics are automatically added in the background, using the [delayed_job](https://github.com/collectiveidea/delayed_job) queuing system. The results returned by external APIs are stored in CouchDB.
+
+When we have to update the metrics for an article (determined by the staleness interval), a job is added to the background queue for that source. A delayed_job worker will then process this job in the background. We have to set up a queue and at least one worker for every source. In development mode this is done with `foreman`, using the configuration in `Procfile`:
+    
+    foreman start
+    
+In production mode the background processes run via the `upstart`system utility. The Chef/Vagrant setup has the upstart scripts already configured, otherwise this can be done (where USER is the user running the web server) via
+
+    rvmsudo foreman export upstart /etc/init -a alm -f Procfile.prod -l /USER/log -u USER
+
+Replace ``rvmsudo`` with ``sudo`` if you don't use RVM.
 
     sudo gem install capistrano
     
