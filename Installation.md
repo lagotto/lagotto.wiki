@@ -5,7 +5,7 @@ ALM is a standard Ruby on Rails application with the following requirements:
 
 CouchDB is used to store the responses from external API calls, MySQL is used for everything else. The application has been tested with Apache/Passenger, but should also run in other deployment environments, e.g. Nginx/Unicorn or WEBrick. ALM uses Ruby on Rails 3.2.x.
 
-## Using Vagrant/Chef
+## Automatic Installation using Vagrant
 This is the preferred way to install the ALM application as a developer. The application will automatically be installed in a self-contained virtual machine. Download and install [**Virtualbox**][virtualbox] and [**Vagrant**][vagrant]. Then install the application with:
     
     git clone git://github.com/articlemetrics/alm.git alm
@@ -28,7 +28,7 @@ The Rails application runs in Development mode. The MySQL password is stored at 
 
 Nine sources are preconfigured, 5 of them are not activated because you have to first supply passwords or API keys for them. CiteULike, PubMed Central Citations, Wikipedia and ScienceSeeker can be used without further configuration. Twenty-five sample articles from PLOS and Copernicus are provided.
 
-### Manual installation
+## Manual installation
 These instructions assume a default installation of Ubuntu 12.04.
 
 In a manual installation the following configuration files have to be created using the examples provided:
