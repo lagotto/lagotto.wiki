@@ -120,6 +120,10 @@ Please use appropriate settings for `ServerName`. Also don't forget to add`Allow
 
     sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
 
+#### Install required Ruby gems
+
+    bundle install
+
 #### Install ALM databases
 
     cd /var/www/alm
