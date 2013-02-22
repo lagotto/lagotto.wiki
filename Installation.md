@@ -46,8 +46,6 @@ The `vagrant` user on the virtual machine has the password `vagrant`, and has su
 ## Manual installation for development
 These instructions assume a default installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9.
 
-Manual installation is typically done on production servers. The directory layout will therefore be different from a development machine and typically includes a `shared` folder for configuration and log files. 
-
 #### Update package lists
 
     sudo apt-get update
@@ -76,12 +74,6 @@ Manual installation is typically done on production servers. The directory layou
 Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
 
     sudo gem install bundler
-
-#### Install ALM databases
-
-    cd /var/www/alm
-    rake db:setup RAILS_ENV=development
-    curl -X PUT http://localhost:5984/alm/
 
 #### Install Apache and dependencies required for Passenger
 
@@ -124,6 +116,16 @@ Please use appropriate settings for `ServerName`. Also don't forget to add`Allow
 
     </VirtualHost>
 
+#### Install ALM code
+
+    sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
+
+#### Install ALM databases
+
+    cd /var/www/alm
+    rake db:setup RAILS_ENV=development
+    curl -X PUT http://localhost:5984/alm/
+
 #### Set ALM configuration settings
 You want to at least set the MySQL username/password in database.yml, using the credentials that you generated earlier.
 
@@ -138,7 +140,7 @@ You want to at least set the MySQL username/password in database.yml, using the 
     sudo service apache2 reload
 
 ## Remote Installation via Capistrano
-This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates, database migrations and server restarts, but you still have to do the initial server setup. Please follow the steps for manual installation, but there are three important differences:
+This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates, database migrations and server restarts, but you still have to do the initial server setup. Manual installation is typically done on production servers. The directory layout will therefore be different from a development machine and typically includes a `shared` folder for configuration and log files. Please follow the steps for manual installation, but there are 4 important differences:
 
     # We will do this step with Capistrano, and we need RAILS_ENV=production
     rake db:setup RAILS_ENV=development
@@ -153,6 +155,9 @@ This is the recommended strategy for production servers and uses Capistrano, a d
     
     sudo chown deploy:deploy /var/www/alm/shared/database.yml
     sudo chown deploy:deploy /var/www/alm/shared/settings.yml
+
+    # Not needed, will be done by Capistrano
+    sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
 
 Capistrano requires a local installation of the ALM app, done either via Vagrant or manually (see above). The following commands are issued on the local installation.
 
