@@ -178,15 +178,9 @@ Bundler is a tool to manage dependencies of Ruby applications: http://gembundler
 #### Create CouchDB database
 
     curl -X PUT http://localhost:5984/alm/
-
-#### Set ALM configuration settings
-Add these two files from your development machine, change settings as needed.
-
-    /var/www/alm/shared/database.yml
-    /var/www/alm/shared/settings.yml
     
 #### Install Capistrano
-The next steps are all done on the local development machine.
+The next steps are done on the local development machine.
 
     sudo gem install capistrano
     cd /var/www/alm
@@ -242,13 +236,18 @@ This will create the required directories (`/var/www/alm/current`, `/var/www/alm
     cap deploy:setup
     cap deploy:update
 
-    cap shell
+#### Set ALM configuration settings
+Back to the production server, finish the setup.
+
       cd /var/www/alm/current
+      cp config/database.yml.example /var/www/alm/shared/database.yml
+      cp config/settings.yml.example /var/www/alm/shared/config/settings.yml
       rake db:setup RAILS_ENV=production
       sudo a2dissite default
       sudo a2ensite alm
 
 ### Start the remote ALM server
+You can now start the production server from your development machine.
 
     cap deploy:start
 
