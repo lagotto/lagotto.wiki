@@ -44,7 +44,7 @@ The username and password for the web interface are `articlemetrics`. The code f
 The `vagrant` user on the virtual machine has the password `vagrant`, and has sudo privileges. The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached from the virtual machine or via port forwarding. 
 
 ## Manual installation for development
-These instructions assume a fresh installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9.
+These instructions assume a fresh installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9. The instructions assume a user with sudo privileges, and this can also be a new user created just for running the ALM application.
 
 #### Update package lists
 
@@ -106,12 +106,13 @@ Please set `ServerName` if you have set up more than one virtual host. Also don'
 
 #### Install ALM code
 
-    sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
+    git clone git://github.com/articlemetrics/alm.git /var/www/alm
 
 #### Install Bundler and Ruby gems required by the application
-Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
+Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com. We have to install `therubyracer` gem as sudo because of a permission problem. Make sure the version matches the version in `Gemfile` in the ALM root directory.
 
     sudo gem install bundler
+    sudo gem install therubyracer -v '0.11.3'
 
     cd /var/www/alm
     bundle install
@@ -124,12 +125,14 @@ You want to set the MySQL username/password in `database.yml`, using the credent
     cp config/settings.yml.example config/settings.yml
 
 #### Install ALM databases
+We just setup an empty database for CouchDB. With MySQL we also include all data to get started, including sample articles and a default user account (username/password _articlemetrics_).
 
     cd /var/www/alm
     rake db:setup RAILS_ENV=development
     curl -X PUT http://localhost:5984/alm/
 
 #### Start Apache
+We are making `alm` the default site.
 
     sudo a2dissite default
     sudo a2ensite alm
