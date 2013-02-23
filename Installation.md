@@ -118,14 +118,16 @@ Bundler is a tool to manage dependencies of Ruby applications: http://gembundler
     bundle install
 
 #### Set ALM configuration settings
-You want to set the MySQL username/password in `database.yml`, using the credentials that you generated earlier. You also want to set the site and session keys in `settings.yml`.
+You want to set the MySQL username/password in `database.yml`, using either the root password that you generated when you installed MySQL, or a different MySQL user. You also want to set the site and session keys in `settings.yml`, they can be generated with `rake secret`.
 
     cd /var/www/alm
     cp config/database.yml.example config/database.yml
     cp config/settings.yml.example config/settings.yml
 
 #### Install ALM databases
-We just setup an empty database for CouchDB. With MySQL we also include all data to get started, including sample articles and a default user account (username/password _articlemetrics_).
+We just setup an empty database for CouchDB. With MySQL we also include all data to get started, including sample articles and a default user account (username/password _articlemetrics_). Use `RAILS_ENV=production` if you set up Passenger to run in the production environment. 
+
+It is possible to connect the ALM app to MySQL and/or CouchDB running on a different server, please change `host` in database.yml and `couched_url` in settings.yml accordingly.
 
     cd /var/www/alm
     rake db:setup RAILS_ENV=development
