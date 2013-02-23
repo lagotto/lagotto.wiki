@@ -143,9 +143,9 @@ We are making `alm` the default site.
 You can now access the ALM application with your web browser at the name or IP address (if it is the only virtual host) of your Ubuntu installation.
 
 ## Remote Installation via Capistrano
-This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates via git, database migrations and server restarts, but you still have to do the initial server setup of Ruby, MySQL, CouchDB, Apache and Passenger. And Capistrano requires a second local ALM installation, typically on a development machine setup as described above.
+This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates via git, database migrations and server restarts, but you still have to do the initial server setup of Ruby, MySQL, CouchDB, Apache and Passenger. And Capistrano requires a second local ALM installation, done either via Vagrant or manually (see above).
 
-#### Installation Ruby, MySQL, CouchDB, Apache and Passenger
+#### Install Ruby, MySQL, CouchDB, Apache and Passenger
 Unless you already have installed Ruby, MySQL, CouchDB, Apache and Passenger, please follow the steps for manual installation until _Install and configure Passenger_. We again assume Ubuntu 12.04.
 
 #### Set up virtual host
@@ -169,37 +169,21 @@ You probably have to provide a `ServerName`, we need to change `RailsEnv` to `pr
 
     </VirtualHost>
 
+#### Set ALM configuration settings
+Add these two files from your development machine, change settings as needed.
 
-    # We will do this step with Capistrano, and we need RAILS_ENV=production
-    rake db:setup RAILS_ENV=development
-
-    # /etc/apache2/sites-available/alm
-    DocumentRoot /var/www/alm/current/public
-    <Directory /var/www/alm/current/public>
-
-    # Add these two files from your development machine, change settings as needed
-    /var/www/alm/database.yml
-    /var/www/alm/settings.yml
+    /var/www/alm/shared/database.yml
+    /var/www/alm/shared/settings.yml
     
-    sudo chown deploy:deploy /var/www/alm/shared/database.yml
-    sudo chown deploy:deploy /var/www/alm/shared/settings.yml
-
-    # Not needed, will be done by Capistrano
-    sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
-
-Capistrano requires a local installation of the ALM app, done either via Vagrant or manually (see above). The following commands are issued on the local installation.
-
 #### Install Capistrano
+From now on, all steps are done on the local development machine.
 
     sudo gem install capistrano
-    
-#### Go to project root, then enable Capistrano
-
     cd /var/www/alm
     capify .
 
 #### Edit deployment configuration
-Edit the deployment configuration file that was just created by Capistrano
+Edit the deployment configuration file that was just created by Capistrano. Add the name or IP address of your production server as `server`, and pick a `:user` and `:group` from the production server. We can either set `:password` or use SSH keys.
 
     # /var/www/alm/config/deploy.rb
     require "bundler/capistrano"
@@ -243,16 +227,19 @@ Edit the deployment configuration file that was just created by Capistrano
     end
 
 #### Setup remote server
+This will create the required directories (`/var/www/alm/current`, `/var/www/alm/shared`) on the production server (it is safe to run this command if one of the directories already exists).
 
     cd /var/www/alm
     cap deploy:setup
 
 #### Deploy your application
+This will deploy your application for the first time.
 
-    # only need on first deploy, database migrations and setup of sources
-    cap deploy:setup
+    cap deploy:cold
 
-    # then you can deploy the application with the current code from Github without or with database migrations
+#### Update your application
+Deploy the application with the current code from Github without or with database migrations.
 
     cap deploy
+
     cap deploy:migrations
