@@ -109,7 +109,7 @@ Please set `ServerName` if you have set up more than one virtual host. Also don'
     git clone git://github.com/articlemetrics/alm.git /var/www/alm
 
 #### Install Bundler and Ruby gems required by the application
-Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com. We have to install `therubyracer` gem as sudo because of a permission problem. Make sure the version matches the version in `Gemfile` in the ALM root directory.
+Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com. We have to install `therubyracer` gem as sudo because of a permission problem (make sure the version matches the version in `Gemfile` in the ALM root directory).
 
     sudo gem install bundler
     sudo gem install therubyracer -v '0.11.3'
