@@ -44,46 +44,35 @@ The username and password for the web interface are `articlemetrics`. The code f
 The `vagrant` user on the virtual machine has the password `vagrant`, and has sudo privileges. The Rails application runs in Development mode. The MySQL password is stored at `config/database.yml`, CouchDB is set up to run in **Admin Party** mode, i.e. without usernames or passwords. The database servers can be reached from the virtual machine or via port forwarding. 
 
 ## Manual installation for development
-These instructions assume a default installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9.
+These instructions assume a fresh installation of Ubuntu 12.04. Installation on other Unix/Linux platforms should be similar, but may require additional steps to install Ruby 1.9.
 
 #### Update package lists
 
     sudo apt-get update
 
 #### Install required packages
+`libxml2-dev` and `libxslt1-dev` are required for XML processing by the `nokogiri` and `libxml-ruby` gems, `nodejs` provides Javascript for the `therubyracer` gem.
 
-    sudo apt-get install curl git-core patch \
-    build-essential bison zlib1g-dev libssl-dev \
-    libxml2-dev autotools-dev libcurl4-openssl-dev \
-    libxslt1-dev libyaml-0-2 autoconf automake libreadline6-dev \
-    libyaml-dev libtool
+    sudo apt-get install curl build-essential git-core libxml2-dev libxslt1-dev nodejs
+
+#### Install Ruby 1.9.3
+We only need one Ruby version and manage gems with bundler, so there is no need to install `rvm` or `rbenv`.
+
+    sudo apt-get install ruby1.9.3
 
 #### Install databases
 
     sudo apt-get install couchdb mysql-server
 
-#### Install Ruby 1.9.3
-
-    sudo apt-get install ruby1.9.3
-
-#### Install Javascript and Bundler
-Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
-
-    sudo apt-get install nodejs nodejs-dev
-    sudo gem install therubyracer -v '0.11.3'
-    sudo gem install bundler
-
 #### Install Apache and dependencies required for Passenger
 
-    sudo apt-get install apache2 apache2-prefork-dev libapr1-dev libaprutil1-dev
+    sudo apt-get install apache2 apache2-prefork-dev libapr1-dev libaprutil1-dev libcurl4-openssl-dev
 
 #### Install and configure Passenger
-Passenger is a Rails application server: http://www.modrails.com
+Passenger is a Rails application server: http://www.modrails.com. Update `passenger.load` and `passenger.conf` when you install a new version of the passenger gem.
 
     sudo gem install passenger -v 3.0.19
     sudo passenger-install-apache2-module --auto
-
-#### Enable Passenger module
 
     # /etc/apache2/mods-available/passenger.load
     LoadModule passenger_module /var/lib/gems/1.9.1/gems/passenger-3.0.19/ext/apache2/mod_passenger.so
@@ -95,11 +84,12 @@ Passenger is a Rails application server: http://www.modrails.com
     sudo a2enmod passenger
 
 #### Set up virtual host
-Please use appropriate settings for `ServerName`. Also don't forget to add`AllowEncodedSlashes On` to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs:
+Please set `ServerName` if you have set up more than one virtual host. Also don't forget to add`AllowEncodedSlashes On` to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs. Use `RailsEnv production` to use the Rails production environment (and use `rake db:setup RAILS_ENV=production` when you set up the MySQL databases).
 
     # /etc/apache2/sites-available/alm
         <VirtualHost *:80>
-      ServerName EXAMPLE.ORG
+      ServerName localhost
+      RailsEnv development
       DocumentRoot /var/www/alm/public
 
       <Directory /var/www/alm/public>
@@ -118,13 +108,16 @@ Please use appropriate settings for `ServerName`. Also don't forget to add`Allow
 
     sudo git clone git://github.com/articlemetrics/alm.git /var/www/alm
 
-#### Install required Ruby gems
+#### Install Bundler and Ruby gems required by the application
+Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com
+
+    sudo gem install bundler
 
     cd /var/www/alm
     bundle install
 
 #### Set ALM configuration settings
-You want to at least set the MySQL username/password in database.yml, using the credentials that you generated earlier.
+You want to set the MySQL username/password in `database.yml`, using the credentials that you generated earlier. You also want to set the site and session keys in `settings.yml`.
 
     cd /var/www/alm
     cp config/database.yml.example config/database.yml
