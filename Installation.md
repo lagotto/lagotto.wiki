@@ -87,7 +87,7 @@ Passenger is a Rails application server: http://www.modrails.com. Update `passen
 Please set `ServerName` if you have set up more than one virtual host. Also don't forget to add`AllowEncodedSlashes On` to the Apache virtual host file in order to keep Apache from messing up encoded embedded slashes in DOIs. Use `RailsEnv production` to use the Rails production environment (and use `rake db:setup RAILS_ENV=production` when you set up the MySQL databases).
 
     # /etc/apache2/sites-available/alm
-        <VirtualHost *:80>
+      <VirtualHost *:80>
       ServerName localhost
       RailsEnv development
       DocumentRoot /var/www/alm/public
@@ -140,8 +140,35 @@ We are making `alm` the default site.
     sudo a2ensite alm
     sudo service apache2 reload
 
+You can now access the ALM application with your web browser at the name or IP address (if it is the only virtual host) of your Ubuntu installation.
+
 ## Remote Installation via Capistrano
-This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates, database migrations and server restarts, but you still have to do the initial server setup. Manual installation is typically done on production servers. The directory layout will therefore be different from a development machine and typically includes a `shared` folder for configuration and log files. Please follow the steps for manual installation, but there are 4 important differences:
+This is the recommended strategy for production servers and uses Capistrano, a deployment automation tool: http://capistranorb.com. Capistrano takes care of code updates via git, database migrations and server restarts, but you still have to do the initial server setup of Ruby, MySQL, CouchDB, Apache and Passenger. And Capistrano requires a second local ALM installation, typically on a development machine setup as described above.
+
+#### Installation Ruby, MySQL, CouchDB, Apache and Passenger
+Unless you already have installed Ruby, MySQL, CouchDB, Apache and Passenger, please follow the steps for manual installation until _Install and configure Passenger_. We again assume Ubuntu 12.04.
+
+#### Set up virtual host
+You probably have to provide a `ServerName`, we need to change `RailsEnv` to `production` and `DocumentRoot` to `/var/www/alm/current/public`.
+
+    # /etc/apache2/sites-available/alm
+    <VirtualHost *:80>
+      ServerName EXAMPLE.ORG
+      RailsEnv development
+      DocumentRoot /var/www/alm/current/public
+
+      <Directory /var/www/alm/current/public>
+        Options FollowSymLinks
+        AllowOverride None
+        Order allow,deny
+        Allow from all
+      </Directory>
+
+      # Important for ALM: keeps Apache from messing up encoded embedded slashes in DOIs
+      AllowEncodedSlashes On
+
+    </VirtualHost>
+
 
     # We will do this step with Capistrano, and we need RAILS_ENV=production
     rake db:setup RAILS_ENV=development
