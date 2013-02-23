@@ -169,6 +169,16 @@ You probably have to provide a `ServerName`, we need to change `RailsEnv` to `pr
 
     </VirtualHost>
 
+#### Install Bundler
+Bundler is a tool to manage dependencies of Ruby applications: http://gembundler.com. We have to install `therubyracer` gem as sudo because of a permission problem (make sure the version matches the version in `Gemfile` in the ALM root directory).
+
+    sudo gem install bundler
+    sudo gem install therubyracer -v '0.11.3'
+
+#### Create CouchDB database
+
+    curl -X PUT http://localhost:5984/alm/
+
 #### Set ALM configuration settings
 Add these two files from your development machine, change settings as needed.
 
@@ -176,7 +186,7 @@ Add these two files from your development machine, change settings as needed.
     /var/www/alm/shared/settings.yml
     
 #### Install Capistrano
-From now on, all steps are done on the local development machine.
+The next steps are all done on the local development machine.
 
     sudo gem install capistrano
     cd /var/www/alm
@@ -197,7 +207,6 @@ Edit the deployment configuration file that was just created by Capistrano. Add 
     set :password, "EXAMPLE"
     set :deploy_to, "/var/www/#{application}"
     set :deploy_via, :remote_cache
-    set :use_sudo, false
 
     set :scm, "git"
     set :repository, "git://github.com/articlemetrics/alm.git"
@@ -227,19 +236,25 @@ Edit the deployment configuration file that was just created by Capistrano. Add 
     end
 
 #### Setup remote server
-This will create the required directories (`/var/www/alm/current`, `/var/www/alm/shared`) on the production server (it is safe to run this command if one of the directories already exists).
+This will create the required directories (`/var/www/alm/current`, `/var/www/alm/releases` and `/var/www/alm/shared`) on the production server (it is safe to run this command if one of the directories already exists). `deploy:update` will fetch the application via git. `rake db:setup` will not create user accounts or sample articles in the production environment.
 
     cd /var/www/alm
     cap deploy:setup
+    cap deploy:update
 
-#### Deploy your application
-This will deploy your application for the first time.
+    cap shell
+      cd /var/www/alm/current
+      rake db:setup RAILS_ENV=production
+      sudo a2dissite default
+      sudo a2ensite alm
 
-    cap deploy:cold
+### Start the remote ALM server
+
+    cap deploy:start
 
 #### Update your application
-Deploy the application with the current code from Github without or with database migrations.
+Deploy the application with the current code from Github without or with database migrations. You can rollback to the last deployed version if there is a problem.
 
     cap deploy
-
     cap deploy:migrations
+    cap deploy:rollback
