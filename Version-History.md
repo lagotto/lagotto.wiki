@@ -1,3 +1,9 @@
+### 2.6 (March 19, 2013)
+* API performance improvements and caching
+* admin dashboard for API calls
+* easier installation
+* Rails 3.2.12
+
 ### 2.5 (February 1, 2013)
 * admin dashboard
 * First visualizations based on d3.js
