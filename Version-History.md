@@ -1,6 +1,6 @@
 ### 2.6 (March 19, 2013)
 * API performance improvements and caching
-* admin dashboard for API calls
+* admin dashboard for API requests
 * easier installation
 * Rails 3.2.12
 
