@@ -54,7 +54,7 @@ Add your AWS settings (access_key, secret_access_key, private_key_path, keypair_
 
     config.vm.provider :aws do |aws|   
       aws.access_key_id = "EXAMPLE"
-      aws.secret_access_key = "bi57tAJb0PG0HXSdGWXIqwa9KFAWoPHrf6HQWzRj"
+      aws.secret_access_key = "EXAMPLE"
       aws.ssh_private_key_path = "/EXAMPLE.pem"
       aws.keypair_name = "EXAMPLE"
       aws.security_groups = ["EXAMPLE"]
