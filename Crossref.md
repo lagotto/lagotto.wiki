@@ -1,6 +1,12 @@
-CrossRef is a non-profit organization that enables cross-publisher citation linking of the scholarly literature via Digital Object Identifiers (DOIs). CrossRef member organizations can use the **Cited-by** Linking service that provides basic information about the scholarly literature citing a particular DOI. 
+CrossRef is a non-profit organization that enables cross-publisher citation linking of the scholarly literature via Digital Object Identifiers (DOIs). CrossRef member organizations can use the **Cited-by** Linking service that provides basic information about the scholarly literature citing a particular DOI. All other users can use the CrossRef **OpenURL** service which provides citation counts (the `fl_count' attribute), but no information about the citing literature. The ALM application handles both scenarios. 
 
-All others can use the CrossRef **OpenURL** service which provides citation counts, but no information about the citing literature. CrossRef OpenURL support is not yet implemented in the ALM application.
+### Cited-by
+
+Add your DOI prefix as `doi_prefix` in `config/settings.yml`, then add username and password in the CrossRef configuration settings.
+
+### OpenURL
+
+For articles that don't mactch the DOI prefix in `config/settings.yml`, or when this setting is left empty, the username in the CrossRef configuration settings will be used. You can register for a username [here](http://www.crossref.org/requestaccount/).
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
@@ -42,6 +48,7 @@ All others can use the CrossRef **OpenURL** service which provides citation coun
 <tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
 <td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
+<td valign="top" width=80%>http://www.crossref.org/openurl/?pid=USERNAME&id=doi:DOI&noredirect=true</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Limitations</strong></td>
@@ -50,7 +57,7 @@ All others can use the CrossRef **OpenURL** service which provides citation coun
 </tbody>
 </table>
 
-## Example Response
+## Example Response Cited-By
     <?xml version="1.0" encoding="UTF-8"?>
     <crossref_result version="2.0" xmlns="http://www.crossref.org/qrschema/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.crossref.org/qrschema/2.0 http://www.crossref.org/qrschema/crossref_query_output2.0.xsd">
       <query_result>
@@ -111,8 +118,55 @@ All others can use the CrossRef **OpenURL** service which provides citation coun
       </query_result>
     </crossref_result>
 
+## Example Response OpenURL
+    <?xml version="1.0" encoding="UTF-8"?>
+    <crossref_result xmlns="http://www.crossref.org/qrschema/2.0" version="2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.crossref.org/qrschema/2.0 http://www.crossref.org/schema/queryResultSchema/crossref_query_output2.0.xsd">
+      <query_result>
+        <head>
+          <doi_batch_id>none</doi_batch_id>
+        </head>
+        <body>
+          <query status="resolved" fl_count="49">
+            <doi type="journal_article">10.1371/journal.pone.0006022</doi>
+            <issn type="electronic">1932-6203</issn>
+            <journal_title>PLoS ONE</journal_title>
+            <contributors>
+              <contributor sequence="first" contributor_role="editor">
+                <given_name>Thomas</given_name>
+                <surname>Mailund</surname>
+              </contributor>
+              <contributor sequence="first" contributor_role="author">
+                <given_name>Johan</given_name>
+                <surname>Bollen</surname>
+              </contributor>
+              <contributor sequence="additional" contributor_role="author">
+                <given_name>Herbert</given_name>
+                <surname>Van de Sompel</surname>
+              </contributor>
+              <contributor sequence="additional" contributor_role="author">
+                <given_name>Aric</given_name>
+                <surname>Hagberg</surname>
+              </contributor>
+              <contributor sequence="additional" contributor_role="author">
+                <given_name>Ryan</given_name>
+                <surname>Chute</surname>
+              </contributor>
+            </contributors>
+            <volume>4</volume>
+            <issue>6</issue>
+            <first_page>e6022</first_page>
+            <year media_type="online">2009</year>
+            <publication_type>full_text</publication_type>
+            <article_title>A Principal Component Analysis of 39 Scientific Impact Measures</article_title>
+          </query>
+        </body>
+      </query_result>
+    </crossref_result>
+
 ## Source Code
 The source code is available [here](https://github.com/articlemetrics/alm/blob/master/app/models/sources/cross_ref.rb). 
 
 ## Further Documentation
 * [CrossRef Cited-by Linking](http://www.crossref.org/citedby.html)
+* [CrossRef OpenURL](http://help.crossref.org/#using_the_open_url_resolver)
+* [Registration for CrossRef OpenURL account](http://www.crossref.org/requestaccount/)
