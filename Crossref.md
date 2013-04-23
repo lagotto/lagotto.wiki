@@ -46,8 +46,11 @@ For articles that don't mactch the DOI prefix in `config/settings.yml`, or when 
 <td valign="top" width=80%>no</td>
 </tr>
 <tr>
-<td valign="top" width=20%><strong>API URL</strong></td>
+<td valign="top" width=20%><strong>API URL Cited-By</strong></td>
 <td valign="top" width=80%>http://doi.crossref.org/servlet/getForwardLinks?usr=USERNAME&pwd=PASSWORD&doi=DOI</td>
+</tr>
+<tr>
+<td valign="top" width=20%><strong>API URL OpenURL</strong></td>
 <td valign="top" width=80%>http://www.crossref.org/openurl/?pid=USERNAME&id=doi:DOI&noredirect=true</td>
 </tr>
 <tr>
