@@ -50,7 +50,7 @@ Please use the [Issue Tracker](https://github.com/articlemetrics/alm/issues) for
 <td valign="top" width=15%>no</td>
 <td valign="top" width=15%>XML</td>
 <td valign="top" width=15%>REST</td>
-<td valign="top" width=15%>unknown</td>
+<td valign="top" width=15%>2,000/hour</td>
 </tr>
 <tr>
 <td valign="top" width=25%>CrossRef</td>
