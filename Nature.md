@@ -27,7 +27,7 @@ Nature Blogs is a science blog aggregator. You can register for a nature.com dev
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Rate-limiting</strong></td>
-<td valign="top" width=80%>2/sec<br/>5000/day</td>
+<td valign="top" width=80%>2/sec<br/>5,000/day</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Authentication</strong></td>
