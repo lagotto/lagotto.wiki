@@ -27,7 +27,7 @@ CiteULike is a free social bookmarking service for scholarly content.
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Rate-limiting</strong></td>
-<td valign="top" width=80%>unknown</td>
+<td valign="top" width=80%>2,000/hour</td>
 </tr>
 <tr>
 <td valign="top" width=20%><strong>Authentication</strong></td>
