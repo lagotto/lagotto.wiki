@@ -1,4 +1,4 @@
-Nature Blogs is a science blog aggregator.
+Nature Blogs is a science blog aggregator. API keys are available [here](http://developers.nature.com/member/register).
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
