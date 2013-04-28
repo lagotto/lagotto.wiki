@@ -39,7 +39,7 @@ Nature Blogs is a science blog aggregator.
 </tr>
 <tr>
 <td valign="top" width=20%><strong>API URL</strong></td>
-<td valign="top" width=80%>http://api.nature.com/service/blogs/posts.json?doi=DOI&api_key=API_KEY</td>
+<td valign="top" width=80%>http://blogs.nature.com/posts.json?doi=DOI&api_key=API_KEY</td>
 </tr>
 </tbody>
 </table>
