@@ -1,8 +1,8 @@
 There are several ALM-specific rake tasks that help with administration of the ALM application.
 
-### doi_import.rake
+### db.rake
 
-    rake doi_import <DOI_DUMP
+    rake db:articles:load <DOI_DUMP
 
 Bulk-load a file consisting of DOIs, one per line. it'll ignore (but count) invalid ones and those that already exist in the database.
 
@@ -10,7 +10,21 @@ Format for import file:
 
     DOI Date(YYYY-MM-DD) Title
 
-doi_import splits on white space for the first two elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
+The rake task splits on white space for the first two elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
+
+    rake db:articles:seed
+
+Loads 25 sample articles.
+
+    rake db:articles:delete
+
+Deletes all articles and associated rows in retrieval_statuses and retrieval_histories. For safety reasons doesn't work in the production environment.
+    
+### doi_import.rake
+
+    rake doi_import <DOI_DUMP
+
+Alias to `rake db:articles:load`, see above.
 
 ### queue.rake
 
