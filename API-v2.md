@@ -348,5 +348,5 @@ Examples:
 
 A number of applications using the ALM API participated in the [PLOS/Mendeley Binary Battle](http://api.plos.org/2011/11/30/winners-of-the-mendeleyplos-api-binary-battle/).
 
-* [Total Impact](http://total-impact.org) aggregates altmetrics diverse impacts from your articles, datasets, blog posts, and more.
+* [ImpactStory](http://impactstory.org) aggregates altmetrics diverse impacts from your articles, datasets, blog posts, and more.
 * [rplos](https://github.com/ropensci/rplos) from the rOpenSci project uses the PLOS Search and PLOS ALM API.

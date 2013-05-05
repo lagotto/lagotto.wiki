@@ -1,4 +1,4 @@
-Version 3 of the API was released October 30, 2012 (ALM 2.3). The old [[API v2]] is still available, and will be supported at least until May 2013.
+Version 3 of the API was released October 30, 2012 (ALM 2.3). The old [API v2](API-v2) is still available, and will be supported at least until May 2013.
 
 ## Base URL
 All API calls to the version 3 API start with ``/api/v3/articles``. 
@@ -78,19 +78,319 @@ All dates and times are in ISO 8601, e.g. ``2003-10-13T07:00:00Z``
 The version 3 API returns ``null`` if no query was made, and ``0`` if the external API returns 0 events.
 
 ## Example Response
-The example is in XML format, the JSON format looks accordingly.
+### JSON
 
+    [
+      {
+        "doi": "10.1371/journal.pone.0036240",
+        "mendeley": "88bfe7f0-9cb4-11e1-ac31-0024e8453de6",
+        "pmcid": "3348938",
+        "pmid": "22590526",
+        "publication_date": "2012-05-09T07:00:00Z",
+        "sources": [
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "bloglines",
+            "update_date": "2009-03-12T00:29:00Z"
+          },
+          {
+            "events_url": "http://www.citeulike.org/doi/10.1371/journal.pone.0036240",
+            "metrics": {
+              "citations": null,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": 5,
+              "total": 5
+            },
+            "name": "citeulike",
+            "update_date": "2013-05-04T10:11:14Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "connotea",
+            "update_date": "2009-03-12T00:29:20Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 3,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 3
+            },
+            "name": "crossref",
+            "update_date": "2013-05-01T20:09:59Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 1,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 1
+            },
+            "name": "nature",
+            "update_date": "2013-05-05T03:01:40Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "postgenomic",
+            "update_date": "2009-03-12T00:30:06Z"
+          },
+          {
+            "events_url": "http://www.ncbi.nlm.nih.gov/sites/entrez?db=pubmed&cmd=link&LinkName=pubmed_pmc_refs&from_uid=22590526",
+            "metrics": {
+              "citations": 1,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 1
+            },
+            "name": "pubmed",
+            "update_date": "2013-05-02T12:10:20Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "scopus",
+            "update_date": "2013-02-01T09:44:57Z"
+          },
+          {
+            "events_url": "http://www.plosreports.org/services/rest?method=usage.stats&doi=10.1371%2Fjournal.pone.0036240",
+            "metrics": {
+              "citations": null,
+              "comments": null,
+              "groups": null,
+              "html": 0,
+              "likes": null,
+              "pdf": 0,
+              "shares": null,
+              "total": 12743
+            },
+            "name": "counter",
+            "update_date": "2013-05-04T13:20:58Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "researchblogging",
+            "update_date": "2013-05-05T03:02:57Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": null,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "biod",
+            "update_date": "2013-05-04T12:54:00Z"
+          },
+          {
+            "events_url": "http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcApp=PARTNER_APP&SrcAuth=PLoSCEL&KeyUT=000305336100022&DestLinkType=CitingArticles&DestApp=WOS_CPL&UsrCustomerID=c642dd6a62e245b029e19b27ca7f6b1c",
+            "metrics": {
+              "citations": 1,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 1
+            },
+            "name": "wos",
+            "update_date": "2013-04-29T18:08:24Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": null,
+              "comments": null,
+              "groups": null,
+              "html": 70,
+              "likes": null,
+              "pdf": 18,
+              "shares": null,
+              "total": 88
+            },
+            "name": "pmc",
+            "update_date": "2013-04-03T23:14:40Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": null,
+              "comments": 54,
+              "groups": null,
+              "html": null,
+              "likes": 47,
+              "pdf": null,
+              "shares": 58,
+              "total": 159
+            },
+            "name": "facebook",
+            "update_date": "2013-05-04T16:17:56Z"
+          },
+          {
+            "events_url": "http://api.mendeley.com/research/academic-biologists-physicists-view-science-outreach-1/",
+            "metrics": {
+              "citations": null,
+              "comments": null,
+              "groups": 0,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": 33,
+              "total": 33
+            },
+            "name": "mendeley",
+            "update_date": "2013-05-03T12:13:26Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 117,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 117
+            },
+            "name": "twitter",
+            "update_date": "2013-05-02T10:16:25Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "wikipedia",
+            "update_date": "2013-04-27T14:30:35Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": 0,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 0
+            },
+            "name": "scienceseeker",
+            "update_date": "2013-05-04T03:13:45Z"
+          },
+          {
+            "events_url": null,
+            "metrics": {
+              "citations": null,
+              "comments": null,
+              "groups": null,
+              "html": null,
+              "likes": null,
+              "pdf": null,
+              "shares": null,
+              "total": 14031
+            },
+            "name": "relativemetric",
+            "update_date": "2013-05-03T04:06:33Z"
+          }
+        ],
+        "title": "How Academic Biologists and Physicists View Science Outreach",
+        "update_date": "2013-05-05T03:02:57Z",
+        "url": "http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0036240"
+      }
+    ]
+### XML
     <?xml version="1.0" encoding="UTF-8"?>
     <articles>
       <article>
-        <doi>10.1371/journal.pcbi.0010057</doi>
-        <title>Ten Simple Rules for Getting Published</title>
-        <url>http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.0010057</url>
-        <mendeley>8ac72d10-6d04-11df-a2b2-0026b95e3eb7</mendeley>
-        <pmid>16261197</pmid>
-        <pmcid>1274296</pmcid>
-        <publication_date>2005-10-28T07:00:00Z</publication_date>
-        <update_date>2013-03-21T11:35:26Z</update_date>
+        <doi>10.1371/journal.pone.0036240</doi>
+        <title>How Academic Biologists and Physicists View Science Outreach</title>
+        <url>http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0036240</url>
+        <mendeley>88bfe7f0-9cb4-11e1-ac31-0024e8453de6</mendeley>
+        <pmid>22590526</pmid>
+        <pmcid>3348938</pmcid>
+        <publication_date>2012-05-09T07:00:00Z</publication_date>
+        <update_date>2013-05-05T03:02:57Z</update_date>
         <sources>
           <source>
             <name>bloglines</name>
@@ -105,22 +405,22 @@ The example is in XML format, the JSON format looks accordingly.
               <citations>0</citations>
               <total>0</total>
             </metrics>
-            <update_date>2009-04-06T20:13:09Z</update_date>
+            <update_date>2009-03-12T00:29:00Z</update_date>
           </source>
           <source>
             <name>citeulike</name>
-            <events_url nil="true"/>
+            <events_url>http://www.citeulike.org/doi/10.1371/journal.pone.0036240</events_url>
             <metrics>
               <pdf nil="true"/>
               <html nil="true"/>
-              <shares>122</shares>
+              <shares>5</shares>
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
               <citations nil="true"/>
-              <total>122</total>
+              <total>5</total>
             </metrics>
-            <update_date>2013-03-05T06:53:10Z</update_date>
+            <update_date>2013-05-04T10:11:14Z</update_date>
           </source>
           <source>
             <name>connotea</name>
@@ -132,10 +432,10 @@ The example is in XML format, the JSON format looks accordingly.
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
-              <citations>14</citations>
-              <total>14</total>
+              <citations>0</citations>
+              <total>0</total>
             </metrics>
-            <update_date>2012-07-31T10:48:25Z</update_date>
+            <update_date>2009-03-12T00:29:20Z</update_date>
           </source>
           <source>
             <name>crossref</name>
@@ -150,7 +450,7 @@ The example is in XML format, the JSON format looks accordingly.
               <citations>3</citations>
               <total>3</total>
             </metrics>
-            <update_date>2013-03-06T23:34:56Z</update_date>
+            <update_date>2013-05-01T20:09:59Z</update_date>
           </source>
           <source>
             <name>nature</name>
@@ -165,7 +465,7 @@ The example is in XML format, the JSON format looks accordingly.
               <citations>1</citations>
               <total>1</total>
             </metrics>
-            <update_date>2013-01-07T01:37:49Z</update_date>
+            <update_date>2013-05-05T03:01:40Z</update_date>
           </source>
           <source>
             <name>postgenomic</name>
@@ -177,14 +477,14 @@ The example is in XML format, the JSON format looks accordingly.
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
-              <citations>7</citations>
-              <total>7</total>
+              <citations>0</citations>
+              <total>0</total>
             </metrics>
-            <update_date>2012-07-31T10:48:55Z</update_date>
+            <update_date>2009-03-12T00:30:06Z</update_date>
           </source>
           <source>
             <name>pubmed</name>
-            <events_url nil="true"/>
+            <events_url>http://www.ncbi.nlm.nih.gov/sites/entrez?db=pubmed&amp;cmd=link&amp;LinkName=pubmed_pmc_refs&amp;from_uid=22590526</events_url>
             <metrics>
               <pdf nil="true"/>
               <html nil="true"/>
@@ -192,10 +492,10 @@ The example is in XML format, the JSON format looks accordingly.
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
-              <citations>4</citations>
-              <total>4</total>
+              <citations>1</citations>
+              <total>1</total>
             </metrics>
-            <update_date>2013-03-03T18:32:16Z</update_date>
+            <update_date>2013-05-02T12:10:20Z</update_date>
           </source>
           <source>
             <name>scopus</name>
@@ -210,11 +510,11 @@ The example is in XML format, the JSON format looks accordingly.
               <citations>0</citations>
               <total>0</total>
             </metrics>
-            <update_date>2013-02-01T04:05:17Z</update_date>
+            <update_date>2013-02-01T09:44:57Z</update_date>
           </source>
           <source>
             <name>counter</name>
-            <events_url>http://www.plosreports.org/services/rest?method=usage.stats&amp;doi=10.1371%2Fjournal.pcbi.0010057</events_url>
+            <events_url>http://www.plosreports.org/services/rest?method=usage.stats&amp;doi=10.1371%2Fjournal.pone.0036240</events_url>
             <metrics>
               <pdf>0</pdf>
               <html>0</html>
@@ -223,9 +523,9 @@ The example is in XML format, the JSON format looks accordingly.
               <comments nil="true"/>
               <likes nil="true"/>
               <citations nil="true"/>
-              <total>87160</total>
+              <total>12743</total>
             </metrics>
-            <update_date>2013-03-21T11:35:26Z</update_date>
+            <update_date>2013-05-04T13:20:58Z</update_date>
           </source>
           <source>
             <name>researchblogging</name>
@@ -237,10 +537,10 @@ The example is in XML format, the JSON format looks accordingly.
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
-              <citations>1</citations>
-              <total>1</total>
+              <citations>0</citations>
+              <total>0</total>
             </metrics>
-            <update_date>2013-03-13T08:20:07Z</update_date>
+            <update_date>2013-05-05T03:02:57Z</update_date>
           </source>
           <source>
             <name>biod</name>
@@ -255,11 +555,11 @@ The example is in XML format, the JSON format looks accordingly.
               <citations nil="true"/>
               <total>0</total>
             </metrics>
-            <update_date>2013-03-21T11:25:24Z</update_date>
+            <update_date>2013-05-04T12:54:00Z</update_date>
           </source>
           <source>
             <name>wos</name>
-            <events_url nil="true"/>
+            <events_url>http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&amp;SrcApp=PARTNER_APP&amp;SrcAuth=PLoSCEL&amp;KeyUT=000305336100022&amp;DestLinkType=CitingArticles&amp;DestApp=WOS_CPL&amp;UsrCustomerID=c642dd6a62e245b029e19b27ca7f6b1c</events_url>
             <metrics>
               <pdf nil="true"/>
               <html nil="true"/>
@@ -267,25 +567,25 @@ The example is in XML format, the JSON format looks accordingly.
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
-              <citations>13</citations>
-              <total>13</total>
+              <citations>1</citations>
+              <total>1</total>
             </metrics>
-            <update_date>2013-03-10T21:35:19Z</update_date>
+            <update_date>2013-04-29T18:08:24Z</update_date>
           </source>
           <source>
             <name>pmc</name>
             <events_url nil="true"/>
             <metrics>
-              <pdf>729</pdf>
-              <html>3093</html>
+              <pdf>18</pdf>
+              <html>70</html>
               <shares nil="true"/>
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
               <citations nil="true"/>
-              <total>3822</total>
+              <total>88</total>
             </metrics>
-            <update_date>2013-01-18T02:09:28Z</update_date>
+            <update_date>2013-04-03T23:14:40Z</update_date>
           </source>
           <source>
             <name>facebook</name>
@@ -293,29 +593,29 @@ The example is in XML format, the JSON format looks accordingly.
             <metrics>
               <pdf nil="true"/>
               <html nil="true"/>
-              <shares>39</shares>
+              <shares>58</shares>
               <groups nil="true"/>
-              <comments>18</comments>
-              <likes>38</likes>
+              <comments>54</comments>
+              <likes>47</likes>
               <citations nil="true"/>
-              <total>95</total>
+              <total>159</total>
             </metrics>
-            <update_date>2013-03-10T17:45:33Z</update_date>
+            <update_date>2013-05-04T16:17:56Z</update_date>
           </source>
           <source>
             <name>mendeley</name>
-            <events_url nil="true"/>
+            <events_url>http://api.mendeley.com/research/academic-biologists-physicists-view-science-outreach-1/</events_url>
             <metrics>
               <pdf nil="true"/>
               <html nil="true"/>
-              <shares>646</shares>
-              <groups>11</groups>
+              <shares>33</shares>
+              <groups>0</groups>
               <comments nil="true"/>
               <likes nil="true"/>
               <citations nil="true"/>
-              <total>657</total>
+              <total>33</total>
             </metrics>
-            <update_date>2013-03-01T02:57:35Z</update_date>
+            <update_date>2013-05-03T12:13:26Z</update_date>
           </source>
           <source>
             <name>twitter</name>
@@ -327,10 +627,10 @@ The example is in XML format, the JSON format looks accordingly.
               <groups nil="true"/>
               <comments nil="true"/>
               <likes nil="true"/>
-              <citations>19</citations>
-              <total>19</total>
+              <citations>117</citations>
+              <total>117</total>
             </metrics>
-            <update_date>2013-03-06T04:40:41Z</update_date>
+            <update_date>2013-05-02T10:16:25Z</update_date>
           </source>
           <source>
             <name>wikipedia</name>
@@ -345,7 +645,7 @@ The example is in XML format, the JSON format looks accordingly.
               <citations>0</citations>
               <total>0</total>
             </metrics>
-            <update_date>2013-03-13T14:16:05Z</update_date>
+            <update_date>2013-04-27T14:30:35Z</update_date>
           </source>
           <source>
             <name>scienceseeker</name>
@@ -360,7 +660,22 @@ The example is in XML format, the JSON format looks accordingly.
               <citations>0</citations>
               <total>0</total>
             </metrics>
-            <update_date>2013-02-28T21:30:35Z</update_date>
+            <update_date>2013-05-04T03:13:45Z</update_date>
+          </source>
+          <source>
+            <name>relativemetric</name>
+            <events_url nil="true"/>
+            <metrics>
+              <pdf nil="true"/>
+              <html nil="true"/>
+              <shares nil="true"/>
+              <groups nil="true"/>
+              <comments nil="true"/>
+              <likes nil="true"/>
+              <citations nil="true"/>
+              <total>14031</total>
+            </metrics>
+            <update_date>2013-05-03T04:06:33Z</update_date>
           </source>
         </sources>
       </article>

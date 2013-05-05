@@ -1,4 +1,4 @@
-### [ALM 2.6 (March 19, 2013)](2.6)
+### [ALM 2.6 (March 19, 2013)](ALM-2.6)
 * API performance improvements and caching
 * admin dashboard for API requests
 * easier installation
