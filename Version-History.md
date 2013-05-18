@@ -1,3 +1,9 @@
+### [ALM 2.7 (May 16, 2013)](ALM-2.7)
+* d3.js visualizations for single articles
+* changes to the API
+* support for Amazon AWS installation
+* Rails 3.2.13
+
 ### [ALM 2.6 (March 19, 2013)](ALM-2.6)
 * API performance improvements and caching
 * admin dashboard for API requests
