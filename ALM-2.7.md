@@ -2,7 +2,7 @@ ALM 2.7 was released on May 16, 2013. The development work focused on adding Jav
 
 ### Javascript single article visualizations
 
-We added visualizations for single articles using the d3.js library, including time-based visualizations by day, month and year. We have created a new [Github repository](https://github.com/articlemetrics/almviz) that will hold all future work on Javascript libraries talking to the ALM API. To make these visualizations easier we made two changes to the v3 ALM API:
+We added visualizations for single articles using the d3.js library, including time-based visualizations by day, month and year. We have created a new [Github repository](https://github.com/articlemetrics/almviz) that will hold all future work on Javascript libraries talking to the ALM API. To make these visualizations easier we made two changes to the [v3 ALM API](API):
 
 * added signposts (views, shares, bookmarks, citations) as summary information
 * added metrics by day, month and year for every source
