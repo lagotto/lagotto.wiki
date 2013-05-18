@@ -71,6 +71,14 @@ The metrics for every source are returned as total number, and separated in cate
 ## Search
 Search is not supported by the v3 API, users have to provide specific identifiers.
 
+## Signposts
+Several metrics are aggregated and available in all API queries:
+
+* views: counter + pmc (PLOS only)
+* shares: facebook (+ twitter at PLOS)
+* bookmarks: mendeley + citeulike
+* citations: crossref
+
 ## Date and Time Format
 All dates and times are in ISO 8601, e.g. ``2003-10-13T07:00:00Z``
 
