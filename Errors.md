@@ -28,3 +28,7 @@ The ALM application uses the ALM API for some visualizations and uses the API ke
 ### [409] Conflict while requesting "http://localhost:5984/alm/facebook:DOI"
 
 CouchDB can't be updated because the _rev for the document provided by the ALM application doesn't match the most recent _rev in CouchDB. 
+
+### [503] Service Temporarily Unavailable while requesting http://blogs.nature.com/posts.json?doi=DOI
+
+The server is overloaded or we hit rate-limiting. This is a temporary error and can be ignored unless it happens frequently.
