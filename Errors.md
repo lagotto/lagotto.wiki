@@ -7,7 +7,7 @@ A source will be temporarily disabled when there are too many errors. When this 
 - maximum number of failed queries allowed before being disabled (default 200)
 - maximum number of failed queries allowed in a time interval (default 86400 sec)
 
-[401] Missing API key.
+### [401] Missing API key.
 
 The ALM application uses the ALM API for some visualizations and uses the API key of the first admin user for this. This error means that this key couldn't be found, e.g. because no admin user was set up. 
 
