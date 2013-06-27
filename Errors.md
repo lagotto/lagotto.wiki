@@ -7,6 +7,10 @@ A source will be temporarily disabled when there are too many errors. When this 
 - maximum number of failed queries allowed before being disabled (default 200)
 - maximum number of failed queries allowed in a time interval (default 86400 sec)
 
+### execution expired in [SOURCE]
+
+Timeout error in a source, probably because of intermittent network problems. This can be ignored unless it happens frequently.
+
 ### execution expired (Delayed::Worker.max_run_time is only 3000 seconds) in [SOURCE]
 
 A background job could not be processed in `max_run_time`. This typically happens when queries for individual articles took too long, depending on the following settings in the source configuration:
