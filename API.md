@@ -1,7 +1,7 @@
 Version 3 of the API was released October 30, 2012 (ALM 2.3). The old [API v2](API-v2) is still available, and will be supported at least until August 2013.
 
 ## API Key
-All API calls require an API key, use the format `?api_key=API_KEY`. A key can be obtained by registering as API user with the ALM application and this shouldn't take more than a few minutes. By default the ALM application uses [Mozilla Persona](http://www.mozilla.org/en-US/persona/), but it can also be configured to use **Github OAuth** or other services. For the PLOS ALM application you need to sign in with your [PLOS Journals account](http://register.plos.org/ambra-registration/register.action)0.
+All API calls require an API key, use the format `?api_key=API_KEY`. A key can be obtained by registering as API user with the ALM application and this shouldn't take more than a few minutes. By default the ALM application uses [Mozilla Persona](http://www.mozilla.org/en-US/persona/), but it can also be configured to use **Github OAuth** or other services. For the PLOS ALM application you need to sign in with your [PLOS Journals account](http://register.plos.org/ambra-registration/register.action).
 
 ## Base URL
 All API calls to the version 3 API start with ``/api/v3/articles``.
