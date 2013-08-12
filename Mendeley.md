@@ -2,7 +2,7 @@
 
 The Mendeley API returns incomplete API responses for articles where they don't have enough information, and we ignore those:
 
-    e
+    { uuid: "182cf980-6d0c-11df-a2b2-0026b95e3eb7" }
 
 <table width=100% border="0" cellspacing="0" cellpadding="0">
 <tbody>
