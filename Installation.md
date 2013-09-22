@@ -17,7 +17,7 @@ There are many installation options, but the following two should cover most sce
 Hosting the ALM application at a Platform as a Service (PaaS) provider such as Heroku or OpenShift is possible, but has not been tested.
 
 ## Automatic Installation using Vagrant
-This is the preferred way to install the ALM application on a development machine. The application will automatically be installed in a self-contained virtual machine, using [Virtualbox], [Vagrant] and [Chef Solo]. Download and install [Virtualbox] and [Vagrant]. Then install the application with:
+This is the preferred way to install the ALM application on a development machine. The application will automatically be installed in a self-contained virtual machine, using [Virtualbox], [Vagrant] and [Chef Solo]. Download and install [Virtualbox], [Vagrant] and the [Omnibus] Vagrant plugin (which installs the newest version of Chef Solo). Then install the application with:
 
     git clone git://github.com/articlemetrics/alm.git
     cd alm
@@ -25,6 +25,7 @@ This is the preferred way to install the ALM application on a development machin
 
 [Virtualbox]: https://www.virtualbox.org/wiki/Downloads
 [Vagrant]: http://downloads.vagrantup.com/
+[Omnibus]: https://github.com/schisamo/vagrant-omnibus
 [Chef Solo]: http://docs.opscode.com/chef_solo.html
 
 This installs the ALM server on a Ubuntu 12.04 virtual machine. After installation is finished (this can take up to 15 min on the first run) you can access the ALM application with your web browser at
