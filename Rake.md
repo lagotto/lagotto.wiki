@@ -24,6 +24,10 @@ Deletes all articles and associated rows in retrieval_statuses and retrieval_his
 
     rake db:articles:delete
 
+Removes all HTML and XML tags from title field (for legacy data).
+
+    rake db:articles:sanitize_title
+
 Deletes all resolved alerts
 
     rake db:alerts:delete
@@ -65,16 +69,6 @@ Stop job queue
 By default the rake tasks above run for all sources. Do have them run for one or more specific sources, add the source names as parameters:
 
     rake queue:all[mendeley,citeulike]
-
-### pmc.rake
-
-Import latest PubMed Central usage stats.
-
-    rake pmc:update
-
-Import all PubMed Central usage stats since month/year.
-
-    rake pmc:update[month,year]
 
 ### workers.rake
 
@@ -118,10 +112,6 @@ Send all reports
 
     rake mailer:all
 
-Send error report
+Send daily report
 
-    rake mailer:error_report
-
-Send status report
-
-    rake mailer:status_report
+    rake mailer:report
