@@ -8,7 +8,7 @@ To properly set up alerts and reports, do the following:
 
 ## Alerts
 
-Almots are created when errors are raised by the application. The only exception are common errors such as *RecordNotFound*. Alerts that have been resolved can be deleted, and this can be done with a single command for all alerts with the same message, class, or source.
+Alerts are created when errors are raised by the application. The only exception are common errors such as *RecordNotFound*. Alerts that have been resolved can be deleted, and this can be done with a single command for all alerts with the same message, class, or source.
 
 The number of error messages received in the last 24 hours is reported in various places in the admin dashboard.
 
@@ -16,7 +16,7 @@ Since ALM 2.9 we not only collect errors messages, but also other unusual activi
 
 ## Filters
 
-Filters are used to detect unusual actiivty in the data collected from external APIs. These includes errors, suspicious gaming activity, but also highly unusual articles. For performance reasons filters are only applied to recently collected data (24 hours by default). The following filters are currently available:
+Filters are used to detect unusual activity in the data collected from external APIs. These includes errors, suspicious gaming activity, but also highly unusual articles. For performance reasons filters are only applied to recently collected data (24 hours by default). The following filters are currently available:
 
 * **ApiResponseTooSlowError**. Raise an error if successful API responses took longer than the specified time in seconds.
 * **ArticleNotUpdatedError**. Raises an error if articles have not been updated within the specified interval in days
