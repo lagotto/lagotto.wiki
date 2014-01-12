@@ -6,7 +6,7 @@ Depending on your server setup you may have to use `bundle exec rake` instead of
 
 ### db.rake
 
-Bulk-load a file consisting of DOIs, one per line. it'll ignore (but count) invalid ones and those that already exist in the database:
+Bulk-load a file consisting of DOIs, one per line. It'll ignore (but count) invalid ones and those that already exist in the database:
 
     rake db:articles:load <DOI_DUMP
 
@@ -22,21 +22,39 @@ Loads 25 sample articles
 
 Deletes all articles and associated rows in retrieval_statuses and retrieval_histories. For safety reasons doesn't work in the production environment.
 
-    rake db:articles:delete
+    rake db:articles:delete_all
+
+Bulk-load a file consisting of DOIs, one per line. It'll ignore (but count) invalid DOIs, and will delete all articles with matching DOIs:
+
+    rake db:articles:delete <DOI_DUMP
+
+Format for import file:
+
+    DOI Date(YYYY-MM-DD) Title
+
+The rake task splits on white space for the first two elements, and then takes the rest of the line (title) as one element including any whitespace in the title.
 
 Removes all HTML and XML tags from title field (for legacy data).
 
     rake db:articles:sanitize_title
 
-Deletes all resolved alerts
+Isnstall sources. Provide one or more source names as arguments, e.g. `rake db:sources:install[pmc]` or install all available sources without arguments:
+
+    rake db:sources:install
+
+Uninstall sources. Provide one or more source names as arguments, e.g. `rake db:sources:uninstall[pmc]`:
+
+    rake db:sources:uninstall
+
+Deletes all resolved alerts:
 
     rake db:alerts:delete
 
-Delete old API requests (only keep the last 10,000)
+Delete old API requests (only keep the last 10,000):
 
     rake db:api_requests:delete
 
-Delete all resolved API responses older than 24 hours
+Delete all resolved API responses older than 24 hours:
 
     rake db:api_responses:delete
 
@@ -69,6 +87,16 @@ Stop job queue
 By default the rake tasks above run for all sources. Do have them run for one or more specific sources, add the source names as parameters:
 
     rake queue:all[mendeley,citeulike]
+
+### pmc.rake
+
+Import latest PubMed Central usage stats.
+
+    rake pmc:update
+
+Import all PubMed Central usage stats since month/year.
+
+    rake pmc:update[month,year]
 
 ### workers.rake
 
@@ -112,6 +140,10 @@ Send all reports
 
     rake mailer:all
 
-Send daily report
+Send error report
 
-    rake mailer:report
+    rake mailer:error_report
+
+Send status report
+
+    rake mailer:status_report
