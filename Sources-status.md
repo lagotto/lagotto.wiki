@@ -1,6 +1,7 @@
 # Key
 
-Col 1 - changed to use `get_relations_with_related_works`.
+Col 1 - changed to use `get_relations_with_related_works`. One of `?`, `Y`, `N`.
+
 Col 2 - passing or failing
 
     F - failing
