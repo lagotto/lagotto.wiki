@@ -58,10 +58,10 @@ Col 2 - passing or failing
 
 # First priority
 
-    ?F crossref_orcid.rb
-    ?T ads_fulltext.rb 
-    ?T ads.rb
-    ?F bitbucket.rb
+    YF crossref_orcid.rb
+    YT ads_fulltext.rb 
+    YT ads.rb
+    YF bitbucket.rb
     ?F bmc_fulltext.rb
     ?F citeulike.rb
     ?F crossref_import.rb
