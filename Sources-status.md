@@ -8,18 +8,18 @@
 
 # Martin to do
 
-    . datacite_github.rb
-    . datacite_datacentre.rb
+    T datacite_github.rb
+    T datacite_datacentre.rb
     F datacite_data.rb
     F datacite_import.rb
-    . datacite_orcid.rb
+    T datacite_orcid.rb
     F datacite.rb
-    . datacite_related.rb
-    . github.rb
+    T datacite_related.rb
+    T github.rb
 
 # Publisher not event agents
 
-    . crossref_publisher.rb
+    T crossref_publisher.rb
 
 # Low priority
 
